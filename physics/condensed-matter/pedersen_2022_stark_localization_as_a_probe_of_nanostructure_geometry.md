@@ -2,7 +2,7 @@ Source: see manifest row of the PDF
 PDF sha256: af7df1f75941303d5fd7c7c6696a40e2be548c09ffc5f058967e4c7e746adb1f
 License: CC-BY-4.0
 Language: eng
-Fidelity: machine (failed: second-reader)
+Fidelity: machine (failed: text-layer)
 
 # Transcription of pedersen_2022_stark_localization_as_a_probe_of_nanostructure_geometry.pdf
 

@@ -2,7 +2,7 @@ Source: https://doi.org/10.1088/1748-0221/16/02/P02027
 PDF sha256: 7c50b432f9d56a0b5afae52c7bba43b69c7f613fd843cbaac079e548c0a0df2f
 License: cc-by
 Language: eng
-Fidelity: machine (failed: second-reader)
+Fidelity: machine-gated
 
 # Transcription of adam_2021_cms_phase1_pixel_detector.pdf
 
