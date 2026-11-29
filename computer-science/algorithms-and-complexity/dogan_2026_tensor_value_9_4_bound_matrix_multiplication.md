@@ -1,2235 +1,921 @@
 Source: https://arxiv.org/abs/2611.09716v1
 PDF sha256: 7d1d7d33072cbc38f224393f43b791bc87c58a0e25a45a53d3bb264eb6d71a1f
 License: CC-BY-4.0
+Language: eng
+Fidelity: machine (failed: text-layer, display-math)
 
 # Transcription of dogan_2026_tensor_value_9_4_bound_matrix_multiplication.pdf
 
 Transcription of `dogan_2026_tensor_value_9_4_bound_matrix_multiplication.pdf` in this directory, 21 pages; each `## PDF page` heading marks a page of the PDF.
 
-Method: no page was sent to OCR; pages 1-21 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
+Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
 ## PDF page 1
 
-Tensor value and the 9/4 bound for matrix multiplication
-M. Levent Doğan *
+## Tensor value and the 9/4 bound for matrix multiplication
 
-Vladimir Lysikov
-
-Keiya Sakabe
-
-Michael Walter
-
-arXiv:2611.09716v1 [cs.CC] 6 Nov 2026
+M. Levent Doğan \* Vladimir Lysikov Keiya Sakabe Michael Walter
 
 November 9, 2026
 
-Abstract
-We give an exposition of OpenAI’s recent result that the exponent of matrix multiplication
-is at most 9/4 valid over every field. Our main tool is a fractional symmetrized variant of the
-tensor value introduced by Coppersmith and Winograd, used in place of spectral points (tensor characters) in the original proof. We prove a superadditivity inequality for a power of this
-value on partially direct sums, whose summands share one tensor factor and occupy independent subspaces in the other two. Together with the degenerations of polynomial multiplication
-tensors from the OpenAI proof, this inequality yields the bound.
+#### **Abstract**
 
-1
+We give an exposition of OpenAI's recent result that the exponent of matrix multiplication is at most 9/4 valid over every field. Our main tool is a fractional symmetrized variant of the tensor value introduced by Coppersmith and Winograd, used in place of spectral points (tensor characters) in the original proof. We prove a superadditivity inequality for a power of this value on partially direct sums, whose summands share one tensor factor and occupy independent subspaces in the other two. Together with the degenerations of polynomial multiplication tensors from the OpenAI proof, this inequality yields the bound.
 
-Introduction
+#### 1 Introduction
 
-For a field F, the exponent of matrix multiplication ωF is the infimum of all real numbers ρ
-such that two n × n matrices over F can be multiplied using O(nρ ) arithmetic operations in F.
-OpenAI recently proved that the exponent of matrix multiplication over the complex numbers
-satisfies ωC ≤ 9/4 [OAI26]. Their proof combines explicit degenerations of polynomial multiplication tensors with Strassen’s theory of the asymptotic spectrum of tensors [Str86, Str88]. In this
-paper, we present a simplified variant of their proof that avoids spectral points (called tensor
-characters in [OAI26]) and establishes ωF ≤ 9/4 over every field F. The proof uses a fractional
-symmetrized variant of the tensor value introduced by Coppersmith and Winograd [CW90],
-together with an elementary case of Schönhage’s asymptotic sum inequality [Sch81].1
-A central ingredient of the OpenAI proof is a separation principle for tensor blocks that
-share one tensor factor. We express this principle as a superadditivity inequality for the 1/τth power of the fractional symmetrized value. This inequality provides a direct route from
-degenerations for polynomial multiplication tensors to the exponent upper bound.
+For a field  $\mathbb{F}$ , the exponent of matrix multiplication  $\omega_{\mathbb{F}}$  is the infimum of all real numbers  $\rho$  such that two  $n \times n$  matrices over  $\mathbb{F}$  can be multiplied using  $O(n^{\rho})$  arithmetic operations in  $\mathbb{F}$ . OpenAI recently proved that the exponent of matrix multiplication over the complex numbers satisfies  $\omega_{\mathbb{C}} \leq 9/4$  [OAI26]. Their proof combines explicit degenerations of *polynomial multiplication tensors* with Strassen's theory of the *asymptotic spectrum* of tensors [Str86, Str88]. In this paper, we present a simplified variant of their proof that avoids spectral points (called tensor characters in [OAI26]) and establishes  $\omega_{\mathbb{F}} \leq 9/4$  over every field  $\mathbb{F}$ . The proof uses a fractional symmetrized variant of the tensor value introduced by Coppersmith and Winograd [CW90], together with an elementary case of Schönhage's asymptotic sum inequality [Sch81].<sup>1</sup>
 
-1.1
+A central ingredient of the OpenAI proof is a separation principle for tensor blocks that share one tensor factor. We express this principle as a superadditivity inequality for the  $1/\tau$ -th power of the fractional symmetrized value. This inequality provides a direct route from degenerations for polynomial multiplication tensors to the exponent upper bound.
 
-Fractional symmetrized value
+#### 1.1 Fractional symmetrized value
 
-Fix an arbitrary field F, and write ω = ωF . For a 3-tensor T ∈ Fn1 ⊗ Fn2 ⊗ Fn3 , we define the
-Kronecker symmetrization of T as
-2 2 2
+Fix an arbitrary field  $\mathbb{F}$ , and write  $\omega = \omega_{\mathbb{F}}$ . For a 3-tensor  $T \in \mathbb{F}^{n_1} \otimes \mathbb{F}^{n_2} \otimes \mathbb{F}^{n_3}$ , we define the *Kronecker symmetrization* of T as
 
-⊗3
+$$T^{\otimes\mathfrak{S}_3}\coloneqq\bigotimes_{\sigma\in\mathfrak{S}_3}\sigma\cdot T\in\left(\mathbb{F}^{n_1^2n_2^2n_3^2}\right)^{\otimes 3},$$
 
-T ⊗S3 ∶= ⊗ σ ⋅ T ∈ (Fn1 n2 n3 )
+where  $\sigma \cdot T$  denotes the tensor obtained by permuting the three factors according to  $\sigma$ . For a real number  $\tau > 0$ , we define the fractional symmetrized value of T as
 
-,
+$$V_{\tau}(T) \coloneqq \sup_{a,b,c,d,N \in \mathbb{Z}_{\geq 1}} \left\{ \left( \frac{ab^{3\tau}}{cd^{3\tau}} \right)^{\frac{1}{6N}} \; \middle| \; \langle d,d,d \rangle^{\oplus c} \otimes \left( T^{\otimes \mathfrak{S}_3} \right)^{\otimes N} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\}$$
 
-σ∈S3
+<sup>\*</sup>LMU Munich, Germany. {mahmut.dogan, V.Lysikov, keiya.sakabe, michael.walter}@lmu.de
 
-where σ ⋅ T denotes the tensor obtained by permuting the three factors according to σ. For a
-real number τ > 0, we define the fractional symmetrized value of T as
-1
-⎧
-⎫
-⎪
-⎪
-⎪
-⎪
-⎪ ab3τ 6N
-⊕c
-⊗S3 ⊗N
-⊕a ⎪
-)
-Vτ (T) ∶=
-sup
-⎨ ( 3τ )
-∣ ⟨d, d, d⟩ ⊗ (T
-⊵ ⟨b, b, b⟩ ⎬
-⎪
-cd
-⎪
-⎪
-a,b,c,d,N∈Z≥1 ⎪
-⎪
-⎪
-⎩
-⎭
-
-* LMU Munich, Germany. {mahmut.dogan,V.Lysikov,keiya.sakabe,michael.walter}@lmu.de
-1
-
-We provide a Lean formalization at http://github.com/qit-lmu/omega.
-
-1
+<sup>&</sup>lt;sup>1</sup>We provide a Lean formalization at http://github.com/qit-lmu/omega.
 
 ## PDF page 2
 
-with Vτ (0) ∶= 0. Here, for ℓ, m, n ≥ 1,
-ℓ m n
+with  $V_{\tau}(0) \coloneqq 0$ . Here, for  $\ell, m, n \ge 1$ ,
 
-⟨ℓ, m, n⟩ ∶= ∑ ∑ ∑ eij ⊗ e jk ⊗ eik ∈ Fℓ×m ⊗ Fm×n ⊗ Fℓ×n
-i=1 j=1 k=1
+$$\langle \ell, m, n \rangle \coloneqq \sum_{i=1}^{\ell} \sum_{j=1}^{m} \sum_{k=1}^{n} e_{ij} \otimes e_{jk} \otimes e_{ik} \in \mathbb{F}^{\ell \times m} \otimes \mathbb{F}^{m \times n} \otimes \mathbb{F}^{\ell \times n}$$
 
 denotes the matrix multiplication tensor.
-The fractional formulation allows auxiliary matrix multiplication tensors, divides out their
-contribution and normalizes the ratio by taking the 6N-th root that accounts for the number of
-permuted factors, while the symmetrization makes the value invariant under permutation of
-the tensor factors. On the interval τ ∈ [ 32 , ω3 ], the value is finite2 and satisfies
-τ
 
-Vτ (T ⊗ ⟨ℓ, m, n⟩) = (ℓmn) Vτ (T)
+The fractional formulation allows auxiliary matrix multiplication tensors, divides out their contribution and normalizes the ratio by taking the 6N-th root that accounts for the number of permuted factors, while the symmetrization makes the value invariant under permutation of the tensor factors. On the interval  $\tau \in \left[\frac{2}{3}, \frac{\omega}{3}\right]$ , the value is finite<sup>2</sup> and satisfies
 
-(2 ≤ 3τ ≤ ω)
 
-(1.1)
+$$V_{\tau}(T \otimes (\ell, m, n)) = (\ell m n)^{\tau} V_{\tau}(T) \qquad (2 \le 3\tau \le \omega) \tag{1.1}$$
 
-whereas Schönhage’s asymptotic sum inequality yields
-Vτ (T) ≤ ̃
-R(T),
+whereas Schönhage's asymptotic sum inequality yields
 
-(2 ≤ 3τ ≤ ω)
 
-(1.2)
+$$V_{\tau}(T) \le \widetilde{R}(T), \qquad (2 \le 3\tau \le \omega)$$
+ (1.2)
 
-̃ denotes the asymptotic rank of T (Definition 2.1). We establish these and further
-where R
-properties in Section 4.
+where  $\widetilde{R}$  denotes the asymptotic rank of T (Definition 2.1). We establish these and further properties in Section 4.
 
-1.2
+#### 1.2 Partially direct sums
 
-Partially direct sums
+Suppose  $T_h \in U \otimes V_h \otimes W_h$  for h = 1, ..., m. Their partially direct sum is defined as their sum under the canonical inclusions
 
-Suppose Th ∈ U ⊗ Vh ⊗ Wh for h = 1, . . . , m. Their partially direct sum is defined as their sum
-under the canonical inclusions
-m
+$$T := T_1 \oplus \cdots \oplus T_m \in U \otimes \left(\bigoplus_{h=1}^m V_h\right) \otimes \left(\bigoplus_{h=1}^m W_h\right).$$
 
-m
+The blocks share their first factor, but occupy independent subspaces in their second and third factors. We prove in Lemma 4.12 that  $V_{\tau}(T)^{1/\tau}$  is superadditive on partially direct sums:
 
-T ∶= T1 | ⋅ ⋅ ⋅ | Tm ∈ U ⊗ ( ⊕ Vh ) ⊗ ( ⊕ Wh ) .
-h=1
 
-h=1
+$$V_{\tau}(T)^{\frac{1}{\tau}} \ge \sum_{h=1}^{m} V_{\tau}(T_h)^{\frac{1}{\tau}}.$$
+ (1.3)
 
-The blocks share their first factor, but occupy independent subspaces in their second and third
-factors. We prove in Lemma 4.12 that Vτ (T)1/τ is superadditive on partially direct sums:
-1
+Thus, after taking the  $\frac{1}{\tau}$ -th powers, the contributions of the blocks to the value can be added even though they share a common tensor factor. The link to the upper bounds for  $\omega$  is provided by the inequality  $V_{\omega/3}(T) \le \widetilde{R}(T)$  which follows from Eq. (1.2). To prove this inequality, we only need a special case of Schönhage's asymptotic sum inequality, namely  $\widetilde{R}(\langle b,b,b\rangle^{\oplus a}) = ab^{\omega}$ , for which we provide a direct proof in Lemma 2.7.
 
-m
+The strength of this principle is already visible in Strassen's tensor [Str87]:
 
-1
+$$S_n := \sum_{i=1}^n e_i \otimes (e_{n+1} \otimes e_i + e_i \otimes e_{n+1}) \cong \langle n, 1, 1 \rangle \oplus \langle 1, n, 1 \rangle.$$
 
-Vτ (T) τ ≥ ∑ Vτ (Th ) τ .
+Its classical border-rank upper bound and a matching flattening lower bound give  $\widetilde{R}(S_n) = n + 1$ . Equations (1.1) to (1.3) therefore yield
 
-(1.3)
+$$n+1 \ge V_{\omega/3}(S_n) \ge (2n)^{\omega/3},$$
 
-h=1
+which implies  $\omega \le \frac{3\log(n+1)}{\log(2n)}$  for every  $n \ge 1$ . Taking n = 3 gives
 
-Thus, after taking the τ1 -th powers, the contributions of the blocks to the value can be added
-even though they share a common tensor factor. The link to the upper bounds for ω is provided
-by the inequality Vω/3 (T) ≤ ̃
-R(T) which follows from Eq. (1.2). To prove this inequality, we only
-̃
-need a special case of Schönhage’s asymptotic sum inequality, namely R(⟨b,
-b, b⟩⊕a ) = abω , for
-which we provide a direct proof in Lemma 2.7.
-The strength of this principle is already visible in Strassen’s tensor [Str87]:
-n
+$$\omega \le \frac{3\log(4)}{\log(6)} < 2.32112,$$
 
-Sn ∶= ∑ ei ⊗ (en+1 ⊗ ei + ei ⊗ en+1 ) ≅ ⟨n, 1, 1⟩ | ⟨1, n, 1⟩.
-i=1
+improving on the upper bounds obtained using the Coppersmith–Winograd tensor in [CW90, Sto10, VW12, LG14, AVW21, DWZ23, VWXXZ24, DEK<sup>+</sup>26].
 
-̃ n) =
-Its classical border-rank upper bound and a matching flattening lower bound give R(S
-n + 1. Equations (1.1) to (1.3) therefore yield
-n + 1 ≥ Vω/3 (Sn ) ≥ (2n)ω/3 ,
-which implies ω ≤
+This example illustrates the role of Eq. (1.3) in the context of the classical framework of Strassen and Schönhage: it converts the known asymptotic rank of a familiar tensor into the bound above.
 
-3 log(n+1)
-for every n ≥ 1. Taking n = 3 gives
-log(2n)
-
-ω≤
-
-3 log(4)
-< 2.32112,
-log(6)
-
-improving on the upper bounds obtained using the Coppersmith–Winograd tensor in [CW90,
-Sto10, VW12, LG14, AVW21, DWZ23, VWXXZ24, DEK+ 26].
-This example illustrates the role of Eq. (1.3) in the context of the classical framework of
-Strassen and Schönhage: it converts the known asymptotic rank of a familiar tensor into the
-bound above.
-2
-
-For τ ∈ R>0 ∖ [2/3, ω/3], the supremum in the definition of Vτ (T) is infinite for T ≠ 0, see Lemma 4.5.
-
-2
+<sup>&</sup>lt;sup>2</sup>For  $\tau \in \mathbb{R}_{>0} \setminus [2/3, \omega/3]$ , the supremum in the definition of  $V_{\tau}(T)$  is infinite for  $T \neq 0$ , see Lemma 4.5.
 
 ## PDF page 3
 
-1.3
+## **1.3 Polynomial multiplication and the 9/4 upper bound**
 
-Polynomial multiplication and the 9/4 upper bound
+To obtain *ω* ≤ 9/4, we apply the same principle to the polynomial multiplication tensors:
 
-To obtain ω ≤ 9/4, we apply the same principle to the polynomial multiplication tensors:
-a
+$$\mathrm{PM}_{a,b} \coloneqq \sum_{i=1}^a \sum_{j=1}^b e_i \otimes e_j \otimes e_{i+j-1} \in \mathbb{F}^a \otimes \mathbb{F}^b \otimes \mathbb{F}^{a+b-1} \qquad (a,b \ge 1),$$
 
-b
+which encode the multiplication of two polynomials of degrees less than *a* and *b*. These tensors have asymptotic rank
 
-PMa,b ∶= ∑ ∑ ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ Fb ⊗ Fa+b−1
 
-(a, b ≥ 1),
+$$\widetilde{R}(PM_{a,b}) = a + b - 1 \tag{1.4}$$
 
-i=1 j=1
+over every field **F**, see [Lemma 2.6.](#page-6-0) We note that
 
-which encode the multiplication of two polynomials of degrees less than a and b. These tensors
-have asymptotic rank
-̃
-R(PM
-(1.4)
-a,b ) = a + b − 1
-over every field F, see Lemma 2.6. We note that
-PM1,b ≅ ⟨1, 1, b⟩.
-For 32 ≤ τ ≤ ω3 , and positive integers a and b, set
-Pτ (a, b) ∶= Vτ (PMa,b )1/τ .
-Symmetry and Eq. (1.1) give
-Pτ (a, b) = Pτ (b, a)
+$$PM_{1,b} \cong \langle 1, 1, b \rangle.$$
+
+For <sup>2</sup> 3 ≤ *τ* ≤ *ω* 3 , and positive integers *a* and *b*, set
+
+$$P_{\tau}(a,b) \coloneqq V_{\tau}(\mathrm{PM}_{a,b})^{1/\tau}.$$
+
+Symmetry and [Eq. \(1.1\)](#page-1-2) give
+
+$$P_{\tau}(a,b) = P_{\tau}(b,a)$$
+ and  $P_{\tau}(1,b) = b$ .
+
+Following [\[OAI26\]](#page-20-0), PM*a*,*<sup>b</sup>* satisfy the following degeneration relations
+
+$$PM_{a,b} \oplus PM_{a,b} \trianglerighteq PM_{a,b-1} \oplus PM_{a,b+1} \qquad (a \ge 1, b \ge 2)$$
 
 and
 
-Pτ (1, b) = b.
+$$PM_{a,a+b+c+d-1} \ge PM_{a,b} \oplus (23) \cdot PM_{a,c} \oplus PM_{a,d}$$
+  $(a,b,c,d \ge 1),$ 
 
-Following [OAI26], PMa,b satisfy the following degeneration relations
-(a ≥ 1, b ≥ 2)
+where (23) ⋅ PM*a*,*<sup>c</sup>* denotes the polynomial multiplication tensor PM*a*,*<sup>c</sup>* with the second and third tensor factors swapped. We prove these degenerations in [Section 5.](#page-14-0) In terms of the function *Pτ*(*a*, *b*), they imply its discrete concavity
 
-PMa,b | PMa,b ⊵ PMa,b−1 | PMa,b+1
-and
-
-(a, b, c, d ≥ 1),
-
-PMa,a+b+c+d−1 ⊵ PMa,b |(23) ⋅ PMa,c | PMa,d
-
-where (23) ⋅ PMa,c denotes the polynomial multiplication tensor PMa,c with the second and
-third tensor factors swapped. We prove these degenerations in Section 5. In terms of the
-function Pτ (a, b), they imply its discrete concavity
-2Pτ (a, b) ≥ Pτ (a, b − 1) + Pτ (a, b + 1)
-
-(a ≥ 1, b ≥ 2)
+$$2P_{\tau}(a,b) \ge P_{\tau}(a,b-1) + P_{\tau}(a,b+1)$$
+  $(a \ge 1,b \ge 2)$ 
 
 and a tripling inequality
-Pτ (a, 4a − 1) ≥ 3Pτ (a, a)
 
-(a ≥ 1).
+$$P_{\tau}(a,4a-1) \geq 3P_{\tau}(a,a) \qquad (a \geq 1).$$
 
-Together with symmetry and Pτ (1, b) = b, these inequalities imply
-Pτ (a, a) ≥ a4/3 .
-We prove a stronger explicit lower bound in Section 6.
-On the other hand, the value is bounded above by the asymptotic rank in the specified
-range for τ, so, by Eqs. (1.2) and (1.4),
-Pτ (a, a) ≤ (2a − 1)1/τ .
-Taking τ = ω/3 yields
-a4/3 ≤ (2a − 1)3/ω .
-Comparing the growth rates as a → ∞ gives 4/3 ≤ 3/ω, and hence
-9
-ω≤ .
-4
+Together with symmetry and *Pτ*(1, *b*) = *b*, these inequalities imply
 
-3
+$$P_{\tau}(a,a) \ge a^{4/3}.$$
+
+We prove a stronger explicit lower bound in [Section 6.](#page-17-0)
+
+On the other hand, the value is bounded above by the asymptotic rank in the specified range for *τ*, so, by [Eqs. \(1.2\)](#page-1-1) and [\(1.4\),](#page-2-0)
+
+$$P_{\tau}(a,a) \leq (2a-1)^{1/\tau}.$$
+
+Taking *τ* = *ω*/3 yields
+
+$$a^{4/3} \le (2a - 1)^{3/\omega}.$$
+
+Comparing the growth rates as *a* → ∞ gives 4/3 ≤ 3/*ω*, and hence
+
+$$\omega \leq \frac{9}{4}$$
+.
 
 ## PDF page 4
 
-1.4
+#### 1.4 Related work
 
-Related work
+Several works simplified the original proof by OpenAI and extended its consequences. Lü [Lü26] improved OpenAI's separation principle for tensor characters under partially direct sums, allowing the argument to work in arbitrary characteristic. Uznański [Uzn26] obtained bounds for general rectangular matrix multiplication over fields of characteristic zero, including a lower bound on the dual exponent  $\alpha$ . Song [Son26] obtained bounds for asymmetric rectangular matrix multiplication over arbitrary fields, obtaining lower bounds for the classical and asymmetric dual exponents. Amanov, van den Berg, and Zuiddam [AvdBZ26] gave an exposition of the proof and established square and rectangular bounds over every field; they also proved that their specified degeneration and combination rules cannot improve these bounds. Filmus [Fil26] developed an approach based on classical tensor value and asymptotic cancellation, including a separation principle for partially direct sums, recovering the square and rectangular upper bounds without using spectral points. Pass [Pas26] and Shpilka [Shp26] gave constructive proofs of  $\omega \leq 9/4$ , yielding explicit matrix multiplication algorithms with exponent below  $9/4 + \varepsilon$  for every  $\varepsilon > 0$ .
 
-Several works simplified the original proof by OpenAI and extended its consequences. Lü
-[Lü26] improved OpenAI’s separation principle for tensor characters under partially direct
-sums, allowing the argument to work in arbitrary characteristic. Uznański [Uzn26] obtained
-bounds for general rectangular matrix multiplication over fields of characteristic zero, including a lower bound on the dual exponent α. Song [Son26] obtained bounds for asymmetric
-rectangular matrix multiplication over arbitrary fields, obtaining lower bounds for the classical and asymmetric dual exponents. Amanov, van den Berg, and Zuiddam [AvdBZ26] gave
-an exposition of the proof and established square and rectangular bounds over every field;
-they also proved that their specified degeneration and combination rules cannot improve these
-bounds. Filmus [Fil26] developed an approach based on classical tensor value and asymptotic
-cancellation, including a separation principle for partially direct sums, recovering the square
-and rectangular upper bounds without using spectral points. Pass [Pas26] and Shpilka [Shp26]
-gave constructive proofs of ω ≤ 9/4, yielding explicit matrix multiplication algorithms with
-exponent below 9/4 + ε for every ε > 0.
 The approach based on fractional symmetrized value presented in this paper was developed independently of the works discussed above.
 
-2
+#### 2 Preliminaries
 
-Preliminaries
+We work over an arbitrary base field  $\mathbb{F}$ . All vector spaces are finite-dimensional over  $\mathbb{F}$ . The symbol [n] denotes the set of the first n positive integers, that is,  $[n] := \{1, 2, ..., n\}$ . The standard basis vectors in  $\mathbb{F}^n$  are  $e_1, ..., e_n$ . The tensor product  $\mathbb{F}^{n_1} \otimes \mathbb{F}^{n_2} \otimes \mathbb{F}^{n_3}$  is denoted by  $\mathbb{F}^{n_1 \times n_2 \times n_3}$ . Given two tensors  $T \in \mathbb{F}^{n_1 \times n_2 \times n_3}$  and  $S \in \mathbb{F}^{m_1 \times m_2 \times m_3}$ , we say that T restricts to S and write  $T \ge S$  if there exist linear maps  $g_i \in \mathbb{F}^{m_i \times n_i}$  such that
 
-We work over an arbitrary base field F. All vector spaces are finite-dimensional over F. The
-symbol [n] denotes the set of the first n positive integers, that is, [n] ∶= {1, 2, . . . , n}. The
-standard basis vectors in Fn are e1 , . . . , en . The tensor product Fn1 ⊗ Fn2 ⊗ Fn3 is denoted by
-Fn1 ×n2 ×n3 . Given two tensors T ∈ Fn1 ×n2 ×n3 and S ∈ Fm1 ×m2 ×m3 , we say that T restricts to S and
-write T ≥ S if there exist linear maps gi ∈ Fmi ×ni such that
-(g1 ⊗ g2 ⊗ g3 )T = S.
 
-(2.1)
+$$(g_1 \otimes g_2 \otimes g_3)T = S. \tag{2.1}$$
 
-We say that T and S are equivalent and write T ≅ S if T ≥ S and S ≥ T. If ∀i = 1, 2, 3, ni = mi then
-we have T ≅ S if and only if Eq. (2.1) holds for invertible matrices gi ∈ GLF (ni ).
-Let ε denote an indeterminate and let F(ε) denote the field of rational functions with indeterminate ε over F. If λ(ε) ∈ F(ε)n is a vector with rational function entries, then define
-limε→0 λ(ε) by evaluation at ε = 0 whenever all its coordinates are regular there. We say that T
-degenerates to S and write T ⊵ S if there exist matrices λi (ε) ∈ F(ε)mi ×ni such that
-lim(λ1 (ε) ⊗ λ2 (ε) ⊗ λ3 (ε))T = S.
-ε→0
+We say that T and S are equivalent and write  $T \cong S$  if  $T \geq S$  and  $S \geq T$ . If  $\forall i = 1, 2, 3, n_i = m_i$  then we have  $T \cong S$  if and only if Eq. (2.1) holds for *invertible* matrices  $g_i \in GL_{\mathbb{F}}(n_i)$ .
 
-Equivalently, there exist polynomial matrices gi (ε), i = 1, 2, 3, an integer d ≥ 0 and a tensor U(ε)
-with polynomial entries such that
-(g1 (ε) ⊗ g2 (ε) ⊗ g3 (ε)) T = εd S + εd+1 U(ε).
+Let  $\varepsilon$  denote an indeterminate and let  $\mathbb{F}(\varepsilon)$  denote the field of rational functions with indeterminate  $\varepsilon$  over  $\mathbb{F}$ . If  $\lambda(\varepsilon) \in \mathbb{F}(\varepsilon)^n$  is a vector with rational function entries, then define  $\lim_{\varepsilon \to 0} \lambda(\varepsilon)$  by evaluation at  $\varepsilon = 0$  whenever all its coordinates are regular there. We say that T degenerates to S and write  $T \trianglerighteq S$  if there exist matrices  $\lambda_i(\varepsilon) \in \mathbb{F}(\varepsilon)^{m_i \times n_i}$  such that
 
-(2.2)
+$$\lim_{\varepsilon \to 0} (\lambda_1(\varepsilon) \otimes \lambda_2(\varepsilon) \otimes \lambda_3(\varepsilon)) T = S.$$
 
-Degeneration is transitive and compatible with Kronecker products and direct sums; recall that
-given two tensors T ∈ Fn1 ×n2 ×n3 and S ∈ Fm1 ×m2 ×m3 , these are the tensors
-T ⊗ S ∈ Fn1 m1 ×n2 m2 ×n3 m3 ,
+Equivalently, there exist polynomial matrices  $g_i(\varepsilon)$ , i = 1, 2, 3, an integer  $d \ge 0$  and a tensor  $U(\varepsilon)$  with polynomial entries such that
 
-T ⊕ S ∈ F(n1 +m1 )×(n2 +m2 )×(n3 +m3 ) ,
+
+$$(g_1(\varepsilon) \otimes g_2(\varepsilon) \otimes g_3(\varepsilon)) T = \varepsilon^d S + \varepsilon^{d+1} U(\varepsilon).$$
+ (2.2)
+
+Degeneration is transitive and compatible with Kronecker products and direct sums; recall that given two tensors  $T \in \mathbb{F}^{n_1 \times n_2 \times n_3}$  and  $S \in \mathbb{F}^{m_1 \times m_2 \times m_3}$ , these are the tensors
+
+$$T \otimes S \in \mathbb{F}^{n_1 m_1 \times n_2 m_2 \times n_3 m_3}, \quad T \oplus S \in \mathbb{F}^{(n_1 + m_1) \times (n_2 + m_2) \times (n_3 + m_3)},$$
 
 defined in the obvious way.
-Definition 2.1. For an integer r ≥ 0, the diagonal tensor of rank r is the tensor
-r
 
-⟨r⟩ = ∑ ei ⊗ ei ⊗ ei ∈ Fr×r×r .
-i=1
+**Definition 2.1.** *For an integer*  $r \ge 0$ *, the* diagonal tensor of rank r *is the tensor* 
 
-4
+$$\langle r \rangle = \sum_{i=1}^{r} e_i \otimes e_i \otimes e_i \in \mathbb{F}^{r \times r \times r}.$$
 
 ## PDF page 5
 
-The rank of a tensor T is defined as
-R(T) ∶= min{r ∣ T ≤ ⟨r⟩}.
-If we change the restriction in the definition of rank to degeneration, then we obtain the border rank of
-T, denoted by R(T). The asymptotic rank of T is defined as
-̃
-R(T) ∶= inf R(T ⊗N )1/N .
-N≥1
+*The* rank *of a tensor T is defined as*
 
-The subrank of a tensor T is defined as
-Q(T) ∶= max{r ∣ T ≥ ⟨r⟩}.
-If we change the restriction in the definition of subrank to degeneration, then we obtain the border
-subrank of T, denoted by Q(T). The asymptotic subrank is defined as
-̃
-Q(T) ∶= sup Q(T ⊗N )1/N .
-N≥1
+$$R(T) := \min\{r \mid T \le \langle r \rangle\}.$$
 
-It follows directly from the definitions and ⟨r⟩⊗N = ⟨r N ⟩ for N ≥ 1 that
-̃
-̃
-Q(⟨r⟩)
-= R(⟨r⟩)
-= r.
-Moreover, it is easy to see that R is monotone under restriction, subadditive with respect to
-direct sums and submultiplicative with respect to Kronecker products, i.e.,
-T≤S
+*If we change the restriction in the definition of rank to degeneration, then we obtain the* border rank *of T, denoted by* R(*T*)*. The* asymptotic rank *of T is defined as*
 
-⇒
+$$\widetilde{\mathrm{R}}(T) \coloneqq \inf_{N \ge 1} \; \mathrm{R}(T^{\otimes N})^{1/N}.$$
 
-R(T ⊕ S) ≤ R(T) + R(S),
+*The* subrank *of a tensor T is defined as*
 
-R(T) ≤ R(S),
+$$Q(T) \coloneqq \max\{r \mid T \ge \langle r \rangle\}.$$
 
-R(T ⊗ S) ≤ R(T) R(S).
+*If we change the restriction in the definition of subrank to degeneration, then we obtain the* border subrank *of T, denoted by* Q(*T*)*. The* asymptotic subrank *is defined as*
 
-Since the sequence N ↦ R(T ⊗N ) is submultiplicative, Fekete’s lemma gives
-̃
-R(T) = lim R(T ⊗N )1/N .
-N→∞
+$$\widetilde{\mathrm{Q}}(T) \coloneqq \sup_{N \ge 1} \, \mathrm{Q}(T^{\otimes N})^{1/N}.$$
 
-Moreover, it can easily be shown from its definition that the asymptotic rank is monotone,
-subadditive and submultiplicative:
-T≤S
+It follows directly from the definitions and ⟨*r*⟩ <sup>⊗</sup>*<sup>N</sup>* = ⟨*r <sup>N</sup>*⟩ for *N* ≥ 1 that
 
-⇒
+$$\widetilde{\mathrm{Q}}(\langle r \rangle) = \widetilde{\mathrm{R}}(\langle r \rangle) = r.$$
 
-̃ ⊕ S) ≤ R(T)
-̃
-̃
-R(T
-+ R(S),
+Moreover, it is easy to see that R is monotone under restriction, subadditive with respect to direct sums and submultiplicative with respect to Kronecker products, i.e.,
 
-̃
-̃
-R(T)
-≤ R(S),
+$$T \leq S \quad \Rightarrow \quad R(T) \leq R(S), \qquad R(T \oplus S) \leq R(T) + R(S), \qquad R(T \otimes S) \leq R(T) R(S).$$
 
-̃ ⊗ S) ≤ R(T)
-̃
-̃
-R(T
-R(S).
+Since the sequence *N* ↦ R(*T* <sup>⊗</sup>*N*) is submultiplicative, Fekete's lemma gives
+
+$$\widetilde{\mathrm{R}}(T) = \lim_{N \to \infty} \mathrm{R}(T^{\otimes N})^{1/N}.$$
+
+Moreover, it can easily be shown from its definition that the asymptotic rank is monotone, subadditive and submultiplicative:
+
+$$T \leq S \quad \Rightarrow \quad \widetilde{R}(T) \leq \widetilde{R}(S), \qquad \widetilde{R}(T \oplus S) \leq \widetilde{R}(T) + \widetilde{R}(S), \qquad \widetilde{R}(T \otimes S) \leq \widetilde{R}(T)\widetilde{R}(S).$$
 
 It follows easily from the definition and the submultiplicativity that
-N
-̃ ⊗N ) = R(T)
-̃
-R(T
-.
 
-(2.3)
 
-It is well known that the asymptotic rank is also monotone under degeneration. We provide
-a proof for the sake of completeness.
-̃
-̃
-̃
-Lemma 2.2. S ⊴ T implies R(S)
-≤ R(T).
-In particular, R(T)
-≤ R(T).
-Proof. By Eq. (2.2), we have
-(g1 (ε) ⊗ g2 (ε) ⊗ g3 (ε)) T = εd S + εd+1 U(ε)
+$$\widetilde{R}(T^{\otimes N}) = \widetilde{R}(T)^N.$$
+ (2.3)
 
+It is well known that the asymptotic rank is also monotone under degeneration. We provide a proof for the sake of completeness.
+
+**Lemma 2.2.** *S* ⊴ *T implies* R̃(*S*) ≤ R̃(*T*)*. In particular,* R̃(*T*) ≤ R(*T*)*.*
+
+*Proof.* By [Eq. \(2.2\),](#page-3-2) we have
+
+
+$$(g_1(\varepsilon) \otimes g_2(\varepsilon) \otimes g_3(\varepsilon)) T = \varepsilon^d S + \varepsilon^{d+1} U(\varepsilon)$$
 (2.4)
 
-for matrices gi (ε) with polynomial entries for i = 1, 2, 3. For N ≥ 1 write
-gi (ε)⊗N = ∑ ε j gi,j,N
+for matrices *gi*(*ε*) with polynomial entries for *i* = 1, 2, 3. For *N* ≥ 1 write
 
-(i = 1, 2, 3).
+$$g_i(\varepsilon)^{\otimes N} = \sum_{j \geq 0} \varepsilon^j g_{i,j,N}$$
+ (i = 1,2,3).
 
-j≥0
+Taking *N*-th powers of both sides of [Eq. \(2.4\)](#page-4-0) and comparing the coefficients of *ε dN* we have
 
-Taking N-th powers of both sides of Eq. (2.4) and comparing the coefficients of εdN we have
-S⊗N =
-
-∑
-j1 +j2 +j3 =dN
-
-(g1,j1 ,N ⊗ g2,j2 ,N ⊗ g3,j3 ,N ) T ⊗N .
-
-5
+$$S^{\otimes N} = \sum_{j_1+j_2+j_3=dN} \left(g_{1,j_1,N} \otimes g_{2,j_2,N} \otimes g_{3,j_3,N}\right) T^{\otimes N}.$$
 
 ## PDF page 6
 
-Every summand on the right-hand side is a restriction of T ⊗N and there are (dN+2
-2 ) many summands. Hence,
-dN + 2
-R(S⊗N ) ≤ (
-) R(T ⊗N ).
-2
-Taking N-th roots and letting N → ∞ yields
-̃
-̃
-R(S)
-≤ R(T).
-̃
-̃
-≤ R(⟨R(T)⟩)
-= R(T), and this
-This proves the first assertion. Now, T ⊴ ⟨R(T)⟩ implies R(T)
-proves the second assertion.
-A tensor T ∈ Fn1 ×n2 ×n3 can be naturally identified with linear maps T (1) ∶ Fn1 → Fn2 ×n3 , T (2) ∶
-F → Fn1 ×n3 , T (3) ∶ Fn3 → Fn1 ×n2 . We call these maps the flattenings of T. The flattening ranks
-of T are defined by
-R(i) (T) ∶= rk(T (i) )
-(i = 1, 2, 3),
-n2
+Every summand on the right-hand side is a restriction of *T* <sup>⊗</sup>*<sup>N</sup>* and there are ( *dN*+2 2 ) many summands. Hence,
 
-where rk(●) denotes the rank of a linear map. The flattening ranks provide natural lower
-bounds for the asymptotic rank of a tensor.
-̃
-Lemma 2.3. For every tensor T and i ∈ [3] we have R(i) (T) ≤ R(T).
-Proof. It is immediate from the definition that R(i) (T) ≤ R(T) for every i ∈ [3] and tensor T.
-On the other hand, the rank of a linear map is multiplicative under Kronecker products, which
-implies
-R(i) (T) N = R(i) (T ⊗N ) ≤ R(T ⊗N ).
-Taking 1/N-th powers and then the infimum over N ≥ 1, we obtain the required inequality for
-the asymptotic rank.
-Definition 2.4. For integers ℓ, m, n ≥ 1, the matrix multiplication tensor ⟨ℓ, m, n⟩ is the tensor
-ℓ m n
+$$R(S^{\otimes N}) \le {dN+2 \choose 2} R(T^{\otimes N}).$$
 
-⟨ℓ, m, n⟩ = ∑ ∑ ∑ eij ⊗ e jk ⊗ eik ∈ Fℓ×m ⊗ Fm×n ⊗ Fℓ×n .
-i=1 j=1 k=1
+Taking *N*-th roots and letting *N* → ∞ yields
 
-In particular, the tensors ⟨n, 1, 1⟩, ⟨1, n, 1⟩, and ⟨1, 1, n⟩ can equivalently be presented as
-n
+$$\widetilde{\mathrm{R}}(S) \leq \widetilde{\mathrm{R}}(T).$$
 
-⟨n, 1, 1⟩ ≅ ∑ ei ⊗ e1 ⊗ ei ∈ Fn×1×n
-i=1
-n
+This proves the first assertion. Now, *T* ⊴ ⟨R(*T*)⟩ implies R̃(*T*) ≤ R̃(⟨R(*T*)⟩) = R(*T*), and this proves the second assertion.
 
-⟨1, n, 1⟩ ≅ ∑ ei ⊗ ei ⊗ e1 ∈ Fn×n×1
-i=1
-n
+A tensor *T* ∈ **F** *<sup>n</sup>*1×*n*2×*n*<sup>3</sup> can be naturally identified with linear maps *T* (1) ∶ **F** *<sup>n</sup>*<sup>1</sup> → **F** *n*2×*n*<sup>3</sup> , *T* (2) ∶ **F** *<sup>n</sup>*<sup>2</sup> → **F** *n*1×*n*<sup>3</sup> , *T* (3) ∶ **F** *<sup>n</sup>*<sup>3</sup> → **F** *n*1×*n*<sup>2</sup> . We call these maps the *flattenings* of *T*. The flattening ranks of *T* are defined by
 
-⟨1, 1, n⟩ ≅ ∑ e1 ⊗ ei ⊗ ei ∈ F1×n×n
-i=1
+$$R^{(i)}(T) = rk(T^{(i)})$$
+  $(i = 1, 2, 3),$ 
 
-The exponent of matrix multiplication is defined as
-̃
-ωF ∶= log2 R(⟨2,
-2, 2⟩).
-We will drop the subscript F when the underlying field is clear from the context. We note that
-2 ≤ ωF ≤ 3
-over every field F: the lower bound follows from the flattening lower bound R(i) (⟨2, 2, 2⟩) = 4,
-and the upper bound holds since R(⟨2, 2, 2⟩) ≤ 8.
+where rk(●) denotes the rank of a linear map. The flattening ranks provide natural lower bounds for the asymptotic rank of a tensor.
 
-6
+**Lemma 2.3.** *For every tensor T and i* ∈ [3] *we have* R (*i*) (*T*) ≤ R̃(*T*)*.*
+
+*Proof.* It is immediate from the definition that R(*i*) (*T*) ≤ R(*T*) for every *i* ∈ [3] and tensor *T*. On the other hand, the rank of a linear map is multiplicative under Kronecker products, which implies
+
+$$\mathbf{R}^{(i)}(T)^N = \mathbf{R}^{(i)}(T^{\otimes N}) \le \mathbf{R}(T^{\otimes N}).$$
+
+Taking 1/*N*-th powers and then the infimum over *N* ≥ 1, we obtain the required inequality for the asymptotic rank.
+
+**Definition 2.4.** *For integers* ℓ, *m*, *n* ≥ 1*, the* matrix multiplication tensor ⟨ℓ, *m*, *n*⟩ *is the tensor*
+
+$$\langle \ell, m, n \rangle = \sum_{i=1}^\ell \sum_{j=1}^m \sum_{k=1}^n e_{ij} \otimes e_{jk} \otimes e_{ik} \in \mathbb{F}^{\ell \times m} \otimes \mathbb{F}^{m \times n} \otimes \mathbb{F}^{\ell \times n}.$$
+
+*In particular, the tensors* ⟨*n*, 1, 1⟩*,* ⟨1, *n*, 1⟩*, and* ⟨1, 1, *n*⟩ *can equivalently be presented as*
+
+$$\begin{split} \langle n,1,1 \rangle &\cong \sum_{i=1}^n e_i \otimes e_1 \otimes e_i \in \mathbb{F}^{n \times 1 \times n} \\ \langle 1,n,1 \rangle &\cong \sum_{i=1}^n e_i \otimes e_i \otimes e_1 \in \mathbb{F}^{n \times n \times 1} \\ \langle 1,1,n \rangle &\cong \sum_{i=1}^n e_1 \otimes e_i \otimes e_i \in \mathbb{F}^{1 \times n \times n} \end{split}$$
+
+*The exponent of matrix multiplication is defined as*
+
+$$\omega_{\mathbb{F}} = \log_2 \widetilde{R}(\langle 2, 2, 2 \rangle).$$
+
+We will drop the subscript **F** when the underlying field is clear from the context. We note that
+
+$$2 \le \omega_{\mathbb{F}} \le 3$$
+
+over every field **F**: the lower bound follows from the flattening lower bound R(*i*) (⟨2, 2, 2⟩) = 4, and the upper bound holds since R(⟨2, 2, 2⟩) ≤ 8.
 
 ## PDF page 7
 
-The matrix multiplication tensor ⟨ℓ, m, n⟩ is equivalent to the structure tensor of the bilinear
-map that multiplies an ℓ × m matrix by an m × n matrix. It satisfies
-⟨n1 , n2 , n3 ⟩ ≤ ⟨m1 , m2 , m3 ⟩
+The matrix multiplication tensor ⟨ℓ, *m*, *n*⟩ is equivalent to the structure tensor of the bilinear map that multiplies an ℓ × *m* matrix by an *m* × *n* matrix. It satisfies
 
-if ∀i = 1, 2, 3, ni ≤ mi ,
+$$\begin{split} \left\langle n_1,n_2,n_3\right\rangle &\leq \left\langle m_1,m_2,m_3\right\rangle \quad \text{if } \forall i=1,2,3,\ n_i\leq m_i,\\ \left\langle n_1,n_2,n_3\right\rangle &\otimes \left\langle m_1,m_2,m_3\right\rangle &\cong \left\langle n_1m_1,n_2m_2,n_3m_3\right\rangle. \end{split}$$
 
-⟨n1 , n2 , n3 ⟩ ⊗ ⟨m1 , m2 , m3 ⟩ ≅ ⟨n1 m1 , n2 m2 , n3 m3 ⟩.
-For m ≥ 1, n ≥ 2, put ℓm,n ∶= ⌊m log2 n⌋ and k m,n ∶= ⌈m log2 n⌉ so 2ℓm,n ≤ nm ≤ 2km,n . Then,
-⟨2, 2, 2⟩⊗ℓm,n ≤ ⟨n, n, n⟩⊗m ≅ ⟨nm , nm , nm ⟩ ≤ ⟨2, 2, 2⟩⊗km,n .
+For *m* ≥ 1, *n* ≥ 2, put ℓ*m*,*<sup>n</sup>* ∶= ⌊*m* log<sup>2</sup> *n*⌋ and *km*,*<sup>n</sup>* ∶= ⌈*m* log<sup>2</sup> *n*⌉ so 2ℓ*m*,*<sup>n</sup>* ≤ *n <sup>m</sup>* ≤ 2 *km*,*n* . Then,
 
-(2.5)
+$$\langle 2,2,2\rangle^{\otimes \ell_{m,n}} \le \langle n,n,n\rangle^{\otimes m} \cong \langle n^m,n^m,n^m\rangle \le \langle 2,2,2\rangle^{\otimes k_{m,n}}. \tag{2.5}$$
 
-Taking ranks, m-th roots and letting m → ∞ yields
-̃
-R(⟨n,
-n, n⟩) = nω .
+Taking ranks, *m*-th roots and letting *m* → ∞ yields
 
-(2.6)
 
-We now define a family of tensors that will be crucial for the proof of ω ≤ 9/4.
-Definition 2.5. For positive integers a, b, the polynomial multiplication tensor PMa,b is defined as
-a
+$$\widetilde{\mathbf{R}}(\langle n, n, n \rangle) = n^{\omega}. \tag{2.6}$$
 
-b
+We now define a family of tensors that will be crucial for the proof of *ω* ≤ 9/4.
 
-PMa,b ∶= ∑ ∑ ei ⊗ e j ⊗ ei+j−1 ∈ Fa×b×(a+b−1) .
-i=1 j=1
+**Definition 2.5.** *For positive integers a*, *b, the* polynomial multiplication tensor PM*a*,*<sup>b</sup> is defined as*
 
-It is equivalent to the structure tensor of the bilinear map that multiplies polynomials of degree
-less than a and b, and we will use both perspectives in the proofs. We record the following
-properties of PMa,b .
-Lemma 2.6. If the base field F contains at least a + b − 2 elements, then R(PMa,b ) = a + b − 1. If F is
-finite with q < a + b − 2 elements, then R(PMa,b ) ≤ (a + b − 1)⌈logq (a + b − 2)⌉2 . Moreover, over every
-field we have
-̃
-R(PMa,b ) = R(PM
-a,b ) = a + b − 1.
-Proof. A straightforward calculation yields R(3) (PMa,b ) = a + b − 1 for the flattening rank of
-PMa,b in the third direction. Hence, R(PMa,b ) ≥ a + b − 1 over every field. The upper bound for
-fields with at least a + b − 2 elements follows from interpolation by evaluating the polynomials
-at a + b − 2 distinct points and at infinity.
-For the second assertion, set k ∶= ⌈logq (a + b − 2)⌉, which is greater than 1 by assumption.
-Let E = Fqk . For every 3-tensor T defined over F, a standard argument gives
-RF (T) ≤ k2 RE (T),
+$$\mathrm{PM}_{a,b} \coloneqq \sum_{i=1}^a \sum_{j=1}^b e_i \otimes e_j \otimes e_{i+j-1} \in \mathbb{F}^{a \times b \times (a+b-1)}.$$
 
-(2.7)
+It is equivalent to the structure tensor of the bilinear map that multiplies polynomials of degree less than *a* and *b*, and we will use both perspectives in the proofs. We record the following properties of PM*a*,*<sup>b</sup>* .
 
-see, e.g., [AFT11, Lemma 6.10]. Applying this to PMa,b we have
-RF (PMa,b ) ≤ k2 RE (PMa,b ) = k2 (a + b − 1)
-where the second step follows since ∣E∣ = qk ≥ a + b − 2, which implies RE (PMa,b ) = a + b − 1 by
-the first assertion. This proves the second assertion.
-For the last assertion, consider the field F̂ ∶= F(ε). For any tensor T over the field F, we have
-(see, e.g., [Sch81, Example 2.4])
-RF (T) ≤ RF̂ (T),
-since a restriction over F̂ gives rational matrices that satisfy (λ1 (ε) ⊗ λ2 (ε) ⊗ λ3 (ε))⟨r⟩ = T
-identically. The resulting tensor is constant, hence its limit as ε → 0 is T, which proves ⟨r⟩ ⊵ T
-over F. We now take T = PMa,b . Since F̂ is an infinite field, we have RF̂ (PMa,b ) = a + b − 1 by
-the first assertion. Hence,
-a + b − 1 = R(3) (PMa,b ) ≤ ̃
-R(PMa,b ) ≤ R(PMa,b ) ≤ a + b − 1,
-where the second inequality follows from Lemma 2.2. This finishes the proof.
+**Lemma 2.6.** *If the base field* **F** *contains at least a* + *b* − 2 *elements, then* R(PM*a*,*b*) = *a* + *b* − 1*. If* **F** *is finite with q* < *a* + *b* − 2 *elements, then* R(PM*a*,*b*) ≤ (*a* + *b* − 1)⌈log*<sup>q</sup>* (*a* + *b* − 2)⌉<sup>2</sup> *. Moreover, over every field we have*
 
-7
+$$\underline{\mathrm{R}}(\mathrm{PM}_{a,b}) = \widetilde{\mathrm{R}}(\mathrm{PM}_{a,b}) = a+b-1.$$
+
+*Proof.* A straightforward calculation yields R(3) (PM*a*,*b*) = *a* + *b* − 1 for the flattening rank of PM*a*,*<sup>b</sup>* in the third direction. Hence, R(PM*a*,*b*) ≥ *a* + *b* − 1 over every field. The upper bound for fields with at least *a* + *b* − 2 elements follows from interpolation by evaluating the polynomials at *a* + *b* − 2 distinct points and at infinity.
+
+For the second assertion, set *k* ∶= ⌈log*<sup>q</sup>* (*a* + *b* − 2)⌉, which is greater than 1 by assumption. Let **E** = **F***<sup>q</sup> <sup>k</sup>* . For every 3-tensor *T* defined over **F**, a standard argument gives
+
+$$R_{\mathbb{F}}(T) \le k^2 R_{\mathbb{E}}(T),\tag{2.7}$$
+
+see, e.g., [\[AFT11,](#page-19-8) Lemma 6.10]. Applying this to PM*a*,*<sup>b</sup>* we have
+
+$$\mathsf{R}_{\mathbb{F}}(\mathsf{PM}_{a,b}) \leq k^2 \, \mathsf{R}_{\mathbb{E}}(\mathsf{PM}_{a,b}) = k^2 \big(a+b-1\big)$$
+
+where the second step follows since ∣**E**∣ = *q <sup>k</sup>* ≥ *a* + *b* − 2, which implies R**E**(PM*a*,*b*) = *a* + *b* − 1 by the first assertion. This proves the second assertion.
+
+For the last assertion, consider the field **F**ˆ ∶= **F**(*ε*). For any tensor *T* over the field **F**, we have (see, e.g., [\[Sch81,](#page-20-3) Example 2.4])
+
+$$\underline{\mathbf{R}}_{\mathbb{F}}(T) \leq \mathbf{R}_{\hat{\mathbb{F}}}(T),$$
+
+since a restriction over **F**ˆ gives rational matrices that satisfy (*λ*1(*ε*) ⊗ *λ*2(*ε*) ⊗ *λ*3(*ε*))⟨*r*⟩ = *T* identically. The resulting tensor is constant, hence its limit as *ε* → 0 is *T*, which proves ⟨*r*⟩ ⊵ *T* over **F**. We now take *T* = PM*a*,*<sup>b</sup>* . Since **<sup>F</sup>**<sup>ˆ</sup> is an infinite field, we have R**F**<sup>ˆ</sup> (PM*a*,*b*) <sup>=</sup> *<sup>a</sup>* <sup>+</sup> *<sup>b</sup>* <sup>−</sup> 1 by the first assertion. Hence,
+
+$$a+b-1=R^{(3)}(\mathrm{PM}_{a,b})\leq \widetilde{\mathrm{R}}(\mathrm{PM}_{a,b})\leq \underline{\mathrm{R}}(\mathrm{PM}_{a,b})\leq a+b-1,$$
+
+where the second inequality follows from [Lemma 2.2.](#page-4-1) This finishes the proof.
 
 ## PDF page 8
 
-We will need a simple version of the asymptotic sum inequality of Schönhage, which we
-state in the following form.
-̃ (⟨b, b, b⟩⊕a ) = abω .
-Lemma 2.7. Suppose a, b ≥ 1. Then, R
-̃
-Proof. The inequality R(⟨b,
-b, b⟩⊕a ) ≤ abω follows from the subadditivity of the asymptotic rank
-and Eq. (2.6). The opposite inequality follows from Schönhage’s asymptotic sum inequality
-[Sch81] but we add a short argument: For a = 1, it follows from Eq. (2.6). Suppose a ≥ 2, and
-define rm ∶= R(⟨2, 2, 2⟩⊗m ), Nm = ⌈loga rm ⌉. Then, a Nm ≥ rm and Nm /m → ω loga 2 as m → ∞.
-Consequently,
-(⟨b, b, b⟩⊕a )
+We will need a simple version of the asymptotic sum inequality of Schönhage, which we state in the following form.
 
-⊗Nm
+**Lemma 2.7.** Suppose  $a, b \ge 1$ . Then,  $\widetilde{R}(\langle b, b, b \rangle^{\oplus a}) = ab^{\omega}$ .
 
-≅ ⟨a Nm ⟩ ⊗ ⟨b Nm , b Nm , b Nm ⟩ ≥ ⟨2m b Nm , 2m b Nm , 2m b Nm ⟩.
+*Proof.* The inequality  $\widetilde{\mathbb{R}}(\langle b,b,b\rangle^{\oplus a}) \leq ab^{\omega}$  follows from the subadditivity of the asymptotic rank and Eq. (2.6). The opposite inequality follows from Schönhage's asymptotic sum inequality [Sch81] but we add a short argument: For a=1, it follows from Eq. (2.6). Suppose  $a\geq 2$ , and define  $r_m:=\mathbb{R}(\langle 2,2,2\rangle^{\otimes m}),\ N_m=\lceil\log_a r_m\rceil$ . Then,  $a^{N_m}\geq r_m$  and  $N_m/m\to\omega\log_a 2$  as  $m\to\infty$ . Consequently,
+
+$$\left(\langle b,b,b\rangle^{\oplus a}\right)^{\otimes N_m}\cong \langle a^{N_m}\rangle\otimes \langle b^{N_m},b^{N_m},b^{N_m}\rangle\geq \langle 2^mb^{N_m},2^mb^{N_m},2^mb^{N_m}\rangle.$$
 
 Taking asymptotic ranks and using Eq. (2.3) gives
-ω
-̃
-R(⟨b, b, b⟩⊕a ) Nm ≥ (2m b Nm ) .
 
-Taking Nm -th roots and letting m → ∞, we get
-̃
-R(⟨b, b, b⟩⊕a ) ≥ abω .
+$$\widetilde{\mathbf{R}}(\langle b,b,b\rangle^{\oplus a})^{N_m} \geq \left(2^m b^{N_m}\right)^{\omega}.$$
+
+Taking  $N_m$ -th roots and letting  $m \to \infty$ , we get
+
+$$\widetilde{\mathbf{R}}(\langle b, b, b \rangle^{\oplus a}) \geq ab^{\omega}$$
+.
+
 This finishes the proof.
+
 We denote by
-H(q) ∶= − ∑ qi log2 qi
-i∈I
 
-the Shannon entropy of a probability distribution q supported on a finite set I, with the convention 0 log 0 ∶= 0. The following statement is well-known and follows from the weighted
-arithmetic-geometric mean inequality.
-I
-Lemma 2.8. Let I be a nonempty finite set. For every a ∈ R≥0
-we have
-q
+$$H(q) \coloneqq -\sum_{i \in I} q_i \log_2 q_i$$
 
-max{2 H(q) ∏ ai i ∣ q is a probability distribution on I} = ∑ ai ,
-i∈I
+the Shannon entropy of a probability distribution q supported on a finite set I, with the convention  $0 \log 0 = 0$ . The following statement is well-known and follows from the weighted arithmetic-geometric mean inequality.
 
-i
+**Lemma 2.8.** Let I be a nonempty finite set. For every  $a \in \mathbb{R}^{I}_{\geq 0}$  we have
 
-where we use the convention 00 ∶= 1.
+$$\max\{2^{H(q)}\prod_{i\in I}a_i^{q_i}\mid q \text{ is a probability distribution on }I\}=\sum_ia_i,$$
 
-3
+where we use the convention  $0^0 = 1$ .
 
-A separation principle for partially direct sums
+## 3 A separation principle for partially direct sums
 
-The main new technique used in the proof is the separation of a sum of tensor blocks with
-one common factor. Such a sum containing m blocks can be separated by taking a Kronecker
-product with a tensor of border rank 2m − 1 and distilling a direct sum of m tensors, each
-containing m identical blocks.
-Definition 3.1. Given tensors Th ∈ U ⊗ Vh ⊗ Wh for h = 1, . . . , m, we define their partially direct sum
-m
-T = T1 | T2 | ⋅ ⋅ ⋅ | Tm as the sum T1 + ⋅ ⋅ ⋅ + Tm mapped into the space U ⊗ (⊕m
-h=1 Vh ) ⊗ (⊕h=1 Wh ) via
-canonical inclusions.
-The following lemma summarizes the basic properties of partially direct sums, which are
-similar to the properties of direct sums.
-Lemma 3.2. The following properties of partially direct sums hold:
-1. T1 | T2 ≥ T1 and T1 | T2 ≥ T2 ,
-2. T1 | T2 ≅ T2 | T1 ,
-3. (T1 | T2 ) | T3 ≅ T1 | (T2 | T3 ),
-4. S ⊗ (T1 | T2 ) ≅ (S ⊗ T1 ) | (S ⊗ T2 ),
+The main new technique used in the proof is the separation of a sum of tensor blocks with one common factor. Such a sum containing m blocks can be separated by taking a Kronecker product with a tensor of border rank 2m-1 and distilling a direct sum of m tensors, each containing m identical blocks.
 
-8
+**Definition 3.1.** Given tensors  $T_h \in U \otimes V_h \otimes W_h$  for h = 1, ..., m, we define their partially direct sum  $T = T_1 \oplus T_2 \oplus \cdots \oplus T_m$  as the sum  $T_1 + \cdots + T_m$  mapped into the space  $U \otimes \left(\bigoplus_{h=1}^m V_h\right) \otimes \left(\bigoplus_{h=1}^m W_h\right)$  via canonical inclusions.
+
+The following lemma summarizes the basic properties of partially direct sums, which are similar to the properties of direct sums.
+
+**Lemma 3.2.** *The following properties of partially direct sums hold:* 
+
+- 1.  $T_1 \oplus T_2 \ge T_1$  and  $T_1 \oplus T_2 \ge T_2$ ,
+- 2.  $T_1 \oplus T_2 \cong T_2 \oplus T_1$ ,
+- 3.  $(T_1 \oplus T_2) \oplus T_3 \cong T_1 \oplus (T_2 \oplus T_3)$ ,
+- 4.  $S \otimes (T_1 \oplus T_2) \cong (S \otimes T_1) \oplus (S \otimes T_2)$ ,
 
 ## PDF page 9
 
-5. (T1 | T2 ) ⊗ S ≅ (T1 ⊗ S) | (T2 ⊗ S);
-|r
+*5.* (*T*<sup>1</sup> | *T*2)⊗ *S* ≅ (*T*<sup>1</sup> ⊗ *S*) | (*T*<sup>2</sup> ⊗ *S*)*;*
 
-6. T |r ≅ T ⊗ ⟨1, 1, r⟩; in particular, ⟨1⟩
+6. 
+$$T^{\oplus r} \cong T \otimes \langle 1, 1, r \rangle$$
+; in particular,  $\langle 1 \rangle^{\oplus r} \cong \langle 1, 1, r \rangle$ .
 
-≅ ⟨1, 1, r⟩.
+*Proof.* Straightforward.
 
-Proof. Straightforward.
-Remark 3.3. We note that it is not true in general that S1 | S2 ≅ T1 | T2 when S1 ≅ T1 and S2 ≅ T2
-since the equivalences may require different maps on the first factor. Similarly, S1 ≥ S2 and T1 ≥ T2 do
-not imply S1 | T1 ≥ S2 | T2 .
-The following lemma replaces [OAI26, Proposition 3.1].
-Lemma 3.4. Let T = |m
-h=1 Th and r ≥ 1. Then
-m
+**Remark 3.3.** *We note that it is not true in general that S*<sup>1</sup> | *S*<sup>2</sup> ≅ *T*<sup>1</sup> | *T*<sup>2</sup> *when S*<sup>1</sup> ≅ *T*<sup>1</sup> *and S*<sup>2</sup> ≅ *T*<sup>2</sup> *since the equivalences may require different maps on the first factor. Similarly, S*<sup>1</sup> ≥ *S*<sup>2</sup> *and T*<sup>1</sup> ≥ *T*<sup>2</sup> *do not imply S*<sup>1</sup> | *T*<sup>1</sup> ≥ *S*<sup>2</sup> | *T*2*.*
 
-T ⊕m+r−1 ⊵ ( ⊕ Th ) ⊗ ⟨1, 1, r⟩.
-h=1
+The following lemma replaces [\[OAI26,](#page-20-0) Proposition 3.1].
 
-Proof. By Lemma 2.6, we have
-PMm,r ⊴ ⟨m + r − 1⟩.
+**Lemma 3.4.** *Let T* = |*<sup>m</sup> h*=1 *T<sup>h</sup> and r* ≥ 1*. Then*
+
+$$T^{\oplus m+r-1} \trianglerighteq \left(\bigoplus_{h=1}^m T_h\right) \otimes \langle 1,1,r \rangle.$$
+
+*Proof.* By [Lemma 2.6,](#page-6-0) we have
+
+$$PM_{m,r} \leq \langle m+r-1 \rangle$$
+.
+
 Hence,
-T ⊕m+r−1 ≅ T ⊗ ⟨m + r − 1⟩ ⊵ T ⊗ PMm,r .
-It remains to prove
-m
 
-T ⊗ PMm,r ⊵ ( ⊕ Th ) ⊗ ⟨1, 1, r⟩.
-h=1
+$$T^{\oplus m+r-1} \cong T \otimes \langle m+r-1 \rangle \trianglerighteq T \otimes PM_{m,r}$$
+.
+
+It remains to prove
+
+$$T \otimes PM_{m,r} \trianglerighteq \left( \bigoplus_{h=1}^{m} T_h \right) \otimes \langle 1, 1, r \rangle.$$
 
 We have
 
-m m
-
-r
-
-T ⊗ PMm,r = ∑ ∑ ∑ Th ⊗ (ei ⊗ e j ⊗ ei+j−1 ) .
-h=1 i=1 j=1
+$$T \otimes \mathrm{PM}_{m,r} = \sum_{h=1}^m \sum_{i=1}^m \sum_{j=1}^r T_h \otimes \left( e_i \otimes e_j \otimes e_{i+j-1} \right).$$
 
 Consider the following three one-parameter families of linear maps:
-2
 
-λ(ε)∶ U ⊗ Fm → U ⊗ Fm ,
-m
+$$\begin{split} &\lambda(\varepsilon) \colon U \otimes \mathbb{F}^m \to U \otimes \mathbb{F}^m, &\lambda(\varepsilon)_{|U \otimes \mathbb{F}e_i} = \varepsilon^{i^2} \operatorname{id}, \\ &\mu(\varepsilon) \colon \left(\bigoplus_{h=1}^m V_h\right) \otimes \mathbb{F}^r \to \left(\bigoplus_{h=1}^m V_h\right) \otimes \mathbb{F}^r, &\mu(\varepsilon)_{|V_h \otimes \mathbb{F}e_j} = \varepsilon^{h^2 + 2h(j-1)} \operatorname{id}, \\ &\nu(\varepsilon) \colon \left(\bigoplus_{h=1}^m W_h\right) \otimes \mathbb{F}^{m+r-1} \to \left(\bigoplus_{h=1}^m W_h\right) \otimes \mathbb{F}^{m+r-1}, &\nu(\varepsilon)_{|W_h \otimes \mathbb{F}e_k} = \varepsilon^{-2hk} \operatorname{id}. \end{split}$$
 
-λ(ε)∣ U⊗Fei = εi id,
+The summand *T<sup>h</sup>* ⊗(*e<sup>i</sup>* ⊗ *e<sup>j</sup>* ⊗ *ei*+*j*−1) ∈ (*U*⊗**F***ei*)⊗(*Vh*⊗**F***ej*)⊗(*Wh*⊗**F***ei*+*j*−1) is scaled by
 
-m
+$$\varepsilon^{i^2+h^2+2h(j-1)-2h(i+j-1)} = \varepsilon^{(i-h)^2}$$
 
-2
+under *λ*(*ε*)⊗ *µ*(*ε*)⊗ *ν*(*ε*). Hence
 
-µ(ε)∶ ( ⊕ Vh ) ⊗ Fr → ( ⊕ Vh ) ⊗ Fr ,
-h=1
-m
+$$(\lambda(\varepsilon)\otimes\mu(\varepsilon)\otimes\nu(\varepsilon))(T\otimes\mathrm{PM}_{m,r})=\sum_{h=1}^{m}\sum_{i=1}^{m}\sum_{j=1}^{r}\varepsilon^{(i-h)^{2}}T_{h}\otimes(e_{i}\otimes e_{j}\otimes e_{i+j-1}).$$
 
-ν(ε)∶ ( ⊕ Wh ) ⊗ F
+Taking the limit as *ε* → 0, we obtain a degeneration
 
-µ(ε)∣ Vh ⊗Fe j = εh +2h(j−1) id,
+$$T \otimes \mathrm{PM}_{m,r} \trianglerighteq S \coloneqq \sum_{h=1}^m \sum_{j=1}^r T_h \otimes (e_h \otimes e_j \otimes e_{h+j-1}) = \sum_{h=1}^m T_h \otimes (e_h \otimes \sum_{j=1}^r (e_j \otimes e_{h+j-1})).$$
 
-h=1
-m+r−1
+For every *h* ∈ [*m*], the summand *T<sup>h</sup>* ⊗(*e<sup>h</sup>* ⊗ ∑ *r j*=1 (*e<sup>j</sup>* ⊗ *eh*+*j*−1)) belongs to the subspace
 
-m
-
-→ ( ⊕ Wh ) ⊗ Fm+r−1 ,
-
-h=1
-
-ν(ε)∣ Wh ⊗Fek = ε−2hk id.
-
-h=1
-
-The summand Th ⊗ (ei ⊗ e j ⊗ ei+j−1 ) ∈ (U⊗Fei ) ⊗ (Vh ⊗Fe j ) ⊗ (Wh ⊗Fei+j−1 ) is scaled by
-2
-
-2
-
-εi +h +2h(j−1)−2h(i+j−1) = ε(i−h)
-
-2
-
-under λ(ε) ⊗ µ(ε) ⊗ ν(ε). Hence
-m m
-
-r
-
-2
-
-(λ(ε) ⊗ µ(ε) ⊗ ν(ε))(T ⊗ PMm,r ) = ∑ ∑ ∑ ε(i−h) Th ⊗ (ei ⊗ e j ⊗ ei+j−1 ).
-h=1 i=1 j=1
-
-Taking the limit as ε → 0, we obtain a degeneration
-m
-
-r
-
-m
-
-r
-
-T ⊗ PMm,r ⊵ S ∶= ∑ ∑ Th ⊗ (eh ⊗ e j ⊗ eh+j−1 ) = ∑ Th ⊗ (eh ⊗ ∑(e j ⊗ eh+j−1 )).
-h=1 j=1
-
-h=1
-
-j=1
-
-For every h ∈ [m], the summand Th ⊗ (eh ⊗ ∑rj=1 (e j ⊗ eh+j−1 )) belongs to the subspace
-(U ⊗ Feh ) ⊗ (Vh ⊗ Fr ) ⊗ (Wh ⊗ Fm+r−1 ) .
-
-9
+$$(U \otimes \mathbb{F}e_h) \otimes (V_h \otimes \mathbb{F}^r) \otimes (W_h \otimes \mathbb{F}^{m+r-1}).$$
 
 ## PDF page 10
 
-In each of the three tensor factors, the displayed subspaces form a direct sum as h varies. This
-shows that the outer sum in the definition of S is a direct sum.
+In each of the three tensor factors, the displayed subspaces form a direct sum as h varies. This shows that the outer sum in the definition of S is a direct sum.
+
 Moreover, by relabeling the basis vectors we get the equivalence
-r
 
-r
-
-eh ⊗ ∑(e j ⊗ eh+j−1 ) ≅ e1 ⊗ ∑(e j ⊗ e j ) ≅ ⟨1, 1, r⟩ .
-j=1
-
-j=1
+$$e_h \otimes \sum_{j=1}^r (e_j \otimes e_{h+j-1}) \cong e_1 \otimes \sum_{j=1}^r (e_j \otimes e_j) \cong \langle 1, 1, r \rangle.$$
 
 Hence,
 
-m
-
-m
-
-T ⊗ PMm,r ⊵ ⊕ (Th ⊗ ⟨1, 1, r⟩) ≅ ( ⊕ Th ) ⊗ ⟨1, 1, r⟩.
-h=1
-
-h=1
+$$T\otimes \mathrm{PM}_{m,r}\trianglerighteq \bigoplus_{h=1}^m (T_h\otimes \langle 1,1,r\rangle)\cong \left(\bigoplus_{h=1}^m T_h\right)\otimes \langle 1,1,r\rangle.$$
 
 This finishes the proof.
-Applying this statement to Kronecker powers of partially direct sums, we get the following
-asymptotic version.
-m
-Lemma 3.5. Let T = |m
-h=1 Th be a partially direct sum, Nh ≥ 0 be integers with N ∶= ∑h=1 Nh their
-N
-) be the multinomial coefficient. Then
-sum and Q ∶= ( N ,...,N
-m
-1
 
-⊕Q
-⊗Nh
-⊵ ( ⊗ Th ) ⊗ ⟨1, 1, Q⟩ .
-h=1
-m
+Applying this statement to Kronecker powers of partially direct sums, we get the following asymptotic version.
 
-(T
+**Lemma 3.5.** Let  $T = \bigoplus_{h=1}^m T_h$  be a partially direct sum,  $N_h \ge 0$  be integers with  $N := \sum_{h=1}^m N_h$  their sum and  $Q := \binom{N}{N_1, \dots, N_m}$  be the multinomial coefficient. Then
 
-⊗N ⊕(2Q−1)
+$$(T^{\otimes N})^{\oplus (2Q-1)} \trianglerighteq \left(\bigotimes_{h=1}^m T_h^{\otimes N_h}\right)^{\oplus Q} \otimes \langle 1, 1, Q \rangle.$$
 
-)
+*Proof.* Consider the Kronecker power  $T^{\otimes N}$ . Using Lemma 3.2, we can prove that
 
-Proof. Consider the Kronecker power T ⊗N . Using Lemma 3.2, we can prove that
-N
+$$T^{\otimes N} = \bigoplus_{i_1, \dots, i_N \in [m]} \bigotimes_{k=1}^N T_{i_k}.$$
 
-T ⊗N =
+Let I be the set of all tuples  $(i_1, ..., i_N)$  that contain exactly  $N_h$  elements equal to h for all  $h \in [m]$ . The tuples in I are permutations of each other, and the number of tuples in I is Q. Restricting to the index tuples in I, we get
 
-|
-
-⊗ Tik .
-
-i1 ,...,i N ∈[m] k=1
-
-Let I be the set of all tuples (i1 , . . . , i N ) that contain exactly Nh elements equal to h for all h ∈ [m].
-The tuples in I are permutations of each other, and the number of tuples in I is Q. Restricting
-to the index tuples in I, we get
-N
-
-T ⊗N ≥
-
-|
-
-⊗ Tik .
-
-(i1 ,...,i N )∈I k=1
+$$T^{\otimes N} \ge \bigoplus_{(i_1,\dots,i_N)\in I} \bigotimes_{k=1}^N T_{i_k}.$$
 
 Applying Lemma 3.4 to the right-hand side, we obtain a degeneration
-⊕(2Q−1)
 
-(T
+$$(T^{\otimes N})^{\oplus (2Q-1)} \geq \left(\bigoplus_{(i_1,\dots,i_N)\in I} \bigotimes_{k=1}^N T_{i_k}\right)^{\oplus (2Q-1)} \geq \left(\bigoplus_{(i_1,\dots,i_N)\in I} \bigotimes_{k=1}^N T_{i_k}\right) \otimes \langle 1,1,Q\rangle.$$
 
-⊗N ⊕(2Q−1)
+Now, note that the Kronecker products  $\bigotimes_{k=1}^{N} T_{i_k}$  for  $(i_1, \ldots, i_N) \in I$  are obtained from each other by permuting the factors, and are therefore equivalent. The product corresponding to the sorted tuple is  $\bigotimes_{h=1}^{m} T_h^{\otimes N_h}$ . Hence
 
-)
-
-N
-⎛
-⎞
-≥
-⊗ Tik
-|
-⎝(i1 ,...,i N )∈I k=1 ⎠
-
-⊵
-
-N
-⎛
-⎞
-⊕ ⊗ Tik ⊗ ⟨1, 1, Q⟩ .
-⎝(i1 ,...,i N )∈I k=1 ⎠
-
-N
-Now, note that the Kronecker products ⊗k=1
-Tik for (i1 , . . . , i N ) ∈ I are obtained from each
-other by permuting the factors, and are therefore equivalent. The product corresponding to
-⊗Nh
-the sorted tuple is ⊗m
-. Hence
-h=1 Th
-⊕Q
-
-N
-m
-⎛
-⎞
-⊗N
-⊕ ⊗ Tik ⊗ ⟨1, 1, Q⟩ ≅ ( ⊗ Th h )
-⎝(i1 ,...,i N )∈I k=1 ⎠
-h=1
-
-⊗ ⟨1, 1, Q⟩ ,
+$$\left(\bigoplus_{(i_1,\dots,i_N)\in I}\bigotimes_{k=1}^N T_{i_k}\right)\otimes\langle 1,1,Q\rangle\cong \left(\bigotimes_{h=1}^m T_h^{\otimes N_h}\right)^{\oplus Q}\otimes\langle 1,1,Q\rangle,$$
 
 and we obtain the required statement.
 
-4
+## 4 Fractional symmetrized value
 
-Fractional symmetrized value
-
-Many matrix multiplication algorithms are based on the asymptotic sum inequality of Schönhage (also known as the τ-theorem), which derives a bound on ω from a bound on the border
-rank or asymptotic rank of a direct sum of matrix multiplication tensors. Algorithms using intermediate tensors, such as the Coppersmith–Winograd algorithm, use various constructions
-
-10
+Many matrix multiplication algorithms are based on the asymptotic sum inequality of Schönhage (also known as the  $\tau$ -theorem), which derives a bound on  $\omega$  from a bound on the border rank or asymptotic rank of a direct sum of matrix multiplication tensors. Algorithms using intermediate tensors, such as the Coppersmith–Winograd algorithm, use various constructions
 
 ## PDF page 11
 
-to distill a direct sum of matrix multiplication tensors from Kronecker powers of an intermediate tensor. Coppersmith and Winograd [CW90] define a tensor invariant, called the value,
-which measures the asymptotic average value of matrix multiplication tensors distillable per
-Kronecker factor. We introduce a variation of this τ-value that accounts for possible preprocessing by taking a Kronecker product with another tensor, as in the separation construction of
-the previous section.
-Definition 4.1. For a tensor T ∈ U ⊗ V ⊗ W its Kronecker symmetrization is
-T ⊗S3 ∶= ⊗ π ⋅ T.
-π∈S3
+to distill a direct sum of matrix multiplication tensors from Kronecker powers of an intermediate tensor. Coppersmith and Winograd [CW90] define a tensor invariant, called the *value*, which measures the asymptotic average value of matrix multiplication tensors distillable per Kronecker factor. We introduce a variation of this  $\tau$ -value that accounts for possible preprocessing by taking a Kronecker product with another tensor, as in the separation construction of the previous section.
 
-Lemma 4.2. The following properties of the Kronecker symmetrization are true:
-1. (π ⋅ T)⊗S3 ≅ T ⊗S3 for π ∈ S3 ;
-2. (T ⊗ S)⊗S3 ≅ T ⊗S3 ⊗ S⊗S3 ;
-⊕r6
+**Definition 4.1.** *For a tensor*  $T \in U \otimes V \otimes W$  *its* Kronecker symmetrization *is* 
 
-3. (T ⊕r )⊗S3 ≅ (T ⊗S3 )
-4. ⟨ℓ, m, n⟩
+$$T^{\otimes \mathfrak{S}_3} \coloneqq \bigotimes_{\pi \in \mathfrak{S}_3} \pi \cdot T.$$
 
-⊗S3
+**Lemma 4.2.** The following properties of the Kronecker symmetrization are true:
 
-= ⟨r6 ⟩;
-
-⊗S3
-
-; in particular, ⟨r⟩
-
-≅ ⟨(ℓmn)2 , (ℓmn)2 , (ℓmn)2 ⟩.
+- 1.  $(\pi \cdot T)^{\otimes \mathfrak{S}_3} \cong T^{\otimes \mathfrak{S}_3}$  for  $\pi \in \mathfrak{S}_3$ ;
+- 2.  $(T \otimes S)^{\otimes \mathfrak{S}_3} \cong T^{\otimes \mathfrak{S}_3} \otimes S^{\otimes \mathfrak{S}_3}$ ;
+- 3.  $(T^{\oplus r})^{\otimes \mathfrak{S}_3} \cong (T^{\otimes \mathfrak{S}_3})^{\oplus r^6}$ ; in particular,  $\langle r \rangle^{\otimes \mathfrak{S}_3} = \langle r^6 \rangle$ ;
+- 4.  $\langle \ell, m, n \rangle^{\otimes \mathfrak{S}_3} \cong \langle (\ell m n)^2, (\ell m n)^2, (\ell m n)^2 \rangle$ .
 
 Proof. Straightforward.
-Definition 4.3. For τ > 0, define the fractional symmetrized τ-value of T as
-√
-R
-⎧
-⎫
-⎪
-⎪ 6N ab3τ RRRRR
-⎪
-⊕c
-⊕a ⎪
-⊗S3 ⊗N
-Vτ (T) =
-sup
-⎨
-⟨d,
-d,
-d⟩
-⊗
-(T
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬
-R
-R
-3τ
-R
-⎪
-⎪
-cd RR
-⎪
-a,b,c,d,N∈Z≥1 ⎪
-⎩
-⎭
-R
-where the supremum is taken in [0, +∞]; in particular, Vτ (0) = 0.
-For T ≠ 0, the a = b = c = d = N = 1 case is admissible and hence Vτ (T) ≥ 1.
-Remark 4.4. The use of the exponent 3τ is consistent with the previous definitions of value, e.g.,
-[CW90], which assign the value (ℓmn)τ to the matrix multiplication tensor ⟨ℓ, m, n⟩.
-Lemma 4.5. Suppose T ≠ 0. Then Vτ (T) = +∞ for all τ ∈ R>0 ∖ [ 32 , ω3 ].
-Proof. First assume that τ > ω/3. Eq. (2.6) implies ⟨n, n, n⟩ ≤ ⟨nω+o(1) ⟩ ≅ ⟨1, 1, 1⟩⊕n
-⟨1, 1, 1⟩⊕n
 
-ω+o(1)
+**Definition 4.3.** *For*  $\tau$  > 0*, define the* fractional symmetrized  $\tau$ -value of T as
 
-ω+o(1)
+$$V_{\tau}(T) = \sup_{a,b,c,d,N \in \mathbb{Z}_{\geq 1}} \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \, \middle| \, \langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\}$$
 
-. Hence,
+where the supremum is taken in  $[0, +\infty]$ ; in particular,  $V_{\tau}(0) = 0$ .
 
-⊗ T ⊗S3 ⊵ ⟨n, n, n⟩
+For  $T \neq 0$ , the a = b = c = d = N = 1 case is admissible and hence  $V_{\tau}(T) \geq 1$ .
 
-for every nonzero tensor T. Thus,
-Vτ (T) ≥ sup
-n≥1
+**Remark 4.4.** The use of the exponent  $3\tau$  is consistent with the previous definitions of value, e.g., [CW90], which assign the value  $(\ell mn)^{\tau}$  to the matrix multiplication tensor  $(\ell, m, n)$ .
 
-nτ/2
-n(ω+o(1))/6
+**Lemma 4.5.** Suppose  $T \neq 0$ . Then  $V_{\tau}(T) = +\infty$  for all  $\tau \in \mathbb{R}_{>0} \setminus \left[\frac{2}{3}, \frac{\omega}{3}\right]$ .
 
-= +∞.
+*Proof.* First assume that  $\tau > \omega/3$ . Eq. (2.6) implies  $\langle n, n, n \rangle \le \langle n^{\omega + o(1)} \rangle \cong \langle 1, 1, 1 \rangle^{\oplus n^{\omega + o(1)}}$ . Hence,
 
-Now assume that 0 < τ < 2/3. By [Str87, Theorem 6.6] (see also [KMZ20, Theorem 3]), we
-have Q(⟨n, n, n⟩) ≥ ⌈3n2 /4⌉ for every n ≥ 1. This implies
-2
+$$(1,1,1)^{\oplus n^{\omega+o(1)}} \otimes T^{\otimes \mathfrak{S}_3} \trianglerighteq (n,n,n)$$
 
-⟨n, n, n⟩ ⊵ ⟨⌈3n2 /4⌉⟩ ≅ ⟨1, 1, 1⟩⊕⌈3n /4⌉ .
-Thus, for every nonzero tensor T we have
-2
+for every nonzero tensor *T*. Thus,
 
-⟨n, n, n⟩ ⊗ T ⊗S3 ⊵ ⟨1, 1, 1⟩⊕⌈3n /4⌉
+$$V_{\tau}(T) \ge \sup_{n \ge 1} \frac{n^{\tau/2}}{n^{(\omega + o(1))/6}} = +\infty.$$
+
+Now assume that  $0 < \tau < 2/3$ . By [Str87, Theorem 6.6] (see also [KMZ20, Theorem 3]), we have  $Q(\langle n, n, n \rangle) \ge \lceil 3n^2/4 \rceil$  for every  $n \ge 1$ . This implies
+
+$$\langle n, n, n \rangle \ge \langle \lceil 3n^2/4 \rceil \rangle \cong \langle 1, 1, 1 \rangle^{\oplus \lceil 3n^2/4 \rceil}.$$
+
+Thus, for every nonzero tensor *T* we have
+
+$$\langle n,n,n\rangle\otimes T^{\otimes\mathfrak{S}_3}\trianglerighteq\langle 1,1,1\rangle^{\oplus\lceil 3n^2/4\rceil}$$
+
 so
 
-3n1/3
-= +∞.
-τ/2
-n≥1 4n
-
-Vτ (T) ≥ sup
-
-11
+$$V_{\tau}(T) \ge \sup_{n \ge 1} \frac{3n^{1/3}}{4n^{\tau/2}} = +\infty.$$
 
 ## PDF page 12
 
-Lemma 4.6. For every τ > 0, the following properties of the fractional symmetrized value are true:
-1. If T ⊵ S, then Vτ (T) ≥ Vτ (S);
-2. Vτ (π ⋅ T) = Vτ (T) for all π ∈ S3 ;
-3. Vτ (T ⊗n ) = Vτ (T)n for all integers n ≥ 1;
-4. Vτ (T ⊗ S) ≥ Vτ (T) ⋅ Vτ (S) (assuming 0 ⋅ ∞ = 0);
-5. Vτ (⟨r⟩ ⊗ T) = rVτ (T);
-6. Vτ (⟨ℓ, m, n⟩ ⊗ T) = (ℓmn)τ Vτ (T);
-Proof. (1): The assumption T ⊵ S implies that ⟨d, d, d⟩⊕c ⊗ (T ⊗S3 )⊗N ⊵ ⟨d, d, d⟩⊕c ⊗ (S⊗S3 )⊗N ,
-and hence the set over which the supremum is taken in the definition of Vτ (T) includes that
-of Vτ (S).
-(2): This follows directly from the definition and Lemma 4.2 (1).
-′
-′
-′
-(4): If ⟨d, d, d⟩⊕c ⊗ (T ⊗S3 )⊗N ⊵ ⟨b, b, b⟩⊕a and ⟨d′ , d′ , d′ ⟩⊕c ⊗ (S⊗S3 )⊗N ⊵ ⟨b′ , b′ , b′ ⟩⊕a , then
-′
+**Lemma 4.6.** For every  $\tau > 0$ , the following properties of the fractional symmetrized value are true:
 
-′
+- 1. If  $T \supseteq S$ , then  $V_{\tau}(T) \ge V_{\tau}(S)$ ;
+- 2.  $V_{\tau}(\pi \cdot T) = V_{\tau}(T)$  for all  $\pi \in \mathfrak{S}_3$ ;
+- 3.  $V_{\tau}(T^{\otimes n}) = V_{\tau}(T)^n$  for all integers  $n \geq 1$ ;
+- 4.  $V_{\tau}(T \otimes S) \geq V_{\tau}(T) \cdot V_{\tau}(S)$  (assuming  $0 \cdot \infty = 0$ );
+- 5.  $V_{\tau}(\langle r \rangle \otimes T) = rV_{\tau}(T);$
+- 6.  $V_{\tau}(\langle \ell, m, n \rangle \otimes T) = (\ell m n)^{\tau} V_{\tau}(T);$
 
-′
+*Proof.* (1): The assumption  $T \trianglerighteq S$  implies that  $\langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle d,d,d \rangle^{\oplus c} \otimes (S^{\otimes \mathfrak{S}_3})^{\otimes N}$ , and hence the set over which the supremum is taken in the definition of  $V_{\tau}(T)$  includes that of  $V_{\tau}(S)$ .
 
-⟨d N d′N , d N d′N , d N d′N ⟩⊕c
-⊗N ′
+- (2): This follows directly from the definition and Lemma 4.2 (1).
+- (4): If  $(d,d,d)^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \supseteq (b,b,b)^{\oplus a}$  and  $(d',d',d')^{\oplus c'} \otimes (S^{\otimes \mathfrak{S}_3})^{\otimes N'} \trianglerighteq (b',b',b')^{\oplus a'}$ , then
 
-≅ (⟨d, d, d⟩⊕c ⊗ (T ⊗S3 )⊗N )
-⊗N ′
-
-⊵ (⟨b, b, b⟩⊕a )
-′
-
-′
-
-N ′ ′N
-
-c
-
-⊗ ((T ⊗ S)⊗S3 )⊗NN
-′
-
-′
-′
-
-⊗N
-
-⊗ (⟨d′ , d′ , d′ ⟩⊕c ⊗ (S⊗S3 )⊗N )
-′
-
-⊗N
-
-⊗ (⟨b′ , b′ , b′ ⟩⊕a )
-′
-
-≅ ⟨b N b′N , b N b′N , b N b′N ⟩⊕a
-
-N ′ ′N
-
-a
-
-.
+$$\begin{split} & \langle d^{N'}d'^{N}, d^{N'}d'^{N}, d^{N'}d'^{N} \rangle^{\oplus c^{N'}c'^{N}} \otimes ((T \otimes S)^{\otimes \mathfrak{S}_{3}})^{\otimes NN'} \\ & \cong \left( \langle d, d, d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_{3}})^{\otimes N} \right)^{\otimes N'} \otimes \left( \langle d', d', d' \rangle^{\oplus c'} \otimes (S^{\otimes \mathfrak{S}_{3}})^{\otimes N'} \right)^{\otimes N} \\ & \trianglerighteq \left( \langle b, b, b \rangle^{\oplus a} \right)^{\otimes N'} \otimes \left( \langle b', b', b' \rangle^{\oplus a'} \right)^{\otimes N} \\ & \cong \langle b^{N'}b'^{N}, b^{N'}b'^{N}, b^{N'}b'^{N} \rangle^{\oplus a^{N'}a'^{N}}. \end{split}$$
 
 This implies that
-Vτ (T ⊗ S) ≥
 
-¿
-Á a N ′ a′N (b N ′ b′N )3τ
-Á
-À
-′
-′
-c N c′N (d N d′N )3τ
+$$\begin{split} V_{\tau}(T \otimes S) &\geq \sup_{\substack{\langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_{3}}) \otimes^{N} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \\ \langle d',d',d' \rangle^{\oplus c'} \otimes (S^{\otimes \mathfrak{S}_{3}}) \otimes^{N'} \trianglerighteq \langle b',b',b' \rangle^{\oplus a'}}} \\ &= \begin{pmatrix} \sup_{\substack{(d,d,d) \cong c \otimes (T^{\otimes \mathfrak{S}_{3}}) \otimes^{N} \trianglerighteq \langle b',b',b' \rangle^{\oplus a'} \\ \langle d',d',d' \rangle^{\oplus c'} \otimes (S^{\otimes \mathfrak{S}_{3}}) \otimes^{N} \trianglerighteq \langle b,b,b \rangle^{\oplus a}} \end{pmatrix} \begin{pmatrix} \sup_{\substack{(d',d',d') \cong c' \otimes (S^{\otimes \mathfrak{S}_{3}}) \otimes^{N'} \trianglerighteq \langle b',b',b' \rangle^{\oplus a'} \\ \langle d',d',d' \rangle^{\oplus c'} \otimes (S^{\otimes \mathfrak{S}_{3}}) \otimes^{N'} \trianglerighteq \langle b',b',b' \rangle^{\oplus a'}} \end{pmatrix} = V_{\tau}(T) \cdot V_{\tau}(S). \end{split}$$
 
-6NN ′
+(3): One direction  $V_{\tau}(T^{\otimes n}) \geq V_{\tau}(T)^n$  follows from (4). The converse inequality is proved by
 
-sup
-
-⟨d,d,d⟩⊕c ⊗(T ⊗S3 )⊗N ⊵⟨b,b,b⟩⊕a
-⊕c′
-
-⟨d′ ,d′ ,d′ ⟩
-
-′
-
-⊗(S⊗S3 )⊗N ⊵⟨b′ ,b′ ,b′ ⟩
-
-⊕a′
-
-√
-√
-⎛
-3τ ⎞ ⎛
-a′ b′3τ ⎞
-6N ′
-6N ab
-⎟
-⎜
-⎟
-sup
-=⎜
-sup
-cd3τ ⎠ ⎝ ′ ′ ′ ⊕c′
-c′ d′3τ ⎠
-′
-′
-⎝⟨d,d,d⟩⊕c ⊗(T⊗S3 )⊗N ⊵⟨b,b,b⟩⊕a
-⟨d ,d ,d ⟩ ⊗(S⊗S3 )⊗N ⊵⟨b′ ,b′ ,b′ ⟩⊕a
-= Vτ (T) ⋅ Vτ (S).
-(3): One direction Vτ (T ⊗n ) ≥ Vτ (T)n follows from (4). The converse inequality is proved by
-Vτ (T
-
-⊗n
-
-√
-R
-⎧
-⎫
-⎪
-⎪ 6N ab3τ RRRRR
-⎪
-⊕c
-⊕a ⎪
-⊗S3 ⊗nN
-) = sup ⎨
-⟨d,
-d,
-d⟩
-⊗
-(T
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬
-R
-⎪
-⎪
-cd3τ RRRR
-⎪
-⎪
-⎩
-⎭
-R
-√
-R
-⎫ n
-⎧
-R
-⎪
-⎛
-⎪⎞
-⎪ 6nN ab3τ RRRR
-⊕c
-⊕a ⎪
-⊗S3 ⊗nN
-⟨d, d, d⟩ ⊗ (T
-)
-⊵ ⟨b, b, b⟩ ⎬
-= sup ⎨
-R
-R
-3τ
-⎪
-⎪
-cd RRR
-⎠
-⎝
-⎪
-⎪
-⎭
-⎩
-R
-√
-R
-⎧
-⎫ n
-⎪
-⎛
-⎪ 6N′ ab3τ RRRRR
-⎪⎞
-⊕c
-⊕a ⎪
-⊗S3 ⊗N ′
-≤ sup ⎨
-⟨d, d, d⟩ ⊗ (T
-)
-⊵ ⟨b, b, b⟩ ⎬ = Vτ (T)n .
-R
-R
-3τ
-⎪
-⎪
-cd RRR
-⎝
-⎠
-⎪
-⎪
-⎩
-⎭
-R
+$$\begin{split} V_{\tau}(T^{\otimes n}) &= \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \middle| \langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes nN} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\} \\ &= \left( \sup \left\{ \sqrt[6nN]{\frac{ab^{3\tau}}{cd^{3\tau}}} \middle| \langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes nN} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\} \right)^n \\ &\leq \left( \sup \left\{ \sqrt[6N']{\frac{ab^{3\tau}}{cd^{3\tau}}} \middle| \langle d,d,d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N'} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\} \right)^n = V_{\tau}(T)^n. \end{split}$$
 
 (5): By using Lemma 4.2 (2) and (3), we have
-√
-R
-⎫
-⎧
-⎪
-⎪ 6N ab3τ RRRRR
-⎪
-⊕c
-⊕a ⎪
-⊗S3 ⊗N
-Vτ (⟨r⟩ ⊗ T) = sup ⎨
-⟨d,
-d,
-d⟩
-⊗
-((⟨r⟩
-⊗
-T)
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬
-R
-R
-3τ
-⎪
-⎪
-cd RRR
-⎪
-⎪
-⎩
-⎭
-R
-√
-R
-⎫
-⎧
-R
-3τ
-⎪
-⎪ 6N ab RRRR
-⎪
-⊕a ⎪
-6N
-⊗S3 ⊗N
-⟨d,
-d,
-d⟩
-⊗
-⟨c⟩
-⊗
-⟨r
-⟩
-⊗
-(T
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬
-= sup ⎨
-R
-R
-3τ
-⎪
-⎪
-R
-cd RR
-⎪
-⎪
-⎭
-⎩
-R
 
-12
+$$\begin{split} V_{\tau}(\langle r \rangle \otimes T) &= \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \left| \langle d, d, d \rangle^{\oplus c} \otimes ((\langle r \rangle \otimes T)^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a} \right. \right\} \\ &= \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \left| \langle d, d, d \rangle \otimes \langle c \rangle \otimes \langle r^{6N} \rangle \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a} \right. \right\} \end{split}$$
 
 ## PDF page 13
 
-¿
-⎧
-⎫
-RR
-⎪
-⎪
-⎪
-ab3τ RRRR
-⎪ 6NÁ
-⎪
-⊕cr6N
-⊕a ⎪
-⊗S3 ⊗N
-Á
-À
-= r sup ⎨
-R
-⟨d,
-d,
-d⟩
-⊗
-(T
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬.
-R
-6N )d3τ RR
-⎪
-⎪
-(cr
-⎪
-⎪
-RRR
-⎪
-⎪
-⎩
-⎭
-Therefore, Vτ (⟨r⟩ ⊗ T) ≤ rVτ (T) follows by restricting c to be a multiple of r6N in the definition
-⊕c
-⊕a
-of Vτ (T), while Vτ (⟨r⟩ ⊗ T) ≥ rVτ (T) follows because ⟨d, d, d⟩ ⊗ (T ⊗S3 )⊗N ⊵ ⟨b, b, b⟩ im6N
-plies, by taking the Kronecker product with ⟨r6N ⟩ on both sides, that ⟨d, d, d⟩⊕cr ⊗ (T ⊗S3 )⊗N ⊵
-6N
+$$= r \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{(cr^{6N})d^{3\tau}}} \left| \langle d,d,d \rangle^{\oplus cr^{6N}} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b,b,b \rangle^{\oplus a} \right\}.$$
 
-⟨b, b, b⟩⊕ar .
-(6): The proof proceeds similarly to (5). Set L ∶= ℓmn. Then,
-Vτ (⟨ℓ, m, n⟩ ⊗ T)
-√
-R
-⎧
-⎫
-⎪
-⎪ 6N ab3τ RRRRR
-⎪
-⊕c
-⊕a ⎪
-⊗S3 ⊗N
-= sup ⎨
-⟨d,
-d,
-d⟩
-⊗
-((⟨
-ℓ
-,
-m,
-n⟩
-⊗
-T)
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬
-R
-R
-3τ
-R
-⎪
-⎪
-cd RR
-⎪
-⎪
-⎩
-⎭
-R
-√
-R
-⎫
-⎧
-R
-3τ
-R
-⎪
-⎪
-⎪ 6N ab RRR
-⊕c
-⊕a ⎪
-2N 2N 2N
-⊗S3 ⊗N
-⟨d, d, d⟩ ⊗ ⟨L , L , L ⟩ ⊗ (T
-)
-⊵ ⟨b, b, b⟩ ⎬
-= sup ⎨
-3τ RRR
-⎪
-⎪
-cd
-⎪
-RRR
-⎪
-⎭
-⎩
-¿
-⎧
-⎫
-R
-R
-⎪
-⎪
-R
-3τ
-⎪
-RRR
-ab
-⎪ 6NÁ
-⎪
-⊕a ⎪
-2N
-2N
-2N ⊕c
-τ
-⊗S3 ⊗N
-Á
-À
-⟨dL
-⟩
-R
-,
-dL
-,
-dL
-= L sup ⎨
-⊗
-(T
-)
-⊵
-⟨b,
-b,
-b⟩
-⎬,
-R
-2N
-3τ
-R
-⎪
-⎪
-c(dL ) RR
-⎪
-⎪
-⎪
-⎪
-R
-R
-⎩
-⎭
-where we used Lemma 4.2 (2,4). Then, Vτ (⟨ℓ, m, n⟩ ⊗ T) ≤ Lτ Vτ (T) follows by restricting
-d to be a multiple of L2N in the definition of Vτ (T), while Vτ (⟨ℓ, m, n⟩ ⊗ T) ≥ Lτ Vτ (T) fol⊕c
-⊕a
-lows because ⟨d, d, d⟩ ⊗ (T ⊗S3 )⊗N ⊵ ⟨b, b, b⟩ implies ⟨dL2N , dL2N , dL2N ⟩⊕c ⊗ (T ⊗S3 )⊗N ⊵
-⟨bL2N , bL2N , bL2N ⟩⊕a .
-To use our variant of the τ-value to derive bounds on the matrix multiplication exponent,
-we need to relate it to the asymptotic rank of the tensor. While we only need the inequality
-̃
-Vω/3 (T) ≤ R(T)
-for the main result, we prove a slightly stronger statement below for completeness.
-Lemma 4.7. Vτ (⟨1⟩) = 1 for all 23 ≤ τ ≤ ω3 .
-Proof. We first note that ⟨1⟩⊗S3 = ⟨1⟩ and ⟨1⟩⊗N = ⟨1⟩. The lower bound follows from the trivial
-degeneration ⟨1, 1, 1⟩⊕1 ⊗ ⟨1⟩ ⊵ ⟨1, 1, 1⟩⊕1 .
-⊕c
+Therefore,  $V_{\tau}(\langle r \rangle \otimes T) \leq rV_{\tau}(T)$  follows by restricting c to be a multiple of  $r^{6N}$  in the definition of  $V_{\tau}(T)$ , while  $V_{\tau}(\langle r \rangle \otimes T) \geq rV_{\tau}(T)$  follows because  $\langle d, d, d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a}$  implies, by taking the Kronecker product with  $\langle r^{6N} \rangle$  on both sides, that  $\langle d, d, d \rangle^{\oplus cr^{6N}} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus ar^{6N}}$ .
 
-We now prove the upper bound. Suppose ⟨d, d, d⟩
-consider two cases: if b ≤ d, then
+(6): The proof proceeds similarly to (5). Set  $L = \ell mn$ . Then,
 
-⊗ ⟨1⟩ ⊵ ⟨b, b, b⟩
+$$V_{\tau}(\langle \ell, m, n \rangle \otimes T)$$
 
-⊕a
+$$= \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \middle| \langle d, d, d \rangle^{\oplus c} \otimes ((\langle \ell, m, n \rangle \otimes T)^{\otimes \mathfrak{S}_{3}})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a} \right\}$$
 
-3τ
+$$= \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{cd^{3\tau}}} \middle| \langle d, d, d \rangle^{\oplus c} \otimes \langle L^{2N}, L^{2N}, L^{2N} \rangle \otimes (T^{\otimes \mathfrak{S}_{3}})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a} \right\}$$
 
-ab
-. To prove that cd
-3τ ≤ 1,
+$$= L^{\tau} \sup \left\{ \sqrt[6N]{\frac{ab^{3\tau}}{c(dL^{2N})^{3\tau}}} \middle| \langle dL^{2N}, dL^{2N}, dL^{2N} \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_{3}})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a} \right\},$$
 
-ab3τ a b 3τ a b 2 ab2
-= ( ) ≤ ( ) = 2 ≤1
-cd3τ c d
-c d
-cd
-where the last inequality is obtained by comparing the flattening ranks of both sides of the
-degeneration, and if b > d, then
-ab3τ a b 3τ a b ω abω
-= ( ) ≤ ( ) = ω ≤1
-cd3τ c d
-c d
-cd
-where the last inequality is obtained by comparing the asymptotic ranks of both sides of the
-degeneration given by Lemma 2.7. It follows that Vτ (⟨1⟩) ≤ 1 as the supremum of a set of
-elements bounded from above by 1.
-Corollary 4.8. Vτ (⟨r⟩) = r and Vτ (⟨ℓ, m, n⟩) = (ℓmn)τ for all 23 ≤ τ ≤ ω3 .
-Proof. Use Lemma 4.6 (5,6) with T = ⟨1⟩.
-̃
-̃
-Corollary 4.9. Q(T)
-≤ Vτ (T) ≤ R(T)
-for all 23 ≤ τ ≤ ω3 .
+where we used Lemma 4.2 (2,4). Then,  $V_{\tau}(\langle \ell, m, n \rangle \otimes T) \leq L^{\tau}V_{\tau}(T)$  follows by restricting d to be a multiple of  $L^{2N}$  in the definition of  $V_{\tau}(T)$ , while  $V_{\tau}(\langle \ell, m, n \rangle \otimes T) \geq L^{\tau}V_{\tau}(T)$  follows because  $\langle d, d, d \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle b, b, b \rangle^{\oplus a}$  implies  $\langle dL^{2N}, dL^{2N}, dL^{2N} \rangle^{\oplus c} \otimes (T^{\otimes \mathfrak{S}_3})^{\otimes N} \trianglerighteq \langle bL^{2N}, bL^{2N}, bL^{2N} \rangle^{\oplus a}$ .
 
-13
+To use our variant of the  $\tau$ -value to derive bounds on the matrix multiplication exponent, we need to relate it to the asymptotic rank of the tensor. While we only need the inequality  $V_{\omega/3}(T) \leq \widetilde{\mathbb{R}}(T)$  for the main result, we prove a slightly stronger statement below for completeness.
+
+**Lemma 4.7.**  $V_{\tau}(\langle 1 \rangle) = 1$  for all  $\frac{2}{3} \leq \tau \leq \frac{\omega}{3}$ .
+
+*Proof.* We first note that  $\langle 1 \rangle^{\otimes \mathfrak{S}_3} = \langle 1 \rangle$  and  $\langle 1 \rangle^{\otimes N} = \langle 1 \rangle$ . The lower bound follows from the trivial degeneration  $\langle 1,1,1 \rangle^{\oplus 1} \otimes \langle 1 \rangle \trianglerighteq \langle 1,1,1 \rangle^{\oplus 1}$ .
+
+We now prove the upper bound. Suppose  $\langle d,d,d\rangle^{\oplus c}\otimes\langle 1\rangle \trianglerighteq \langle b,b,b\rangle^{\oplus a}$ . To prove that  $\frac{ab^{3\tau}}{cd^{3\tau}}\leq 1$ , consider two cases: if  $b\leq d$ , then
+
+$$\frac{ab^{3\tau}}{cd^{3\tau}} = \frac{a}{c} \left(\frac{b}{d}\right)^{3\tau} \le \frac{a}{c} \left(\frac{b}{d}\right)^2 = \frac{ab^2}{cd^2} \le 1$$
+
+where the last inequality is obtained by comparing the flattening ranks of both sides of the degeneration, and if b > d, then
+
+$$\frac{ab^{3\tau}}{cd^{3\tau}} = \frac{a}{c} \left(\frac{b}{d}\right)^{3\tau} \le \frac{a}{c} \left(\frac{b}{d}\right)^{\omega} = \frac{ab^{\omega}}{cd^{\omega}} \le 1$$
+
+where the last inequality is obtained by comparing the asymptotic ranks of both sides of the degeneration given by Lemma 2.7. It follows that  $V_{\tau}(\langle 1 \rangle) \leq 1$  as the supremum of a set of elements bounded from above by 1.
+
+**Corollary 4.8.**  $V_{\tau}(\langle r \rangle) = r$  and  $V_{\tau}(\langle \ell, m, n \rangle) = (\ell m n)^{\tau}$  for all  $\frac{2}{3} \leq \tau \leq \frac{\omega}{3}$ .
+
+*Proof.* Use Lemma 4.6 (5,6) with  $T = \langle 1 \rangle$ .
+
+**Corollary 4.9.**  $\widetilde{Q}(T) \leq V_{\tau}(T) \leq \widetilde{R}(T)$  for all  $\frac{2}{3} \leq \tau \leq \frac{\omega}{3}$ .
 
 ## PDF page 14
 
-Proof. By Lemma 4.6 (1,3) and Corollary 4.8, we have
-Q(T ⊗N ) ≤ Vτ (T ⊗N ) = Vτ (T) N ≤ R(T ⊗N ).
-Taking N-th roots and supremum on the left-hand side and infimum on the right-hand side
-yields
-̃
-Q(T) = sup Q(T ⊗N )1/N ≤ Vτ (T)
+*Proof.* By Lemma 4.6 (1,3) and Corollary 4.8, we have
 
-̃
-R(T) = inf R(T ⊗N )1/N ≥ Vτ (T),
+$$Q(T^{\otimes N}) \leq V_{\tau}(T^{\otimes N}) = V_{\tau}(T)^{N} \leq R(T^{\otimes N}).$$
 
-and
+Taking N-th roots and supremum on the left-hand side and infimum on the right-hand side yields
 
-N≥1
-
-N≥1
+$$\widetilde{\mathrm{Q}}(T) = \sup_{N \geq 1} \mathrm{Q}(T^{\otimes N})^{1/N} \leq V_{\tau}(T) \qquad \text{and} \qquad \widetilde{\mathrm{R}}(T) = \inf_{N \geq 1} \mathrm{R}(T^{\otimes N})^{1/N} \geq V_{\tau}(T),$$
 
 which finishes the proof.
-Now we can use the separation from Lemma 3.5 to prove a lower bound on the value
-of a partially direct sum. This replaces [OAI26, Corollary 3.2] which proves the analogous
-statement for spectral points (referred to as “tensor characters” in the OpenAI paper).
-Lemma 4.10. Let 32 ≤ τ ≤ ω3 and T = |m
-h=1 Th . Then for every probability distribution q on [m] we
-have
-m
 
-Vτ (T) ≥ 2τH(q) ∏ Vτ (Th )qh .
-h=1
+Now we can use the separation from Lemma 3.5 to prove a lower bound on the value of a partially direct sum. This replaces [OAI26, Corollary 3.2] which proves the analogous statement for spectral points (referred to as "tensor characters" in the OpenAI paper).
 
-Proof. Consider first a rational probability distribution with qi = KKi , where K1 , . . . , Km are nonnegative integers and K ∶= K1 + ⋅ ⋅ ⋅ + Km . Applying Lemma 3.5 with N = nK and Ni = qi N = nKi ,
-we obtain
-m
+**Lemma 4.10.** Let  $\frac{2}{3} \le \tau \le \frac{\omega}{3}$  and  $T = \bigoplus_{h=1}^{m} T_h$ . Then for every probability distribution q on [m] we have
 
-⊗q N
+$$V_{\tau}(T) \geq 2^{\tau H(q)} \prod_{h=1}^{m} V_{\tau}(T_h)^{q_h}.$$
 
-(T ⊗N )⊕2Q(N) ≥ (T ⊗N )⊕(2Q(N)−1) ⊵ ( ⊗ Th h )⊕Q(N) ⊗ ⟨1, 1, Q(N)⟩
-h=1
+*Proof.* Consider first a rational probability distribution with  $q_i = \frac{K_i}{K}$ , where  $K_1, \ldots, K_m$  are nonnegative integers and  $K := K_1 + \cdots + K_m$ . Applying Lemma 3.5 with N = nK and  $N_i = q_iN = nK_i$ , we obtain
 
-N
-) = 2 NH(q)+o(N) as N → ∞.
-where Q(N) = (q⋅N
-Using basic properties of Vτ from Lemma 4.6, we have
-m
+$$(T^{\otimes N})^{\oplus 2Q(N)} \ge (T^{\otimes N})^{\oplus (2Q(N)-1)} \ge (\bigotimes_{h=1}^m T_h^{\otimes q_h N})^{\oplus Q(N)} \otimes \langle 1, 1, Q(N) \rangle$$
 
-⊗q N
+where  $Q(N) = \binom{N}{q \cdot N} = 2^{NH(q) + o(N)}$  as  $N \to \infty$ .
 
-2Q(N)Vτ (T) N = Vτ ((T ⊗N )⊕2Q(N) ) ≥ Vτ (( ⊗ Th h )⊕Q(N) ⊗ ⟨1, 1, Q(N)⟩)
-h=1
+Using basic properties of  $V_{\tau}$  from Lemma 4.6, we have
 
-m
-
-m
-
-⊗q N
-
-⊗q N
-
-m
-
-= Q(N)τ ⋅ Vτ (( ⊗ Th h )⊕Q(N) ) = Q(N)1+τ Vτ ( ⊗ Th h ) ≥ Q(N)1+τ ∏ Vτ (Th )qh N ,
-h=1
-
-h=1
+$$\begin{split} 2Q(N)V_{\tau}(T)^{N} &= V_{\tau}((T^{\otimes N})^{\oplus 2Q(N)}) \geq V_{\tau}((\bigotimes_{h=1}^{m} T_{h}^{\otimes q_{h}N})^{\oplus Q(N)} \otimes \langle 1, 1, Q(N) \rangle) \\ &= Q(N)^{\tau} \cdot V_{\tau}((\bigotimes_{h=1}^{m} T_{h}^{\otimes q_{h}N})^{\oplus Q(N)}) = Q(N)^{1+\tau}V_{\tau}(\bigotimes_{h=1}^{m} T_{h}^{\otimes q_{h}N}) \geq Q(N)^{1+\tau} \prod_{h=1}^{m} V_{\tau}(T_{h})^{q_{h}N}, \end{split}$$
 
 that is,
 
-h=1
+$$2V_{\tau}(T)^{N} \geq Q(N)^{\tau} \prod_{h=1}^{m} V_{\tau}(T_{h})^{q_{h}N}.$$
 
-m
+Taking the *N*-th root and considering the limit as  $N \to \infty$ , we get the required inequality.
 
-2Vτ (T) N ≥ Q(N)τ ∏ Vτ (Th )qh N .
-h=1
+Since we proved the inequality for all rational probability distributions q, it also holds for arbitrary probability distributions by continuity, approximating q by rational distributions with the same support.
 
-Taking the N-th root and considering the limit as N → ∞, we get the required inequality.
-Since we proved the inequality for all rational probability distributions q, it also holds for
-arbitrary probability distributions by continuity, approximating q by rational distributions with
-the same support.
-Remark 4.11. Lemma 4.10 is a direct improvement over the laser method, which, when applied to
-2
-qh
-partially direct sums, gives the bound Vτ (T) ≥ 2 3 H(q) ∏m
-h=1 Vτ (Th ) . Strassen applies this bound in
-the analysis of the tensor ⟨n, 1, 1⟩ | ⟨1, n, 1⟩, now often called Strassen’s tensor, which has border rank
-n + 1, see [Str87, Lemma 7.4]. The improved bound of Lemma 4.10 gives ω ≤ log6 64 ≲ 2.32112 for
-n = 3, better than the bounds obtained from Coppersmith-Winograd tensors.
-By optimizing the inequality in Lemma 4.10, we can prove superadditivity of Vτ (T)1/τ with
-respect to partially direct sums.
-1/τ
-1/τ
-Lemma 4.12. Let 32 ≤ τ ≤ ω3 and T = |m
-≥ ∑m
-.
-h=1 Vτ (Th )
-h=1 Th . Then Vτ (T)
+**Remark 4.11.** Lemma 4.10 is a direct improvement over the laser method, which, when applied to partially direct sums, gives the bound  $V_{\tau}(T) \geq 2^{\frac{2}{3}H(q)} \prod_{h=1}^{m} V_{\tau}(T_h)^{q_h}$ . Strassen applies this bound in the analysis of the tensor  $\langle n, 1, 1 \rangle \oplus \langle 1, n, 1 \rangle$ , now often called Strassen's tensor, which has border rank n+1, see [Str87, Lemma 7.4]. The improved bound of Lemma 4.10 gives  $\omega \leq \log_6 64 \lesssim 2.32112$  for n=3, better than the bounds obtained from Coppersmith-Winograd tensors.
 
-14
+By optimizing the inequality in Lemma 4.10, we can prove superadditivity of  $V_{\tau}(T)^{1/\tau}$  with respect to partially direct sums.
+
+**Lemma 4.12.** Let 
+$$\frac{2}{3} \le \tau \le \frac{\omega}{3}$$
+ and  $T = \bigoplus_{h=1}^{m} T_h$ . Then  $V_{\tau}(T)^{1/\tau} \ge \sum_{h=1}^{m} V_{\tau}(T_h)^{1/\tau}$ .
 
 ## PDF page 15
 
-Proof. From Lemma 4.10 we have for every probability distribution q on [m] the inequality
-m
+*Proof.* From Lemma 4.10 we have for every probability distribution q on [m] the inequality
 
-qh
+$$V_{\tau}(T)^{1/\tau} \ge 2^{H(q)} \prod_{h=1}^{m} \left( V_{\tau}(T_h)^{1/\tau} \right)^{q_h}.$$
 
-Vτ (T)1/τ ≥ 2 H(q) ∏ (Vτ (Th )1/τ ) .
-h=1
+By maximizing the right-hand side over all probability distributions (see Lemma 2.8) we obtain the required superadditivity.  $\Box$ 
 
-By maximizing the right-hand side over all probability distributions (see Lemma 2.8) we obtain
-the required superadditivity.
+## 5 Degenerations of polynomial multiplication tensors
 
-5
+In this section we discuss the main relations between polynomial multiplication tensors used in the proof of the main result. We mostly follow the ideas of [OAI26], but prove slightly more general statements.
 
-Degenerations of polynomial multiplication tensors
+The first degeneration, which we use to prove the concavity of  $V_{\tau}(PM_{a,b})^{1/\tau}$  with respect to the parameter b, is a reflection of a common pattern in algebra which gives degenerations of filtered algebraic structures into graded algebraic structures of the same kind.
 
-In this section we discuss the main relations between polynomial multiplication tensors used
-in the proof of the main result. We mostly follow the ideas of [OAI26], but prove slightly more
-general statements.
-The first degeneration, which we use to prove the concavity of Vτ (PMa,b )1/τ with respect
-to the parameter b, is a reflection of a common pattern in algebra which gives degenerations of
-filtered algebraic structures into graded algebraic structures of the same kind.
-Lemma 5.1. Suppose U, V, V0 , V1 , W, W0 , W1 are vector spaces, ιV ∶ V0 → V, πV ∶ V → V1 and ιW ∶ W0 →
-W and πW ∶ W → W1 are linear maps such that πV is surjective, ιW is injective, and πW ιW = 0.
-Let φ∶ U × V → W and φi ∶ U × Vi → Wi be bilinear maps such that for every u ∈ U, v0 ∈ V0 , and v ∈ V,
-the identities φ(u, ιV (v0 )) = ιW (φ0 (u, v0 )) and φ1 (u, πV (v)) = πW (φ(u, v)) hold. Denote by T, T0 ,
-and T1 the structure tensors of φ, φ0 , and φ1 respectively. Then T ⊵ T0 | T1 .
-Proof. Since πV is surjective, it has an injective right inverse which we denote by αV ∶ V1 → V,
-and since ιW is injective, it has a surjective left inverse βW ∶ W → W0 . The maps ιV and αV
-map elements of V0 and V1 to V, and the maps βW and πW map W to W0 and W1 respectively.
-Consider how these maps interact with the bilinear map φ.
-For every u ∈ U and v0 ∈ V0 we have
-βW φ(u, ιV (v0 )) = βW ιW φ0 (u, v0 ) = φ0 (u, v0 )
+**Lemma 5.1.** Suppose  $U, V, V_0, V_1, W, W_0, W_1$  are vector spaces,  $\iota_V \colon V_0 \to V$ ,  $\pi_V \colon V \to V_1$  and  $\iota_W \colon W_0 \to W$  and  $\pi_W \colon W \to W_1$  are linear maps such that  $\pi_V$  is surjective,  $\iota_W$  is injective, and  $\pi_W \iota_W = 0$ . Let  $\varphi \colon U \times V \to W$  and  $\varphi_i \colon U \times V_i \to W_i$  be bilinear maps such that for every  $u \in U$ ,  $v_0 \in V_0$ , and  $v \in V$ , the identities  $\varphi(u, \iota_V(v_0)) = \iota_W(\varphi_0(u, v_0))$  and  $\varphi_1(u, \pi_V(v)) = \pi_W(\varphi(u, v))$  hold. Denote by  $T, T_0$ , and  $T_1$  the structure tensors of  $\varphi$ ,  $\varphi_0$ , and  $\varphi_1$  respectively. Then  $T \trianglerighteq T_0 \circledast T_1$ .
+
+*Proof.* Since  $\pi_V$  is surjective, it has an injective right inverse which we denote by  $\alpha_V \colon V_1 \to V$ , and since  $\iota_W$  is injective, it has a surjective left inverse  $\beta_W \colon W \to W_0$ . The maps  $\iota_V$  and  $\alpha_V$  map elements of  $V_0$  and  $V_1$  to V, and the maps  $\beta_W$  and  $\pi_W$  map W to  $W_0$  and  $W_1$  respectively. Consider how these maps interact with the bilinear map  $\varphi$ .
+
+For every  $u \in U$  and  $v_0 \in V_0$  we have
+
+$$\beta_W \varphi(u, \iota_V(v_0)) = \beta_W \iota_W \varphi_0(u, v_0) = \varphi_0(u, v_0)$$
+
 and
-πW φ(u, ιV (v0 )) = πW ιW φ0 (u, v0 ) = 0.
-In addition, for every u ∈ U and v1 ∈ V1 we have
-πW φ(u, αV (v1 )) = φ1 (u, πV αV (v1 )) = φ1 (u, v1 ).
-Let B(ε)∶ V0 ⊕ V1 → V be the family of linear maps acting as ιV on V0 and εαV on V1 , and let
-C(ε)∶ W → W0 ⊕ W1 be the family βW + ε−1 πW . We have
-C(ε)φ(u, B(ε)(v0 + v1 )) = βW φ(u, ιV (v0 )) + ε−1 πW φ(u, ιV (v0 ))
-+ εβW φ(u, αV (v1 )) + πW φ(u, αV (v1 ))
-= φ0 (u, v0 ) + ε−1 ⋅ 0 + εβW φ(u, αV (v1 )) + φ1 (u, v1 )
-→ φ0 (u, v0 ) + φ1 (u, v1 ),
-that is, (id ⊗B(ε)∗ ⊗ C(ε)) gives a degeneration from T to T0 + T1 ∈ U ∗ ⊗ (V0∗ ⊕ V1∗ ) ⊗ (W0 ⊕ W1 ),
-and the last sum is partially direct.
-Remark 5.2. Lemma 5.1 is most useful when the maps πV and πW are the projections to V/ιV (V0 ) and
-W/ιW (W0 ) (or, what is essentially the same, the maps ιV , πV and ιW , πW form short exact sequences).
-If the compatibility condition ιW φ0 (u, v0 ) = φ(u, ιV (v0 )) holds in this situation, then the bilinear map
-φ/(V0 , W0 )∶ U × V/ιV (V0 ) → W/ιW (W0 ) given by (φ/(V0 , W0 ))(u, [v]) = [φ(u, v)] is well defined
-and is the only map that satisfies the second compatibility condition, and we have φ ⊵ φ0 | φ/(V0 , W0 ).
 
-15
+$$\pi_W \varphi(u,\iota_V(v_0)) = \pi_W \iota_W \varphi_0(u,v_0) = 0.$$
+
+In addition, for every  $u \in U$  and  $v_1 \in V_1$  we have
+
+$$\pi_W \varphi(u, \alpha_V(v_1)) = \varphi_1(u, \pi_V \alpha_V(v_1)) = \varphi_1(u, v_1).$$
+
+Let  $B(\varepsilon)$ :  $V_0 \oplus V_1 \to V$  be the family of linear maps acting as  $\iota_V$  on  $V_0$  and  $\varepsilon \alpha_V$  on  $V_1$ , and let  $C(\varepsilon)$ :  $W \to W_0 \oplus W_1$  be the family  $\beta_W + \varepsilon^{-1} \pi_W$ . We have
+
+$$C(\varepsilon)\varphi(u,B(\varepsilon)(v_0+v_1)) = \beta_W\varphi(u,\iota_V(v_0)) + \varepsilon^{-1}\pi_W\varphi(u,\iota_V(v_0)) + \varepsilon\beta_W\varphi(u,\alpha_V(v_1)) + \pi_W\varphi(u,\alpha_V(v_1)) = \varphi_0(u,v_0) + \varepsilon^{-1} \cdot 0 + \varepsilon\beta_W\varphi(u,\alpha_V(v_1)) + \varphi_1(u,v_1) \rightarrow \varphi_0(u,v_0) + \varphi_1(u,v_1),$$
+
+that is,  $(id \otimes B(\varepsilon)^* \otimes C(\varepsilon))$  gives a degeneration from T to  $T_0 + T_1 \in U^* \otimes (V_0^* \oplus V_1^*) \otimes (W_0 \oplus W_1)$ , and the last sum is partially direct.
+
+**Remark 5.2.** Lemma 5.1 is most useful when the maps  $\pi_V$  and  $\pi_W$  are the projections to  $V/\iota_V(V_0)$  and  $W/\iota_W(W_0)$  (or, what is essentially the same, the maps  $\iota_V$ ,  $\pi_V$  and  $\iota_W$ ,  $\pi_W$  form short exact sequences). If the compatibility condition  $\iota_W \varphi_0(u, v_0) = \varphi(u, \iota_V(v_0))$  holds in this situation, then the bilinear map  $\varphi/(V_0, W_0)$ :  $U \times V/\iota_V(V_0) \to W/\iota_W(W_0)$  given by  $(\varphi/(V_0, W_0))(u, [v]) = [\varphi(u, v)]$  is well defined and is the only map that satisfies the second compatibility condition, and we have  $\varphi \triangleright \varphi_0 \oplus \varphi/(V_0, W_0)$ .
 
 ## PDF page 16
 
-Lemma 5.3. For all integers a, b, p such that a, p ≥ 1 and b ≥ 2, we have
-PMa,b ⊗ ⟨1, 1, p + 1⟩ ⊵ PMa,b−1 ⊗ ⟨1, 1, p⟩ | PMa,b+p .
-Proof. Let V = F[x, y]<b,<p+1 , V0 = F[x, y]<b−1,<p , and V1 = F[x]<b+p . Consider the maps
-ιV ∶ V0 → V and πV ∶ V → V1 given by ιV ∶ g ↦ (x − y)g and πV ∶ f ↦ f (x, x). Similarly, let
-W = F[x, y]<a+b−1,<p+1 , W0 = F[x, y]<a+b−2,<p , W1 = F[x]<a+b+p−1 , and let ιW ∶ W0 → W and
-πW ∶ W → W1 be again given by ιW ∶ g ↦ (x − y)g and πW ∶ f ↦ f (x, x). Clearly, πV is surjective, ιW
-is injective, and πW ιW = 0. The maps ιV , πV and ιW , πW respect multiplication by polynomials
-in F[x]<a , that is, for every f ∈ F[x]<a we have f ⋅ ιV (g) = ιW ( f g) and f ⋅ πV (g) = πW ( f g).
-Let M be the structure tensor of the polynomial multiplication F[x]<a × V → W, and Mi be
-the structure tensors of the polynomial multiplication F[x]<a × Vi → Wi . By Lemma 5.1 we have
-M ⊵ M0 | M1 .
-p
-p
-Note that for g = ∑h=0 gh yh ∈ F[x, y]<b,<p+1 we have f g = ∑h=0 f gh yh , which means that M
-p
-is a partially direct sum with respect to the decomposition F[x, y]<b,<p+1 = ⊕h=0 yh F[x]<b (and
-analogously for F[x, y]<a+b−1,<p+1 ), with each summand being PMa,b . Thus, M ≅ PMa,b
-PMa,b ⊗ ⟨1, 1, p + 1⟩. Similarly, M0 ≅ PMa,b−1 ⊗ ⟨1, 1, p⟩. It is clear that M1 = PMa,b+p .
+**Lemma 5.3.** *For all integers a, b, p such that a, p*  $\geq$  1 *and b*  $\geq$  2*, we have* 
 
-|(p+1)
+$$\mathrm{PM}_{a,b} \otimes \langle 1,1,p+1 \rangle \trianglerighteq \mathrm{PM}_{a,b-1} \otimes \langle 1,1,p \rangle \oplus \mathrm{PM}_{a,b+p} \,.$$
 
-Corollary 5.4. We have Vτ (PMa,b )1/τ ≥
+*Proof.* Let  $V = \mathbb{F}[x,y]_{< b < p+1}$ ,  $V_0 = \mathbb{F}[x,y]_{< b < 1, < p}$ , and  $V_1 = \mathbb{F}[x]_{< b + p}$ . Consider the maps  $\iota_V \colon V_0 \to V$  and  $\pi_V \colon V \to V_1$  given by  $\iota_V \colon g \mapsto (x-y)g$  and  $\pi_V \colon f \mapsto f(x,x)$ . Similarly, let  $W = \mathbb{F}[x,y]_{< a+b-1, < p+1}$ ,  $W_0 = \mathbb{F}[x,y]_{< a+b-2, < p}$ ,  $W_1 = \mathbb{F}[x]_{< a+b+p-1}$ , and let  $\iota_W \colon W_0 \to W$  and  $\pi_W \colon W \to W_1$  be again given by  $\iota_W \colon g \mapsto (x-y)g$  and  $\pi_W \colon f \mapsto f(x,x)$ . Clearly,  $\pi_V$  is surjective,  $\iota_W$  is injective, and  $\pi_W \iota_W = 0$ . The maps  $\iota_V, \pi_V$  and  $\iota_W, \pi_W$  respect multiplication by polynomials in  $\mathbb{F}[x]_{< a}$ , that is, for every  $f \in \mathbb{F}[x]_{< a}$  we have  $f \cdot \iota_V(g) = \iota_W(fg)$  and  $f \cdot \pi_V(g) = \pi_W(fg)$ .
 
-pVτ (PMa,b−1 )1/τ + Vτ (PMa,b+p )1/τ
-p+1
+Let M be the structure tensor of the polynomial multiplication  $\mathbb{F}[x]_{< a} \times V \to W$ , and  $M_i$  be the structure tensors of the polynomial multiplication  $\mathbb{F}[x]_{< a} \times V_i \to W_i$ . By Lemma 5.1 we have  $M \trianglerighteq M_0 \oplus M_1$ .
 
-≅
+Note that for  $g = \sum_{h=0}^p g_h y^h \in \mathbb{F}[x,y]_{< b, < p+1}$  we have  $fg = \sum_{h=0}^p f g_h y^h$ , which means that M is a partially direct sum with respect to the decomposition  $\mathbb{F}[x,y]_{< b, < p+1} = \bigoplus_{h=0}^p y^h \mathbb{F}[x]_{< b}$  (and analogously for  $\mathbb{F}[x,y]_{< a+b-1, < p+1}$ ), with each summand being  $PM_{a,b}$ . Thus,  $M \cong PM_{a,b}^{\bigoplus (p+1)} \cong PM_{a,b} \otimes \langle 1,1,p+1 \rangle$ . Similarly,  $M_0 \cong PM_{a,b-1} \otimes \langle 1,1,p \rangle$ . It is clear that  $M_1 = PM_{a,b+p}$ .
 
-for all 32 ≤ τ ≤ ω3 and
+**Corollary 5.4.** We have  $V_{\tau}(PM_{a,b})^{1/\tau} \geq \frac{pV_{\tau}(PM_{a,b-1})^{1/\tau} + V_{\tau}(PM_{a,b+p})^{1/\tau}}{p+1}$  for all  $\frac{2}{3} \leq \tau \leq \frac{\omega}{3}$  and all integers  $a, p \geq 1, b \geq 2$ .
 
-all integers a, p ≥ 1, b ≥ 2.
-Proof. Using Lemma 4.6 (6) and the superadditivity inequality given by applying Lemma 4.12
-to the degeneration from the preceding Lemma, we obtain
-(p + 1)Vτ (PMa,b )1/τ = Vτ (PMa,b ⊗ ⟨1, 1, p + 1⟩)1/τ ≥
-≥ Vτ (PMa,b−1 ⊗ ⟨1, 1, p⟩)1/τ + Vτ (PMa,b+p )1/τ = pVτ (PMa,b−1 )1/τ + Vτ (PMa,b+p )1/τ .
+*Proof.* Using Lemma 4.6 (6) and the superadditivity inequality given by applying Lemma 4.12 to the degeneration from the preceding Lemma, we obtain
+
+$$\begin{split} (p+1)V_{\tau}(\mathrm{PM}_{a,b})^{1/\tau} &= V_{\tau}(\mathrm{PM}_{a,b} \otimes \langle 1,1,p+1 \rangle)^{1/\tau} \geq \\ &\geq V_{\tau}(\mathrm{PM}_{a,b-1} \otimes \langle 1,1,p \rangle)^{1/\tau} + V_{\tau}(\mathrm{PM}_{a,b+p})^{1/\tau} = pV_{\tau}(\mathrm{PM}_{a,b-1})^{1/\tau} + V_{\tau}(\mathrm{PM}_{a,b+p})^{1/\tau}. \end{split}$$
 
 In particular, when p = 1, we get the degeneration
-PMa,b ⊗ ⟨1, 1, 2⟩ ⊵ PMa,b−1 | PMa,b+1
+
+$$PM_{a,b} \otimes \langle 1, 1, 2 \rangle \geq PM_{a,b-1} \oplus PM_{a,b+1}$$
+
 from the proof of [OAI26, Lemma 4.1]. This yields the inequality
-Vτ (PMa,b )1/τ ≥
 
-Vτ (PMa,b−1 )1/τ + Vτ (PMa,b+1 )1/τ
-,
-2
+$$V_{\tau}(\mathrm{PM}_{a,b})^{1/\tau} \geq \frac{V_{\tau}(\mathrm{PM}_{a,b-1})^{1/\tau} + V_{\tau}(\mathrm{PM}_{a,b+1})^{1/\tau}}{2},$$
 
-which gives discrete concavity of Vτ (PMa,b )1/τ with respect to b.
-Lemma 5.5. PMa,a+b+c+d−1 ⊵ PMa,b |(23) ⋅ PMa,c | PMa,d for all positive integers a, b, c, d.
-Proof. Consider the decompositions
-Fa+b+c+d−1 = V1 ⊕ V2 ⊕ V3 ,
+which gives discrete concavity of  $V_{\tau}(PM_{a,b})^{1/\tau}$  with respect to b.
 
-F2a+b+c+d−2 = W1 ⊕ W2 ⊕ W3 ,
+**Lemma 5.5.**  $PM_{a,a+b+c+d-1} \trianglerighteq PM_{a,b} \oplus (23) \cdot PM_{a,c} \oplus PM_{a,d}$  for all positive integers a, b, c, d.
+
+*Proof.* Consider the decompositions
+
+$$\mathbb{F}^{a+b+c+d-1} = V_1 \oplus V_2 \oplus V_3$$
+,  $\mathbb{F}^{2a+b+c+d-2} = W_1 \oplus W_2 \oplus W_3$ ,
 
 where
-V1 = span{e1 , . . . , eb },
-V2 = span{eb+1 , . . . , ea+b+c−1 },
-V3 = span{ea+b+c , . . . , ea+b+c+d−1 },
-and
-W1 = span{e1 , . . . , ea+b−1 },
 
-16
+$$V_1 = \text{span}\{e_1, \dots, e_b\},\$$
+  
+ $V_2 = \text{span}\{e_{b+1}, \dots, e_{a+b+c-1}\},\$   
+ $V_3 = \text{span}\{e_{a+b+c}, \dots, e_{a+b+c+d-1}\},\$ 
+
+and
+
+$$W_1 = \text{span}\{e_1, \dots, e_{a+b-1}\},\$$
 
 ## PDF page 17
 
-W2 = span{ea+b , . . . , ea+b+c−1 },
-W3 = span{ea+b+c , . . . , e2a+b+c+d−2 }.
-The tensor PMa,a+b+c+d−1 decomposes into the sum
-PMa,a+b+c+d−1 = T1 + T21 + T2 + T23 + T3 ,
+$$W_2 = \text{span}\{e_{a+b}, \dots, e_{a+b+c-1}\},$$
+  
+ $W_3 = \text{span}\{e_{a+b+c}, \dots, e_{2a+b+c+d-2}\}.$ 
+
+The tensor PM*a*,*a*+*b*+*c*+*d*−<sup>1</sup> decomposes into the sum
+
+$$PM_{a,a+b+c+d-1} = T_1 + T_{21} + T_2 + T_{23} + T_3,$$
+
 where
-a
 
-b
+$$T_{1} = \sum_{i=1}^{a} \sum_{j=1}^{b} e_{i} \otimes e_{j} \otimes e_{i+j-1} \in \mathbb{F}^{a} \otimes V_{1} \otimes W_{1},$$
 
-T1 = ∑ ∑ ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ V1 ⊗ W1 ,
-i=1 j=1
-a a+b−i
+$$T_{21} = \sum_{i=1}^{a} \sum_{j=b+1}^{a+b-i} e_{i} \otimes e_{j} \otimes e_{i+j-1} \in \mathbb{F}^{a} \otimes V_{2} \otimes W_{1},$$
 
-T21 = ∑ ∑ ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ V2 ⊗ W1 ,
-i=1 j=b+1
-a
+$$T_{2} = \sum_{i=1}^{a} \sum_{j=a+b+1-i}^{a+b+c-i} e_{i} \otimes e_{j} \otimes e_{i+j-1} \in \mathbb{F}^{a} \otimes V_{2} \otimes W_{2},$$
 
-T2 = ∑
+$$T_{23} = \sum_{i=1}^{a} \sum_{j=a+b+c+1-i}^{a+b+c-1} e_{i} \otimes e_{j} \otimes e_{i+j-1} \in \mathbb{F}^{a} \otimes V_{2} \otimes W_{3},$$
 
-a+b+c−i
-
-∑
-
-ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ V2 ⊗ W2 ,
-
-i=1 j=a+b+1−i
-a
-
-T23 = ∑
-
-a+b+c−1
-
-ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ V2 ⊗ W3 ,
-
-∑
-
-i=1 j=a+b+c+1−i
-a a+b+c+d−1
-
-T3 = ∑
-
-∑
-
-ei ⊗ e j ⊗ ei+j−1 ∈ Fa ⊗ V3 ⊗ W3 .
-
-i=1 j=a+b+c
+$$T_{3} = \sum_{i=1}^{a} \sum_{j=a+b+c}^{a+b+c+d-1} e_{i} \otimes e_{j} \otimes e_{i+j-1} \in \mathbb{F}^{a} \otimes V_{3} \otimes W_{3}.$$
 
 Empty sums are understood to be zero.
-Let B(ε) act as the identity on V1 and V3 and as multiplication by ε on V2 . Similarly, let C(ε)
-act as the identity on W1 and W3 and as multiplication by ε−1 on W2 . Then
-(id ⊗B(ε) ⊗ C(ε)) PMa,a+b+c+d−1 = T1 + εT21 + T2 + εT23 + T3 .
-The right-hand side is polynomial in ε, and its value at ε = 0 is T1 + T2 + T3 . Hence
-PMa,a+b+c+d−1 ⊵ T1 + T2 + T3 = T1 | T2 | T3 .
-Under the natural coordinate identifications, T1 = PMa,b . For the third block, define isomorphisms
-B3 ∶ V3 Ð→ Fd ,
-C3 ∶ W3 Ð→ Fa+d−1
+
+Let *B*(*ε*) act as the identity on *V*<sup>1</sup> and *V*<sup>3</sup> and as multiplication by *ε* on *V*2. Similarly, let *C*(*ε*) act as the identity on *W*<sup>1</sup> and *W*<sup>3</sup> and as multiplication by *ε* <sup>−</sup><sup>1</sup> on *W*2. Then
+
+$$(\operatorname{id} \otimes B(\varepsilon) \otimes C(\varepsilon))\operatorname{PM}_{a,a+b+c+d-1} = T_1 + \varepsilon T_{21} + T_2 + \varepsilon T_{23} + T_3.$$
+
+The right-hand side is polynomial in *ε*, and its value at *ε* = 0 is *T*<sup>1</sup> + *T*<sup>2</sup> + *T*3. Hence
+
+$$PM_{a,a+b+c+d-1} \ge T_1 + T_2 + T_3 = T_1 \oplus T_2 \oplus T_3.$$
+
+Under the natural coordinate identifications, *T*<sup>1</sup> = PM*a*,*<sup>b</sup>* . For the third block, define isomorphisms
+
+$$B_3: V_3 \longrightarrow \mathbb{F}^d$$
+,  $C_3: W_3 \longrightarrow \mathbb{F}^{a+d-1}$ 
+
 by
-B3 (e j ) = e j−a−b−c+1 ,
 
-C3 (ek ) = ek−a−b−c+1 .
+$$B_3(e_j) = e_{j-a-b-c+1}, C_3(e_k) = e_{k-a-b-c+1}.$$
 
-Writing r = j − a − b − c + 1, we obtain
-a
+Writing *r* = *j* − *a* − *b* − *c* + 1, we obtain
 
-d
-
-(id ⊗B3 ⊗ C3 )T3 = ∑ ∑ ei ⊗ er ⊗ ei+r−1 = PMa,d .
-i=1 r=1
+$$(\mathrm{id} \otimes B_3 \otimes C_3) T_3 = \sum_{i=1}^a \sum_{r=1}^d e_i \otimes e_r \otimes e_{i+r-1} = \mathrm{PM}_{a,d}.$$
 
 For the middle block, first rewrite
-a a+b+c−1
 
-T2 = ∑
-
-ei ⊗ ek−i+1 ⊗ ek .
-
-∑
-
-i=1 k=a+b
+$$T_2 = \sum_{i=1}^a \sum_{k=a+b}^{a+b+c-1} e_i \otimes e_{k-i+1} \otimes e_k.$$
 
 Define isomorphisms
-B2 ∶ V2 Ð→ Fa+c−1 ,
 
-C2 ∶ W2 Ð→ Fc
+$$B_2: V_2 \longrightarrow \mathbb{F}^{a+c-1}, \qquad C_2: W_2 \longrightarrow \mathbb{F}^c$$
 
 by
-B2 (e j ) = ea+b+c−j ,
 
-C2 (ek ) = ea+b+c−k .
+$$B_2(e_j) = e_{a+b+c-j}, C_2(e_k) = e_{a+b+c-k}$$
 
-17
+.
 
 ## PDF page 18
 
-With r = a + b + c − k, this gives
-a
+With r = a + b + c - k, this gives
 
-c
+$$(id \otimes B_2 \otimes C_2)T_2 = \sum_{i=1}^a \sum_{r=1}^c e_i \otimes e_{i+r-1} \otimes e_r$$
+$$= (23) \cdot PM_{a,c}.$$
 
-(id ⊗B2 ⊗ C2 )T2 = ∑ ∑ ei ⊗ ei+r−1 ⊗ er
-i=1 r=1
+All these identifications act as the identity on the first factor. Their maps on the second and third factors can therefore be combined blockwise, yielding
 
-= (23) ⋅ PMa,c .
-All these identifications act as the identity on the first factor. Their maps on the second and
-third factors can therefore be combined blockwise, yielding
-T1 | T2 | T3 ≅ PMa,b |(23) ⋅ PMa,c | PMa,d .
+$$T_1 \oplus T_2 \oplus T_3 \cong PM_{a,b} \oplus (23) \cdot PM_{a,c} \oplus PM_{a,d}$$
+.
+
 Combining this equivalence with the degeneration above proves the claim.
 
-⎡ e
-⎢ 1
-⎢
-⎢ ⋮
-⋱
-⎢
-⎢ ea . . .
-⎢
-⎢
-⋱
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎢
-⎣
+Figure 1: Decomposition used in Lemma 5.5. The column blocks correspond to the subspaces  $V_1$ ,  $V_2$ ,  $V_3$ , and the row blocks to  $W_1$ ,  $W_2$ ,  $W_3$ .
 
-e1
-⋮
-⋱
-ea . . .
-ea
+**Corollary 5.6.**  $V_{\tau}(\mathrm{PM}_{a,4a-1})^{1/\tau} \geq 3V_{\tau}(\mathrm{PM}_{a,a})^{1/\tau}$  for all  $\frac{2}{3} \leq \tau \leq \frac{\omega}{3}$  and all positive integers a.
 
-e1
-...
-⋱
+*Proof.* In the previous Lemma, take a = b = c = d and apply Lemma 4.12.
 
-e1
-⋮
-⋱
-ea . . .
-ea
+# 6 Lower bound on the value of polynomial multiplication tensors
 
-e1
-...
-⋱
+We are now ready to prove the lower bound on  $V_{\tau}(PM_{a,b})$  and, as its implication, the upper bound on the matrix multiplication exponent  $\omega$ .
 
-e1
-⋮
-⋱
-ea . . .
-⋱
+**Lemma 6.1.** For all  $\frac{2}{3} \le \tau \le \frac{\omega}{3}$  and for every positive integer a, it holds that
 
-⎤
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-⎥
-e1 ⎥⎥
-⋮ ⎥⎥
-⎥
-ea ⎥⎦
 
-Figure 1: Decomposition used in Lemma 5.5. The column blocks correspond to the
-subspaces V1 , V2 , V3 , and the row blocks to W1 , W2 , W3 .
-Corollary 5.6. Vτ (PMa,4a−1 )1/τ ≥ 3Vτ (PMa,a )1/τ for all 32 ≤ τ ≤ ω3 and all positive integers a.
-Proof. In the previous Lemma, take a = b = c = d and apply Lemma 4.12.
+$$V_{\tau}(PM_{a,a})^{1/\tau} \ge \frac{1}{2\Gamma(\frac{4}{3})} \frac{\Gamma(a + \frac{1}{3})}{\Gamma(a)} (3a - 1) \ge a^{\frac{4}{3}}.$$
+ (6.1)
 
-6 Lower bound on the value of polynomial multiplication tensors
-We are now ready to prove the lower bound on Vτ (PMa,b ) and, as its implication, the upper
-bound on the matrix multiplication exponent ω.
-Lemma 6.1. For all 32 ≤ τ ≤ ω3 and for every positive integer a, it holds that
-Vτ (PMa,a )1/τ ≥
-
-Γ(a + 13 )
-
-1
-2Γ( 43 )
-
-Γ(a)
-
-4
-
-(3a − 1) ≥ a 3 .
-
-(6.1)
-
-Proof. Let P(a, b) = Vτ (PMa,b )1/τ . The function P satisfies the following properties: P(1, a) = a,
-since PM1,a ≅ ⟨1, 1, a⟩ and therefore Vτ (PM1,a ) = aτ ; P(a, b) = P(b, a), because PMb,a = (12) ⋅
-PMa,b ; and the inequalities P(a, b) ≥
-previous Section.
-
-pP(a,b−1)+P(a,b+p)
-and P(a, 4a − 1) ≥ 3P(a, a) obtained in the
-p+1
-
-18
+*Proof.* Let  $P(a,b) = V_{\tau}(PM_{a,b})^{1/\tau}$ . The function P satisfies the following properties: P(1,a) = a, since  $PM_{1,a} \cong \langle 1,1,a \rangle$  and therefore  $V_{\tau}(PM_{1,a}) = a^{\tau}$ ; P(a,b) = P(b,a), because  $PM_{b,a} = (12) \cdot PM_{a,b}$ ; and the inequalities  $P(a,b) \geq \frac{pP(a,b-1)+P(a,b+p)}{p+1}$  and  $P(a,4a-1) \geq 3P(a,a)$  obtained in the previous Section.
 
 ## PDF page 19
 
-The concavity together with P(a, 4a − 1) ≥ 3P(a, a) allows us to bound P(a + 1, a + 1) in terms
-of P(a, a). Applying the concavity inequality with b = a + 1, p = 3a − 2, we get
-P(a + 1, a) ≥
+The concavity together with  $P(a, 4a-1) \ge 3P(a, a)$  allows us to bound P(a+1, a+1) in terms of P(a, a). Applying the concavity inequality with b = a+1, p = 3a-2, we get
 
-(3a − 2)P(a, a) + P(a, 4a − 1) (3a − 2)P(a, a) + 3P(a, a) 3a + 1
-≥
-=
-P(a, a),
-3a − 1
-3a − 1
-3a − 1
+$$P(a+1,a) \ge \frac{(3a-2)P(a,a)+P(a,4a-1)}{3a-1} \ge \frac{(3a-2)P(a,a)+3P(a,a)}{3a-1} = \frac{3a+1}{3a-1}P(a,a),$$
 
-and applying the same inequality for P(a + 1, ⋅) with b = a + 1, p = 3a + 2,
-P(a + 1, a + 1) ≥
+and applying the same inequality for  $P(a+1,\cdot)$  with b=a+1, p=3a+2,
 
-(3a + 2)P(a + 1, a) + P(a + 1, 4a + 3)
-≥
-3a + 3
-(3a + 2)P(a + 1, a) + 3P(a + 1, a + 1) 3a + 2
-P(a + 1, a + 1)
-≥
-=
-P(a + 1, a) +
-,
-3a + 3
-3a + 3
-a+1
+$$P(a+1,a+1) \ge \frac{(3a+2)P(a+1,a) + P(a+1,4a+3)}{3a+3} \ge \frac{(3a+2)P(a+1,a) + 3P(a+1,a+1)}{3a+3} = \frac{3a+2}{3a+3}P(a+1,a) + \frac{P(a+1,a+1)}{a+1},$$
 
 which we rewrite as
-3a + 2
-(3a + 1)(3a + 2)
-a
-P(a + 1, a + 1) ≥
-P(a + 1, a) ≥
-P(a, a),
-a+1
-3a + 3
-(3a − 1)(3a + 3)
+
+$$\frac{a}{a+1}P(a+1,a+1) \ge \frac{3a+2}{3a+3}P(a+1,a) \ge \frac{(3a+1)(3a+2)}{(3a-1)(3a+3)}P(a,a),$$
+
 or
-P(a + 1, a + 1) ≥
 
-(3a + 1)(3a + 2)
-P(a, a).
-3a(3a − 1)
 
-(6.2)
+$$P(a+1,a+1) \ge \frac{(3a+1)(3a+2)}{3a(3a-1)}P(a,a). \tag{6.2}$$
 
-By induction, using P(1, 1) = 1 as the base, we get
-a−1 (3i + 1)(3i + 2)
+By induction, using P(1,1) = 1 as the base, we get
 
-P(a, a) ≥ ∏
-i=1
-
-3i(3i − 1)
-
-a−1 3i + 2 a−1 3i + 1
-
-=∏
-
-i=1 3i − 1
-
-⋅∏
-i=1
-
-3i
-
-=
-
-3a − 1 a−1 3i + 1
-,
-∏
-2 i=1 3i
+$$P(a,a) \ge \prod_{i=1}^{a-1} \frac{(3i+1)(3i+2)}{3i(3i-1)} = \prod_{i=1}^{a-1} \frac{3i+2}{3i-1} \cdot \prod_{i=1}^{a-1} \frac{3i+1}{3i} = \frac{3a-1}{2} \prod_{i=1}^{a-1} \frac{3i+1}{3i},$$
 
 where in the last equality we note that the first product is telescopic. This bound can be expressed in terms of gamma-functions as
-P(a, a) ≥
 
-1
-1
-1
-3a − 1 a−1 3i + 1 3a − 1 a−1 i + 3 3a − 1 Γ(a + 3 )
-1 Γ(a + 3 )
-=
-=
-(3a − 1),
-=
-∏
-∏
-2 i=1 3i
-2 i=1 i
-2 Γ( 43 )Γ(a) 2Γ( 43 ) Γ(a)
 
-(6.3)
+$$P(a,a) \ge \frac{3a-1}{2} \prod_{i=1}^{a-1} \frac{3i+1}{3i} = \frac{3a-1}{2} \prod_{i=1}^{a-1} \frac{i+\frac{1}{3}}{i} = \frac{3a-1}{2} \frac{\Gamma(a+\frac{1}{3})}{\Gamma(\frac{4}{3})\Gamma(a)} = \frac{1}{2\Gamma(\frac{4}{3})} \frac{\Gamma(a+\frac{1}{3})}{\Gamma(a)} (3a-1), \quad (6.3)$$
 
 which proves the first inequality in Eq. (6.1).
+
 The coefficient in Eq. (6.2) is lower bounded by
-4
 
-4
+$$\frac{(3a+1)(3a+2)}{3a(3a-1)} = \left(1+\frac{1}{3a}\right)\left(1+\frac{3}{3a-1}\right) \ge \left(1+\frac{1}{3a}\right)\left(1+\frac{1}{a}\right) \ge \left(1+\frac{1}{a}\right)^{\frac{4}{3}} = \frac{(a+1)^{\frac{4}{3}}}{a^{\frac{4}{3}}}.$$
 
-(3a + 1)(3a + 2)
-1
-3
-1
-1
-1 3 (a + 1) 3
-.
-= (1 + ) (1 +
-) ≥ (1 + ) (1 + ) ≥ (1 + ) =
-4
-3a(3a − 1)
-3a
-3a − 1
-3a
-a
-a
-a3
 Applying this inequality by induction shows the second inequality in Eq. (6.1).
-√
-x x
-Remark 6.2. Applying Stirling’s approximation Γ(x) = 2π
-x ( e ) (1 + o(1)) to Eq. (6.3), we obtain
-a better asymptotic bound on P(a, a):
 
-1
-Γ(a+ 13 )
-= a 3 (1 + o(1)) and
-Γ(a)
+**Remark 6.2.** Applying Stirling's approximation  $\Gamma(x) = \sqrt{\frac{2\pi}{x}} \left(\frac{x}{e}\right)^x (1 + o(1))$  to Eq. (6.3), we obtain a better asymptotic bound on P(a,a):  $\frac{\Gamma(a+\frac{1}{3})}{\Gamma(a)} = a^{\frac{1}{3}}(1+o(1))$  and
 
-P(a, a) ≥
-where the coefficient satisfies
+$$P(a,a) \ge \frac{3}{2\Gamma(\frac{4}{3})}a^{\frac{4}{3}}(1+o(1)),$$
 
-3
-2Γ( 43 )
+where the coefficient satisfies  $\frac{3}{2\Gamma(\frac{4}{3})} \in (1.67976, 1.67977)$ .
 
-4
+**Theorem 6.3.**  $\omega \leq \frac{9}{4}$ .
 
-a 3 (1 + o(1)),
+*Proof.* By using Lemma 2.6, the inequality Corollary 4.9 between asymptotic rank and value for PM<sub>a,a</sub>, and Lemma 6.1 with  $\tau = \omega/3$ , we have for all  $a \ge 1$ ,
 
-3
-∈ (1.67976, 1.67977).
-2Γ( 34 )
+$$2a-1=\widetilde{\mathrm{R}}(\mathrm{PM}_{a,a})\geq V_{\omega/3}(\mathrm{PM}_{a,a})\geq a^{\frac{4}{9}\omega}.$$
 
-Theorem 6.3. ω ≤ 94 .
-Proof. By using Lemma 2.6, the inequality Corollary 4.9 between asymptotic rank and value
-for PMa,a , and Lemma 6.1 with τ = ω/3, we have for all a ≥ 1,
-4ω
-̃
-2a − 1 = R(PM
-a,a ) ≥ Vω/3 (PMa,a ) ≥ a 9 .
-
-In order for this inequality to be true for all a ≥ 1, it must hold that 49 ω ≤ 1, that is, ω ≤ 49 .
-
-19
+In order for this inequality to be true for all  $a \ge 1$ , it must hold that  $\frac{4}{9}\omega \le 1$ , that is,  $\omega \le \frac{9}{4}$ .
 
 ## PDF page 20
 
-Acknowledgments
-The authors acknowledge the financial support by the European Union (ERC Grant SYMOPTIC, 101040907), by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation, 556164098), by the Deutsche Forschungsgemeinschaft under Germany’s Excellence Strategy –EXC-2111– 390814868, by the German Federal Ministry of Research, Technology and
-Space (QuSol, 13N17173), the Klaus Tschira Foundation, and the ChatGPT for Academic Researchers program.
+## **Acknowledgments**
 
-AI disclosure
-We used ChatGPT to help us understand the arguments in [OAI26] and to proofread the
-manuscript.
+The authors acknowledge the financial support by the European Union (ERC Grant SYMOP-TIC, 101040907), by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation, 556164098), by the Deutsche Forschungsgemeinschaft under Germany's Excellence Strategy –EXC-2111– 390814868, by the German Federal Ministry of Research, Technology and Space (QuSol, 13N17173), the Klaus Tschira Foundation, and the ChatGPT for Academic Researchers program.
 
-References
-[AFT11]
+## **AI disclosure**
 
-B. Alexeev, M. A. Forbes, and J. Tsimerman, Tensor rank: Some lower and upper
-bounds, 2011 IEEE 26th Annual Conference on Computational Complexity, 2011,
-pp. 283–291. 7
+We used ChatGPT to help us understand the arguments in [\[OAI26\]](#page-20-0) and to proofread the manuscript.
 
-[AvdBZ26]
+## **References**
 
-A. Amanov, M. van den Berg, and J. Zuiddam, Multiplying matrices via polynomials: exposition and barriers, arXiv:2610.30054, 2026. 4
-
-[AVW21]
-
-J. Alman and V. Vassilevska Williams, A refined laser method and faster matrix multiplication, Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA), Society for Industrial and Applied Mathematics, 2021, pp. 522–
-539. 2
-
-[CW90]
-
-D. Coppersmith and S. Winograd, Matrix multiplication via arithmetic progressions,
-Journal of Symbolic Computation 9 (1990), no. 3, 251–280, Computational algebraic complexity editorial. 1, 2, 11
-
-[DEK+ 26]
-
-E. Dupont, M. Eisenberger, B. Kozlovskii, A. Mehrabian, F. J. R. Ruiz, A. See,
-R. Zhou, J. Alman, V. Vassilevska Williams, and M. Balog, Improving the matrix
-multiplication exponent with modern optimization and AlphaEvolve, arXiv:2608.16884,
-2026. 2
-
-[DWZ23]
-
-R. Duan, H. Wu, and R. Zhou, Faster matrix multiplication via asymmetric hashing,
-2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS),
-2023, pp. 2129–2138. 2
-
-[Fil26]
-
-Y. Filmus, Matrix multiplication from block identities, https://github.com/
-YuvalFilmus/matrix-multiplication-block-identities, 2026, Manuscript and accompanying Lean formalization. 4
-
-[KMZ20]
-
-S. Kopparty, G. Moshkovitz, and J. Zuiddam, Geometric rank of tensors and subrank of matrix multiplication, Proceedings of the 35th Computational Complexity Conference (Dagstuhl, DEU), Leibniz International Proceedings in Informatics (LIPIcs), vol. 169, Schloss Dagstuhl–Leibniz-Zentrum fuer Informatik, 2020,
-pp. 35:1–35:21. 11
-
-[LG14]
-
-F. Le Gall, Powers of tensors and fast matrix multiplication, Proceedings of the 39th
-International Symposium on Symbolic and Algebraic Computation (New York,
-NY, USA), ISSAC ’14, Association for Computing Machinery, 2014, pp. 296–303.
-2
-
-[Lü26]
-
-H. Lü, Polynomial separation of a shared tensor leg and matrix multiplication in arbitrary characteristic, arXiv:2610.18914, 2026. 4
-
-20
+- [AFT11] B. Alexeev, M. A. Forbes, and J. Tsimerman, *Tensor rank: Some lower and upper bounds*, 2011 IEEE 26th Annual Conference on Computational Complexity, 2011, pp. 283–291. [7](#page-6-2)
+- [AvdBZ26] A. Amanov, M. van den Berg, and J. Zuiddam, *Multiplying matrices via polynomials: exposition and barriers*, [arXiv:2610.30054,](https://arxiv.org/abs/2610.30054) 2026. [4](#page-3-3)
+- [AVW21] J. Alman and V. Vassilevska Williams, *A refined laser method and faster matrix multiplication*, Proceedings of the 2021 ACM-SIAM Symposium on Discrete Algorithms (SODA), Society for Industrial and Applied Mathematics, 2021, pp. 522– 539. [2](#page-1-4)
+- [CW90] D. Coppersmith and S. Winograd, *Matrix multiplication via arithmetic progressions*, Journal of Symbolic Computation **9** (1990), no. 3, 251–280, Computational algebraic complexity editorial. [1,](#page-0-1) [2,](#page-1-4) [11](#page-10-3)
+- [DEK<sup>+</sup> 26] E. Dupont, M. Eisenberger, B. Kozlovskii, A. Mehrabian, F. J. R. Ruiz, A. See, R. Zhou, J. Alman, V. Vassilevska Williams, and M. Balog, *Improving the matrix multiplication exponent with modern optimization and AlphaEvolve*, [arXiv:2608.16884,](https://arxiv.org/abs/2608.16884) 2026. [2](#page-1-4)
+- [DWZ23] R. Duan, H. Wu, and R. Zhou, *Faster matrix multiplication via asymmetric hashing*, 2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS), 2023, pp. 2129–2138. [2](#page-1-4)
+- [Fil26] Y. Filmus, *Matrix multiplication from block identities*, [https://github.com/](https://github.com/YuvalFilmus/matrix-multiplication-block-identities) [YuvalFilmus/matrix-multiplication-block-identities,](https://github.com/YuvalFilmus/matrix-multiplication-block-identities) 2026, Manuscript and accompanying Lean formalization. [4](#page-3-3)
+- [KMZ20] S. Kopparty, G. Moshkovitz, and J. Zuiddam, *Geometric rank of tensors and subrank of matrix multiplication*, Proceedings of the 35th Computational Complexity Conference (Dagstuhl, DEU), Leibniz International Proceedings in Informatics (LIPIcs), vol. 169, Schloss Dagstuhl–Leibniz-Zentrum fuer Informatik, 2020, pp. 35:1–35:21. [11](#page-10-3)
+- [LG14] F. Le Gall, *Powers of tensors and fast matrix multiplication*, Proceedings of the 39th International Symposium on Symbolic and Algebraic Computation (New York, NY, USA), ISSAC '14, Association for Computing Machinery, 2014, pp. 296–303. [2](#page-1-4)
+- [Lü26] H. Lü, *Polynomial separation of a shared tensor leg and matrix multiplication in arbitrary characteristic*, [arXiv:2610.18914,](https://arxiv.org/abs/2610.18914) 2026. [4](#page-3-3)
 
 ## PDF page 21
 
-[OAI26]
-
-OpenAI, An Upper Bound of 9/4 for the Matrix Multiplication Exponent, OpenAI
-Math Release preprint OAI:Matrix-Multiplication-Nine-Fourths-October-2-2026,
-2026. 1, 3, 9, 14, 15, 16, 20
-
-[Pas26]
-
-R. Pass, Matrix multiplication from polynomial packings: A constructive and elementary
-proof of ω ≤ 9/4, arXiv:2610.28627, 2026. 4
-
-[Sch81]
-
-A. Schönhage, Partial and total matrix multiplication, SIAM Journal on Computing
-10 (1981), no. 3, 434–455. 1, 7, 8
-
-[Shp26]
-
-A. Shpilka, Exposition of OpenAI’s matrix multiplication in exponent 9/4 (and an explicit algorithm), https://eccc.weizmann.ac.il/report/2026/281/, October 2026. 4
-
-[Son26]
-
-Z. Song, Faster asymmetric rectangular matrix multiplication, SSRN:7600178, October 2026. 4
-
-[Sto10]
-
-A. J. Stothers, On the complexity of matrix multiplication, Ph.D. thesis, University of
-Edinburgh, 2010. 2
-
-[Str86]
-
-V. Strassen, The asymptotic spectrum of tensors and the exponent of matrix multiplication, 27th Annual Symposium on Foundations of Computer Science, 1986, pp. 49–
-54. 1
-
-[Str87]
-
-, Relative bilinear complexity and matrix multiplication, Journal für die reine
-und angewandte Mathematik 375/376 (1987), 406–443. 2, 11, 14
-
-[Str88]
-
-, The asymptotic spectrum of tensors, Journal für die reine und angewandte
-Mathematik 384 (1988), 102–152. 1
-
-[Uzn26]
-
-P. Uznański, Rectangular matrix multiplication from polynomial products,
-arXiv:2610.10494, 2026. 4
-
-[VW12]
-
-V. Vassilevska Williams, Multiplying matrices faster than Coppersmith-Winograd,
-Proceedings of the Forty-Fourth Annual ACM Symposium on Theory of Computing (New York, NY, USA), STOC ’12, Association for Computing Machinery,
-2012, pp. 887–898. 2
-
-[VWXXZ24] V. Vassilevska Williams, Y. Xu, Z. Xu, and R. Zhou, New bounds for matrix multiplication: from alpha to omega, Proceedings of the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), Society for Industrial and Applied Mathematics, 2024, pp. 3792–3835. 2
-
-21
+- [OAI26] OpenAI, *An Upper Bound of* 9/4 *for the Matrix Multiplication Exponent*, OpenAI Math Release preprint [OAI:Matrix-Multiplication-Nine-Fourths-October-2-2026,](https://github.com/openai/math/blob/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf) 2026. [1,](#page-0-1) [3,](#page-2-1) [9,](#page-8-1) [14,](#page-13-2) [15,](#page-14-2) [16,](#page-15-1) [20](#page-19-10)
+- [Pas26] R. Pass, *Matrix multiplication from polynomial packings: A constructive and elementary proof of ω* ≤ 9/4, [arXiv:2610.28627,](https://arxiv.org/abs/2610.28627) 2026. [4](#page-3-3)
+- [Sch81] A. Schönhage, *Partial and total matrix multiplication*, SIAM Journal on Computing **10** (1981), no. 3, 434–455. [1,](#page-0-1) [7,](#page-6-2) [8](#page-7-3)
+- [Shp26] A. Shpilka, *Exposition of OpenAI's matrix multiplication in exponent* 9/4 *(and an explicit algorithm)*, [https://eccc.weizmann.ac.il/report/2026/281/,](https://eccc.weizmann.ac.il/report/2026/281/) October 2026. [4](#page-3-3)
+- [Son26] Z. Song, *Faster asymmetric rectangular matrix multiplication*, [SSRN:7600178,](https://ssrn.com/abstract=7600178) October 2026. [4](#page-3-3)
+- [Sto10] A. J. Stothers, *On the complexity of matrix multiplication*, Ph.D. thesis, University of Edinburgh, 2010. [2](#page-1-4)
+- [Str86] V. Strassen, *The asymptotic spectrum of tensors and the exponent of matrix multiplication*, 27th Annual Symposium on Foundations of Computer Science, 1986, pp. 49– 54. [1](#page-0-1)
+- [Str87] , *Relative bilinear complexity and matrix multiplication*, Journal für die reine und angewandte Mathematik **375/376** (1987), 406–443. [2,](#page-1-4) [11,](#page-10-3) [14](#page-13-2)
+- [Str88] , *The asymptotic spectrum of tensors*, Journal für die reine und angewandte Mathematik **384** (1988), 102–152. [1](#page-0-1)
+- [Uzn26] P. Uzna ´nski, *Rectangular matrix multiplication from polynomial products*, [arXiv:2610.10494,](https://arxiv.org/abs/2610.10494) 2026. [4](#page-3-3)
+- [VW12] V. Vassilevska Williams, *Multiplying matrices faster than Coppersmith-Winograd*, Proceedings of the Forty-Fourth Annual ACM Symposium on Theory of Computing (New York, NY, USA), STOC '12, Association for Computing Machinery, 2012, pp. 887–898. [2](#page-1-4)
+- [VWXXZ24] V. Vassilevska Williams, Y. Xu, Z. Xu, and R. Zhou, *New bounds for matrix multiplication: from alpha to omega*, Proceedings of the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), Society for Industrial and Applied Mathematics, 2024, pp. 3792–3835. [2](#page-1-4)
