@@ -2,6 +2,8 @@ Source: https://doi.org/10.1038/s41586-024-08445-2
 PDF sha256: 2fa770a6ed710fa72994907259a2f4096161a21bedc208fa5bd3a303808d711d
 License: CC-BY-NC-ND-4.0
 PDF: aghaee_2025_interferometric_single_shot_parity_measurement_inas_al.pdf in this directory (transcription filed beside it publicly by owner direction of 2026-11-28)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of aghaee_2025_interferometric_single_shot_parity_measurement_inas_al.pdf
 
