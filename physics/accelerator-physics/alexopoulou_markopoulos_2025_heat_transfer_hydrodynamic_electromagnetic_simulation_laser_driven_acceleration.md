@@ -8,7 +8,7 @@ Transcription of `alexopoulou_markopoulos_2025_heat_transfer_hydrodynamic_electr
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
-Second engine: Marker with pdftotext lines read pages 4, 9, 13, 16, 22-23, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
+Second engine: Marker with pdftotext lines read pages 4, 9, 13, 16; Marker with passages read from the page image read pages 22-23, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
 
@@ -919,16 +919,16 @@ $$T_{e,relativistic}(MeV) = 0.34 (I_{18} \lambda_{\mu m}^2)^{0.55} \tau_{ps}^{0.
 ## PDF page 22
 
 794 
-$$f(\theta) = \begin{cases} (2e^{-\theta^2/\chi_c^2}B)\sqrt{\theta/\sin\theta}, & d \le (1/3)d_e^{CSDA\ length} \\ 0.23(0.717 + \cos\theta)\cos\theta, & d > (1/3)d_e^{CSDA\ length} \end{cases} \tag{24}$$
+$$f(\theta) = \begin{cases} (2e^{-\vartheta^2}/\chi_c^2 B)\sqrt{\theta/\sin\theta}, & d \le (1/3)d^{CSDA\ length}_{e} \\ 0.23(0.717 + \cos\theta)\cos\theta, & d > (1/3)d^{CSDA\ length}_{e} \end{cases} \tag{24}$$
 
-where  $d_e^{CSDA length} = d_e^{CSDA range}/\rho$  is the Continuous Slowing Down Approximation<sup>46</sup>
+where  $d^{CSDA\ length}_{e} = d^{CSDA\ range}_{e}/\rho$  is the Continuous Slowing Down Approximation<sup>46</sup>
 
 796 (CSDA) range d<sub>e</sub><sup>CSDA range</sup>(g cm<sup>-2</sup>) of electrons, converted in length units and:
 
-$$9 = \frac{\theta}{\chi_{c}\sqrt{B}} \tag{25}$$
+$$\vartheta = \frac{\theta}{\chi_{c}\sqrt{B}} \tag{25}$$
 
 798 B-lnB = 
-$$\ln(\chi^2/\chi^2_{1}) \tag{26}$$
+$$\ln(\chi_c^2/\chi_{a'}^2) \tag{26}$$
 
 799 
 $$\chi_{a'}^2 = 1.167 (1.13 + 3.76a_1^2) \lambda_{\text{Broglie}}^2 / a_2^2 \tag{27}$$
@@ -939,7 +939,7 @@ $$\lambda_{\text{Broglie}} = \hbar/p_{\text{e}} \text{ (de Broglie wavelength)} 
 $$a_1 = Ze^2/(4\pi\epsilon_0\hbar\beta c) \tag{29}$$
 
 802 
-$$\beta = v_{driff}/c \tag{30}$$
+$$\beta = v_{drift}/c \tag{30}$$
 
 803 
 $$a_2 = 0.885 a_B Z^{-1/3} \tag{31}$$
@@ -950,7 +950,7 @@ $$a_2 = 0.885 a_B Z^{-1/3} \tag{31}$$
 - 807 Electron energy losses due to collisions are described by:
 
 808 
-$$dT_{e,relativistic}/dz = -\rho P_{e,stopping}^{total} (T_{e,relativistic}) \tag{32}$$
+$$dT_{e,relativistic}/dz = -\rho P^{total}_{e,stopping} (T_{e,relativistic}) \tag{32}$$
 
 - where P<sup>total</sup><sub>e,stopping</sub> is the total stopping power and includes both collisional and radiative
 - 810 losses.
@@ -963,7 +963,7 @@ $$dT_{e,relativistic}/dz = -\rho P_{e,stopping}^{total} (T_{e,relativistic}) \ta
 $$N_{p,escape} = (1 - C_R)N_{e,front} \left[\frac{d_p}{d_p + d}\right] \left(w_e + \frac{w_{\gamma}d}{d_{\gamma}}\right) \tag{33}$$
 
 - where N<sub>e,front</sub> is the total number of relativistic electrons accelerated by the laser, C<sub>R</sub> is
-- 817 the reflux coefficient and  $d_p$  and  $d_y$  are average positron and photon path lengths,
+- 817 the reflux coefficient and  $d_p$  and  $d_{\gamma}$  are average positron and photon path lengths,
 - respectively. Photon attenuation length  $d_{\gamma}$  is<sup>20</sup>:
 
 819 
@@ -974,7 +974,7 @@ where  $\sigma_{atot}$  (cm<sup>2</sup>/g) is the photon total attenuation cross
 821 photon energy  $E_{\gamma}$ , given by:
 
 822 
-$$E_v = Y_R T_e \tag{35}$$
+$$E_{\gamma} = Y_R T_e \tag{35}$$
 
 - 823 in which  $Y_R$  is the radiation yield.
 - Positron path length d<sub>p</sub> is approximated by the CSDA range, assuming low-energy
@@ -982,23 +982,15 @@ $$E_v = Y_R T_e \tag{35}$$
 - Pair production probabilities by a photon  $(w_{\gamma})$  and by an electron  $(w_{e})$  are  $^{47}$ :
 
 827 
-$$w_{\gamma} = w_{\gamma}^{\infty} \left( 1 - e^{\sigma_{\text{atot}} n_{i} d} \right)$$
-
-<!-- lines of the running head, figures and margins, from the PDF text layer -->
-
-(2e−ϑ /χ2c B)√θ/sinθ, d ≤ (1/3)dCSDA  
-0.23(0.717 + cosθ)cosθ, d \\> (1/3)dCSDA  
-= dCSDA  
-dγ = 1/ρσatot ൫Eγ ൯  
-σatot ni d
+$$w_{\gamma} = w_{\gamma}^{\infty} \left( 1 - e^{\sigma_{\text{atot}} n_{i} d} \right) \tag{36}$$
 
 ## PDF page 23
 
 828 
-$$w_{e} = \int_{2m_{e}c^{2}}^{T_{e}} (\sigma_{e^{-} \rightarrow 2e^{-}e^{+}}) n_{i} [-\rho P_{e,\text{stopping}}^{\text{collisional}}(T_{e})] dT_{e} \tag{37}$$
+$$w_{e} = \int_{2m_{e}c^{2}}^{T_{e}} (\sigma_{e^{-} \rightarrow 2e^{-}e^{+}}) n_{i} [-\rho P^{\text{collisional}}_{e,\text{stopping}}(T_{e})] dT_{e} \tag{37}$$
 
 - where  $w_{\gamma}^{\infty}$  is the probability of pair production by a photon at infinity thickness foil,
-- P<sub>e,stopping</sub> is the collisional-only electron stopping power and  $\sigma_{e^- \to 2e^-e^+}$  is the Trident
+- P<sub>e,stopping</sub><sup>collisional</sup> is the collisional-only electron stopping power and  $\sigma_{e^- \to 2e^-e^+}$  is the Trident
 - 831 cross-section:
 
 832 
@@ -1006,7 +998,7 @@ $$\sigma_{e^- \to 2e^-e^+} = \frac{28\pi Z^2 r_e^2 a^2}{27} \ln^3 \left(\frac{T_
 
 - where  $r_e$  is the classical electron radius and a = 1/137 is the fine structure constant.
 - Parameters  $\sigma_{atot}$  and  $w_{\gamma}^{\infty}$  are interpolated from XCOM database<sup>50</sup> (for Au), whereas
-- Ptotal e,stopping, Pe,stopping and CSDA ranges are interpolated from ESTAR database (for Au)
+- P<sub>e,stopping</sub><sup>total</sup>, P<sub>e,stopping</sub><sup>collisional</sup> and CSDA ranges are interpolated from ESTAR database<sup>51</sup> (for Au)
 - from National Institute of Standards and Technology (NIST).
 - 837 Sheath electric field
 - When electrons exit the rear side of the foil, charge separation creates a sheath electric
@@ -1031,7 +1023,7 @@ $$\tau_{\text{norm}} = \frac{\omega_{i,\text{rear}}\tau}{2e}, \text{ with } \tau
 849 
 $$\tau_{acc} = \sqrt{t_p^2 + \tau_{expansion}^2 + (r_{beam}/v_{drift})^2} \tag{42}$$
 
-- where  $\tau_{expansion} = 6/\omega_{i \, rear}$  is the plasma expansion time and  $\omega_{i,rear}$  is the ion plasma
+- where  $\tau_{expansion} = 6/\omega_{i,rear}$  is the plasma expansion time and  $\omega_{i,rear}$  is the ion plasma
 - 851 frequency at the rear side.
 - 852 Validation procedure
 - 853 To evaluate the predictive accuracy of our simulation framework, we compare our
@@ -1044,12 +1036,6 @@ $$\tau_{acc} = \sqrt{t_p^2 + \tau_{expansion}^2 + (r_{beam}/v_{drift})^2} \tag{4
 - A prediction is considered totally accurate (0% error) if it falls within the experimental
 - uncertainty range (i.e., within the upper and lower bounds of the black bars). If the
 - model result lies outside this range, the relative error is computed with respect to the
-
-<!-- lines of the running head, figures and margins, from the PDF text layer -->
-
-we = ∫2me c2 (σe-→2e-e+ )ni [−ρPcollisional  
-collisional  
-τnorm =
 
 ## PDF page 24
 
