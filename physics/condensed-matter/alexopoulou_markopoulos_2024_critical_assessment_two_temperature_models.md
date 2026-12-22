@@ -8,7 +8,7 @@ Transcription of `alexopoulou_markopoulos_2024_critical_assessment_two_temperatu
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
-Second engine: Marker with pdftotext lines read pages 4, 6, 8, 12-14, 16, 18-19, 25, 27, 29-31, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
+Second engine: Marker with pdftotext lines read pages 4, 6, 8, 12-14, 16, 18-19, 27, 29-31; Marker with passages read from the page image read pages 9, 20-21, 25, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
 
@@ -450,21 +450,7 @@ $$S_{temporal}^{sech^{2}}(t) = A_{temporal}^{sech^{2}} sech^{2} \left[ 2ln \left
 
 where  $A_{temporal}^{sech^2}$  is calculated by [47]:
 
-$$\int_{-\infty}^{+\infty} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}$$
-
-$$\int_{-\infty}^{sech^{2}} S_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}}(t)dt = \int_{-\infty}^$$
+$$\int_{-\infty}^{+\infty} S_{temporal}^{sech^{2}}(t)dt=\int_{-\infty}^{+\infty} A_{temporal}^{sech^{2}} sech^{2}\left[2ln\left(1+\sqrt{2}\right)\frac{t-2t_{p}}{t_{p}}\right]dt=1 \tag{58}$$
 
 Assuming that  $k = \frac{2ln(1+\sqrt{2})}{t_p}$  and  $u = k(t-2t_p)$ :
 
@@ -492,7 +478,7 @@ $$= \lim_{u \to +\infty} \frac{e^{2u} - 1}{e^{2u} + 1} = -1 \tag{61}$$
 
 Eventually,
 
-$$A_{temporal}^{sech^2} = \frac{ln(1+\sqrt{2})}{t_n} \tag{62}$$
+$$A_{temporal}^{sech^2} = \frac{ln(1+\sqrt{2})}{t_p} \tag{62}$$
 
 So.
 
@@ -942,9 +928,14 @@ Fig. 3 Grid of discretized points of an FDM model
 $$\int_{0}^{L} f(x) sin\left(\frac{n\pi}{L}x\right)$$
 
 $$dx = \sum_{n=1}^{\infty} \int_{0}^{L} A_{n} sin\left(\frac{n\pi}{L}x\right) sin\left(\frac{n\pi}{L}x\right)$$
-forthecase of  $n = m \to \frac{L}{2}$  for all the other cases  $\to 0$ 
 
-$$dx \Rightarrow \qquad \Rightarrow \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad$$
+$$dx\overset{for\ the\ case\ of\ n=m\to\frac{L}{2},\ for\ all\ the\ other\ cases\to 0}{\Rightarrow}$$
+
+$$\int_{0}^{L} f(x) sin\left(\frac{n\pi}{L}x\right)$$
+
+$$dx = A_{n}\left(\frac{L}{2}+0+0+\ldots\right)=A_{n}\frac{L}{2} =>$$
+
+$$A_{n}=\frac{2}{L}\int_{0}^{L} f(x) sin\left(\frac{n\pi}{L}x\right)dx \tag{91}$$
 
 By substituting (91) to (88), eventually the analytical solution is:
 
@@ -964,7 +955,7 @@ In this example, the space of the control surface has been discretized by (I+1) 
 
 For reasons of better visual understanding, the above example gives a 2D grid. However, the grid and the symbol of temperature can be generalized in order to include and the discretization according the z-axis. If it is assumed that the control volume is discretized with (K+1) points according the z-axis, then the temperature at the random point (i,j,k) is symbolized as  $T_{i,j,k}$ .
 
-Now, if the temperature of each point changes with time, then it is necessary to, also, add a time discretization to the problem. Usually, in the simulation the time discretization is implemented as an appropriate time step that has been set by the researcher. If it is assumed that the duration of the phenomenon is from 0 to L, then the temperature at the random point (i,j,k) at the random time l is symbolized as  $T_{i,i,k,l}$ .
+Now, if the temperature of each point changes with time, then it is necessary to, also, add a time discretization to the problem. Usually, in the simulation the time discretization is implemented as an appropriate time step that has been set by the researcher. If it is assumed that the duration of the phenomenon is from 0 to L, then the temperature at the random point (i,j,k) at the random time l is symbolized as  $T_{i,j,k,l}$ .
 
 In order to understand how the FDM solves a problem, the following 3D heat equation with a constant heat source is given as an example:
 
@@ -978,7 +969,7 @@ $$\frac{\partial T}{\partial t} = \frac{T_{i,j,k,l+1} - T_{i,j,k,l}}{\Delta t} \
 
 $$\frac{\partial^2 T}{\partial x^2} = \frac{T_{i-1,j,k,l} - 2T_{i,j,k,l} + T_{i+1,j,k,l}}{\Delta x^2} \tag{95}$$
 
-$$\frac{\partial^2 T}{\partial v^2} = \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta v^2} \tag{96}$$
+$$\frac{\partial^2 T}{\partial y^2} = \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta y^2} \tag{96}$$
 
 $$\frac{\partial^2 T}{\partial z^2} = \frac{T_{i,j,k-1,l} - 2T_{i,j,k,l} + T_{i,j,k+1,l}}{\Delta z^2} \tag{97}$$
 
@@ -988,7 +979,7 @@ The above Taylor expansion is based on the explicit method. If it is desired to 
 
 By discretizing the 3D heat equation with the explicit Taylor expansions, then:
 
-$$\begin{split} &\rho C_{p} \frac{T_{i,j,k,l+1} - T_{i,j,k,l}}{\Delta t} \\ &= k \left[ \frac{T_{i-1,j,k,l} - 2T_{i,j,k,l} + T_{i+1,j,k,l}}{\Delta x^{2}} \right. \\ &\quad + \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta y^{2}} + \frac{T_{i,j,k-1,l} - 2T_{i,j,k,l} + T_{i,j,k+1,l}}{\Delta z^{2}} \right] \\ &\quad + S = > T_{i,j,k,l+1} = (\Delta t/\rho C_{p}) \left( S + \rho C_{p} \frac{T_{i,j,k,l}}{\Delta t} \right. \\ &\quad + k \left[ \frac{T_{i-1,j,k,l} - 2T_{i,j,k,l} + T_{i+1,j,k,l}}{\Delta x^{2}} + \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta y^{2}} \right. \\ &\quad + \frac{T_{i,j,k-1,l} - 2T_{i,j,k,l} + T_{i,j,k+1,l}}{\Delta z^{2}} \right] \right) \end{split}$$
+$$\begin{split}&\rho C_{p}\frac{T_{i,j,k,l+1}-T_{i,j,k,l}}{\Delta t}\\ &=k\Big[\frac{T_{i-1,j,k,l}-2T_{i,j,k,l}+T_{i+1,j,k,l}}{\Delta x^{2}}\\ &\quad+\frac{T_{i,j-1,k,l}-2T_{i,j,k,l}+T_{i,j+1,k,l}}{\Delta y^{2}}+\frac{T_{i,j,k-1,l}-2T_{i,j,k,l}+T_{i,j,k+1,l}}{\Delta z^{2}}\Big]\\ &\quad+S => T_{i,j,k,l+1}=(\Delta t/\rho C_{p})\Big(S+\rho C_{p}\frac{T_{i,j,k,l}}{\Delta t}\\ &\quad+k\Big[\frac{T_{i-1,j,k,l}-2T_{i,j,k,l}+T_{i+1,j,k,l}}{\Delta x^{2}}+\frac{T_{i,j-1,k,l}-2T_{i,j,k,l}+T_{i,j+1,k,l}}{\Delta y^{2}}\\ &\quad+\frac{T_{i,j,k-1,l}-2T_{i,j,k,l}+T_{i,j,k+1,l}}{\Delta z^{2}}\Big]\Big)\end{split} \tag{98}$$
 
 Some of the temperatures of the above discretized equation are known (initial and boundary conditions), whereas some other temperatures are unknown, so they need to be predicted as a first step and then with iterations to be corrected. These iterations will continue till the correct temperature is found for each point and for each time step.
 
@@ -1159,8 +1150,7 @@ where  $\varphi$  is the effective pair potential and  $r_{pq}$  is the distance
 
 The simplest way to estimate the pair potential is with the Lennard–Jones potential function:
 
-$$\varphi(r_{pq}) = 4\varepsilon \left[ \left( \frac{\sigma}{r_{pq}} \right)^{12} - \left( \frac{\sigma}{r_{pq}} \right)^{6}$$
- (116)
+$$\varphi(r_{pq})=4\varepsilon[\left(\frac{\sigma}{r_{pq}}\right)^{12}-\left(\frac{\sigma}{r_{pq}}\right)^{6} \tag{116}$$
 
 where  $\sigma$  and  $\varepsilon$  are length and energy scales, respectively.
 
