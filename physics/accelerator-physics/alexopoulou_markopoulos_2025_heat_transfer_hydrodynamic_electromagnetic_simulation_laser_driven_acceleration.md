@@ -202,8 +202,7 @@ Background on the physical mechanism of TNSA
 $$\begin{cases}
 C_e \partial T_e / \partial t = -\nabla (-k_e \nabla T_e) - G(T_e - T_i) + S_{laser} \\
 C_i \partial T_i / \partial t = -\nabla (-k_i \nabla T_i) + G(T_e - T_i)
-\end{cases}$$
-(1)
+\end{cases} \tag{1}$$
 
 - where Te and Ti are the electron and lattice temperatures, Ce and Ci are the electron and 189
 - lattice heat capacities, ke and ki are the electron and lattice thermal conductivities and 190
@@ -217,14 +216,12 @@ C_i \partial T_i / \partial t = -\nabla (-k_i \nabla T_i) + G(T_e - T_i)
 - and energy conservation are solved<sup>18</sup>: 195
 
 196 
-$$\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \mathbf{u}) = 0$$
- (2)
+$$\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \mathbf{u}) = 0 \tag{2}$$
 
  $\frac{\partial(\rho \mathbf{u})}{\partial t} + \nabla \cdot (\rho \mathbf{u} \mathbf{u}) + \nabla \cdot \mathbf{P} = \rho \mathbf{F}$ 198 (3)
 
 199 
-$$\frac{\partial \left(\frac{\rho \mathbf{u}^2}{2} + \rho e_{internal}\right)}{\partial t} + \nabla \cdot \left[ \left(\frac{\rho \mathbf{u}^2}{2} + \rho e_{internal} + \mathbf{p}\right) \mathbf{u} \right] = \rho \mathbf{F} \cdot \mathbf{u}$$
- (4)
+$$\frac{\partial \left(\frac{\rho \mathbf{u}^2}{2} + \rho e_{internal}\right)}{\partial t} + \nabla \cdot \left[ \left(\frac{\rho \mathbf{u}^2}{2} + \rho e_{internal} + \mathbf{p}\right) \mathbf{u} \right] = \rho \mathbf{F} \cdot \mathbf{u} \tag{4}$$
 
 where  $\rho$  is the material's density,  $e_{internal}$  is the internal energy of the material,  $\mathbf{u}$  is the 200
 
@@ -241,8 +238,7 @@ where  $\rho$  is the material's density,  $e_{internal}$  is the internal energ
 - 208 diffusion equation $^{20}$ :
 
 209 
-$$\frac{\partial n}{\partial t} = \nabla \cdot (D(n, T_e) \nabla n)$$
- (5)
+$$\frac{\partial n}{\partial t} = \nabla \cdot (D(n, T_e) \nabla n) \tag{5}$$
 
 - where the ambipolar diffusion coefficient D reflects the coupled electron-ion transport.
 - To gain analytical insight, we employ a self-similar solution of the form n(x,t) =
@@ -268,8 +264,7 @@ $$\frac{\partial n}{\partial t} = \nabla \cdot (D(n, T_e) \nabla n)$$
 - 231 Gauss's  $law^{20}$ :
 
 232 
-$$\frac{\partial E_{\text{field}}}{\partial x} = \frac{e_{\text{charge}}}{\epsilon_0} (n_e - n_i)$$
- (6)
+$$\frac{\partial E_{\text{field}}}{\partial x} = \frac{e_{\text{charge}}}{\epsilon_0} (n_e - n_i) \tag{6}$$
 
 - where E<sub>field</sub> is the electric field, e<sub>charge</sub> is the elementary charge, ε<sub>0</sub> is the vacuum
 - permittivity and n<sub>e</sub> and n<sub>i</sub> are the electron and ion number densities. The evolution of
@@ -280,8 +275,7 @@ $$\frac{\partial \rho_{\text{electric}}}{\partial t} + \frac{\partial J}{\partia
 - where  $\rho_{density}$  is the electric charge density and J is the electric current density.
 - Then, the resulting electric field accelerates ions according to the momentum equation:
 
-$$m_{i} = \frac{dv_{i}}{dt} = e_{charge} E_{field}$$
- (8)
+$$m_{i} = \frac{dv_{i}}{dt} = e_{charge} E_{field} \tag{8}$$
 
 - where  $m_i$  is the ion mass and  $v_i$  is the ion velocity.
 - These coupled equations describe how the displacement of fast electrons into vacuum
@@ -571,8 +565,7 @@ where  $I_{14}$  is the laser irradiance in  $10^{14}\,Wcm^{-2}$ ,  $\lambda_{\m
 Note that the scaling law for the hot preplasma electron temperature T<sub>e,hot</sub> is not developed in this paper, as a widely accepted expression already exists in literature. For completeness, this equation is presented below:
 
 483 
-$$T_{e,hot}(keV) = 1.7[(1-R)I_{14}\lambda_{\mu m}^2]^{2/3}$$
- (11)
+$$T_{e,hot}(keV) = 1.7[(1-R)I_{14}\lambda_{\mu m}^2]^{2/3} \tag{11}$$
 
 These scaling laws (analytical expressions or contour maps) allow to estimate preplasma conditions by simply inputting laser parameters (irradiance, wavelength and – if applicable – plasma expansion time), either by solving the formulas or by reading the appropriate values from the iso-Δt contour maps. In the cases of contour maps, if Δt falls between two iso-lines, intermediate values can be estimated by interpolation between adjacent iso-Δt curves.
 
@@ -686,16 +679,13 @@ Here we present a comprehensive modeling and optimization framework for laser-dr
 - estimated for Au using the following expressions, respectively<sup>21</sup>:
 
 707 
-$$G = G_{rt}[(A_e/B_t)(T_e + T_i) + 1]$$
- (12)
+$$G = G_{rt}[(A_e/B_t)(T_e + T_i) + 1] \tag{12}$$
 
 708 
-$$C_e = B_e T_e$$
- (13)
+$$C_e = B_e T_e \tag{13}$$
 
 709 
-$$k_e = \frac{k_i (\theta_e^2 + 0.16)^{1.25} (\theta_e + 0.44) \theta_e}{(\theta_e^2 + 0.092)^{0.5} (\theta_e^2 + \beta \theta_i)}$$
- (14)
+$$k_e = \frac{k_i (\theta_e^2 + 0.16)^{1.25} (\theta_e + 0.44) \theta_e}{(\theta_e^2 + 0.092)^{0.5} (\theta_e^2 + \beta \theta_i)} \tag{14}$$
 
 - 710 where G<sub>rt</sub> is the electron-lattice coupling factor, estimated at room temperature
 - conditions,  $A_c$  and  $B_l$  are material constants related to electron relaxation time,  $B_c$  is the
@@ -714,8 +704,7 @@ $$k_e = \frac{k_i (\theta_e^2 + 0.16)^{1.25} (\theta_e + 0.44) \theta_e}{(\theta
 - 721 is estimated as <sup>19</sup>:
 
 722 
-$$d_{ablation} = \int_0^\infty u_2(t) dt$$
- (15)
+$$d_{ablation} = \int_0^\infty u_2(t) dt \tag{15}$$
 
 - where  $u_2$  is the particle velocity corresponding to the post-shock state ( $\rho_2$ ,  $T_2$ ,  $P_2$ ,
 - 724 e<sub>internal,2</sub>). This state is determined by the intersection of the Rayleigh line with the
@@ -724,8 +713,7 @@ $$d_{ablation} = \int_0^\infty u_2(t) dt$$
 - 727 defined as 19:
 
 728 
-$$P_2 - P_1 = u_s^2 \left( \rho_1 - \frac{\rho_1^2}{\rho_2} \right)$$
- (16)
+$$P_2 - P_1 = u_s^2 \left( \rho_1 - \frac{\rho_1^2}{\rho_2} \right) \tag{16}$$
 
 - 729 where  $u_s$  is the shock wave velocity.
 - 730 The Rankine-Hugoniot curve<sup>33,34</sup> provides the set of all thermodynamic states
@@ -738,8 +726,7 @@ $$P_2 - P_1 = u_s^2 \left( \rho_1 - \frac{\rho_1^2}{\rho_2} \right)$$
 - 737 conservation relation:
 
 738 
-$$e_{\text{internal},2} - e_{\text{internal},1} = \frac{1}{2} (P_2 + P_1) \left( \frac{1}{\rho_1} - \frac{1}{\rho_2} \right)$$
- (17)
+$$e_{\text{internal},2} - e_{\text{internal},1} = \frac{1}{2} (P_2 + P_1) \left( \frac{1}{\rho_1} - \frac{1}{\rho_2} \right) \tag{17}$$
 
 - 739 within a defined numerical tolerance. Once validated, the corresponding particle
 - velocity is computed from the conservation equations. Repeating this process across
@@ -770,8 +757,7 @@ $$760 L_{\text{preplasma}} = \int_{\omega_i^{-1}}^{\Delta t} v_i(t) dt (18)$$
 
 where  $\omega_i$  is the ion plasma frequency: 761
 
-$$762 \qquad \omega_{i} = \sqrt{Z^{*} \frac{e_{charge}^{2} n_{i,0}}{\varepsilon_{0} m_{i}}}$$
- (19)
+$$762 \qquad \omega_{i} = \sqrt{Z^{*} \frac{e_{charge}^{2} n_{i,0}}{\varepsilon_{0} m_{i}}} \tag{19}$$
 
 and  $v_i(t)$  is the ion velocity obtained from a self-similar solution<sup>37</sup> of the hydrodynamic 763
 
@@ -792,8 +778,7 @@ $$770 c_s = \sqrt{Z^* \frac{T_{e,preplasma}}{m_i}} (21)$$
 - 774
 
 775 
-$$c_s(km/s) = c_{s,0}^{-1/2} [c_{s,0} + (S - 1)u_2] \sqrt{c_{s,0} + 2Su_2 - \frac{\gamma_G Su_2^2}{c_{s,0} + Su_2}}$$
- (22)
+$$c_s(km/s) = c_{s,0}^{-1/2} [c_{s,0} + (S - 1)u_2] \sqrt{c_{s,0} + 2Su_2 - \frac{\gamma_G Su_2^2}{c_{s,0} + Su_2}} \tag{22}$$
 
 - where  $c_{s,0}$  is the sound speed at the solid material, S is a material-related dimensionless 776
 - shock parameter (for Au, S = 1.521) and  $\gamma_G$  is the Grüneisen parameter. 777
@@ -806,8 +791,7 @@ $$c_s(km/s) = c_{s,0}^{-1/2} [c_{s,0} + (S - 1)u_2] \sqrt{c_{s,0} + 2Su_2 - \fra
 - relativistic electron temperature is estimated by 42: 784
 
 785 
-$$T_{e,relativistic}(MeV) = 0.34 (I_{18} \lambda_{\mu m}^2)^{0.55} \tau_{ps}^{0.27} L_{cold,\mu m}^{0.32}$$
- (23)
+$$T_{e,relativistic}(MeV) = 0.34 (I_{18} \lambda_{\mu m}^2)^{0.55} \tau_{ps}^{0.27} L_{cold,\mu m}^{0.32} \tag{23}$$
 
 - where  $I_{18}$  is the main pulse irradiance in units of  $10^{18}$  Wcm<sup>-2</sup>,  $\tau_{ps}$  is the main pulse 786
 - duration in picoseconds and  $L_{cold,\mu m}$  is the cold preplasma scale length in microns. 787
@@ -821,38 +805,30 @@ $$T_{e,relativistic}(MeV) = 0.34 (I_{18} \lambda_{\mu m}^2)^{0.55} \tau_{ps}^{0.
 ## PDF page 22
 
 794 
-$$f(\theta) = \begin{cases} (2e^{-\theta^2/\chi_c^2}B)\sqrt{\theta/\sin\theta}, & d \le (1/3)d_e^{CSDA\ length} \\ 0.23(0.717 + \cos\theta)\cos\theta, & d > (1/3)d_e^{CSDA\ length} \end{cases}$$
-(24)
+$$f(\theta) = \begin{cases} (2e^{-\theta^2/\chi_c^2}B)\sqrt{\theta/\sin\theta}, & d \le (1/3)d_e^{CSDA\ length} \\ 0.23(0.717 + \cos\theta)\cos\theta, & d > (1/3)d_e^{CSDA\ length} \end{cases} \tag{24}$$
 
 where  $d_e^{CSDA length} = d_e^{CSDA range}/\rho$  is the Continuous Slowing Down Approximation<sup>46</sup>
 
 796 (CSDA) range d<sub>e</sub><sup>CSDA range</sup>(g cm<sup>-2</sup>) of electrons, converted in length units and:
 
-$$9 = \frac{\theta}{\chi_{c}\sqrt{B}}$$
- (25)
+$$9 = \frac{\theta}{\chi_{c}\sqrt{B}} \tag{25}$$
 
 798 B-lnB = 
-$$\ln(\chi^2/\chi^2_{1})$$
- (26)
+$$\ln(\chi^2/\chi^2_{1}) \tag{26}$$
 
 799 
-$$\chi_{a'}^2 = 1.167 (1.13 + 3.76a_1^2) \lambda_{\text{Broglie}}^2 / a_2^2$$
- (27)
+$$\chi_{a'}^2 = 1.167 (1.13 + 3.76a_1^2) \lambda_{\text{Broglie}}^2 / a_2^2 \tag{27}$$
 
-$$\lambda_{\text{Broglie}} = \hbar/p_{\text{e}} \text{ (de Broglie wavelength)}$$
- (28)
+$$\lambda_{\text{Broglie}} = \hbar/p_{\text{e}} \text{ (de Broglie wavelength)} \tag{28}$$
 
 801 
-$$a_1 = Ze^2/(4\pi\epsilon_0\hbar\beta c)$$
- (29)
+$$a_1 = Ze^2/(4\pi\epsilon_0\hbar\beta c) \tag{29}$$
 
 802 
-$$\beta = v_{driff}/c$$
- (30)
+$$\beta = v_{driff}/c \tag{30}$$
 
 803 
-$$a_2 = 0.885 a_B Z^{-1/3}$$
- (31)
+$$a_2 = 0.885 a_B Z^{-1/3} \tag{31}$$
 
 - where a<sub>B</sub> is the Bohr radius, Z is material's atomic number, p<sub>e</sub> is the electron
 - momentum, v<sub>drift</sub> is the electron drift velocity, c is the speed of light and ħ is the reduced
@@ -860,8 +836,7 @@ $$a_2 = 0.885 a_B Z^{-1/3}$$
 - 807 Electron energy losses due to collisions are described by:
 
 808 
-$$dT_{e,relativistic}/dz = -\rho P_{e,stopping}^{total} (T_{e,relativistic})$$
- (32)
+$$dT_{e,relativistic}/dz = -\rho P_{e,stopping}^{total} (T_{e,relativistic}) \tag{32}$$
 
 - where P<sup>total</sup><sub>e,stopping</sub> is the total stopping power and includes both collisional and radiative
 - 810 losses.
@@ -871,24 +846,21 @@ $$dT_{e,relativistic}/dz = -\rho P_{e,stopping}^{total} (T_{e,relativistic})$$
 - positrons escaping the target is estimated by<sup>47</sup>:
 
 815 
-$$N_{p,escape} = (1 - C_R)N_{e,front} \left[\frac{d_p}{d_p + d}\right] \left(w_e + \frac{w_{\gamma}d}{d_{\gamma}}\right)$$
- (33)
+$$N_{p,escape} = (1 - C_R)N_{e,front} \left[\frac{d_p}{d_p + d}\right] \left(w_e + \frac{w_{\gamma}d}{d_{\gamma}}\right) \tag{33}$$
 
 - where N<sub>e,front</sub> is the total number of relativistic electrons accelerated by the laser, C<sub>R</sub> is
 - 817 the reflux coefficient and  $d_p$  and  $d_y$  are average positron and photon path lengths,
 - respectively. Photon attenuation length  $d_{\gamma}$  is<sup>20</sup>:
 
 819 
-$$d_{\gamma} = 1/\rho \sigma_{atot}(E_{\gamma})$$
- (34)
+$$d_{\gamma} = 1/\rho \sigma_{atot}(E_{\gamma}) \tag{34}$$
 
 where  $\sigma_{atot}$  (cm<sup>2</sup>/g) is the photon total attenuation cross-section, which depends on
 
 821 photon energy  $E_{\gamma}$ , given by:
 
 822 
-$$E_v = Y_R T_e$$
- (35)
+$$E_v = Y_R T_e \tag{35}$$
 
 - 823 in which  $Y_R$  is the radiation yield.
 - Positron path length d<sub>p</sub> is approximated by the CSDA range, assuming low-energy
@@ -901,16 +873,14 @@ $$w_{\gamma} = w_{\gamma}^{\infty} \left( 1 - e^{\sigma_{\text{atot}} n_{i} d} \
 ## PDF page 23
 
 828 
-$$w_{e} = \int_{2m_{e}c^{2}}^{T_{e}} (\sigma_{e^{-} \rightarrow 2e^{-}e^{+}}) n_{i} [-\rho P_{e,\text{stopping}}^{\text{collisional}}(T_{e})] dT_{e}$$
-(37)
+$$w_{e} = \int_{2m_{e}c^{2}}^{T_{e}} (\sigma_{e^{-} \rightarrow 2e^{-}e^{+}}) n_{i} [-\rho P_{e,\text{stopping}}^{\text{collisional}}(T_{e})] dT_{e} \tag{37}$$
 
 - where  $w_{\gamma}^{\infty}$  is the probability of pair production by a photon at infinity thickness foil,
 - P<sub>e,stopping</sub> is the collisional-only electron stopping power and  $\sigma_{e^- \to 2e^-e^+}$  is the Trident
 - 831 cross-section:
 
 832 
-$$\sigma_{e^- \to 2e^-e^+} = \frac{28\pi Z^2 r_e^2 a^2}{27} \ln^3 \left(\frac{T_e}{m_e c^2}\right)$$
- (38)
+$$\sigma_{e^- \to 2e^-e^+} = \frac{28\pi Z^2 r_e^2 a^2}{27} \ln^3 \left(\frac{T_e}{m_e c^2}\right) \tag{38}$$
 
 - where  $r_e$  is the classical electron radius and a = 1/137 is the fine structure constant.
 - Parameters  $\sigma_{atot}$  and  $w_{\gamma}^{\infty}$  are interpolated from XCOM database<sup>50</sup> (for Au), whereas
@@ -923,25 +893,21 @@ $$\sigma_{e^- \to 2e^-e^+} = \frac{28\pi Z^2 r_e^2 a^2}{27} \ln^3 \left(\frac{T_
 - 841 According to Mora's model<sup>52</sup>:
 
 842 
-$$E_{front} = \sqrt{\frac{2n_{e,rear}k_BT_{e,rear}}{e\epsilon_0(1 + \tau_{norm}^2)}}$$
- (39)
+$$E_{front} = \sqrt{\frac{2n_{e,rear}k_BT_{e,rear}}{e\epsilon_0(1 + \tau_{norm}^2)}} \tag{39}$$
 
-$$z_{\text{front}} = 2\sqrt{2e} \lambda_{\text{D,rear}} \left[\tau_{\text{norm}} \ln \left(\tau_{\text{norm}} + \sqrt{1 + \tau_{\text{norm}}^2}\right) - \sqrt{1 + \tau_{\text{norm}}^2} + 1\right]$$
- (40)
+$$z_{\text{front}} = 2\sqrt{2e} \lambda_{\text{D,rear}} \left[\tau_{\text{norm}} \ln \left(\tau_{\text{norm}} + \sqrt{1 + \tau_{\text{norm}}^2}\right) - \sqrt{1 + \tau_{\text{norm}}^2} + 1\right] \tag{40}$$
 
 - where  $\lambda_{D,rear} = \sqrt{\epsilon_0 k_B T_{e,rear}/(e_{charge}^2 n_{e,rear})}$  rear-side Debye length. The normalized
 - 845 acceleration time is $^{53}$ :
 
 846 
-$$\tau_{\text{norm}} = \frac{\omega_{i,\text{rear}}\tau}{2e}, \text{ with } \tau_{\text{acc}} = \sqrt{t_p^2 + \tau_{\text{expansion}}^2 + \left(\frac{r_{\text{beam}}}{v_{\text{drift}}}\right)^2}$$
- (41)
+$$\tau_{\text{norm}} = \frac{\omega_{i,\text{rear}}\tau}{2e}, \text{ with } \tau_{\text{acc}} = \sqrt{t_p^2 + \tau_{\text{expansion}}^2 + \left(\frac{r_{\text{beam}}}{v_{\text{drift}}}\right)^2} \tag{41}$$
 
 - where  $\omega_{pi,rear}$  is the rear-side plasma ion frequency, estimated similarly to eq.(4) and  $\tau$
 - is the time counter, which starts when sheath field initiates, thus  $0 \le \tau \le \tau_{acc}$ , with:
 
 849 
-$$\tau_{acc} = \sqrt{t_p^2 + \tau_{expansion}^2 + (r_{beam}/v_{drift})^2}$$
- (42)
+$$\tau_{acc} = \sqrt{t_p^2 + \tau_{expansion}^2 + (r_{beam}/v_{drift})^2} \tag{42}$$
 
 - where  $\tau_{expansion} = 6/\omega_{i \, rear}$  is the plasma expansion time and  $\omega_{i,rear}$  is the ion plasma
 - 851 frequency at the rear side.
@@ -985,8 +951,7 @@ nearest bound (upper or lower) of the experimental interval. This method reflect
 ## PDF page 25
 
 898 
-$$C_{R} = \begin{cases} 0.980 (I_{20} \lambda_{\mu m}^{2})^{0.05}, & I_{20} \lambda_{\mu m}^{2} \le 0.65 \\ 0.994 (I_{20} \lambda_{\mu m}^{2})^{0.003}, & 0.65 < I_{20} \lambda_{\mu m}^{2} \le 5 \\ 0.999, & I_{20} \lambda_{\mu m}^{2} > 5 \end{cases}$$
- (43)
+$$C_{R} = \begin{cases} 0.980 (I_{20} \lambda_{\mu m}^{2})^{0.05}, & I_{20} \lambda_{\mu m}^{2} \le 0.65 \\ 0.994 (I_{20} \lambda_{\mu m}^{2})^{0.003}, & 0.65 < I_{20} \lambda_{\mu m}^{2} \le 5 \\ 0.999, & I_{20} \lambda_{\mu m}^{2} > 5 \end{cases} \tag{43}$$
 
 where  $I_{20}$  is the main pulse irradiance in units of  $10^{20}$  Wcm<sup>-2</sup>. 899
 

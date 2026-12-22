@@ -122,15 +122,13 @@ $$\mathbf{q}(x, t + \tau_e) = -k_{eq}(T)\nabla T(x, t) \tag{6}$$
 
 which can be written, according to the Taylor series expansion [26] as:
 
-$$q(x,t) + \tau_e \frac{\partial q(x,t)}{\partial t} = -k_{eq}(T)\nabla T(x,t)$$
- (7)
+$$q(x,t) + \tau_e \frac{\partial q(x,t)}{\partial t} = -k_{eq}(T)\nabla T(x,t) \tag{7}$$
 
 Thus, Maurer's model (hyperbolic one step model- HOS) is the following:
 
 $$c\frac{\partial T}{\partial t} = -\nabla q + S$$
 
-$$\mathbf{q} + \tau_e \frac{\partial \mathbf{q}}{\partial t} = -k_{eq} \nabla T$$
-(8)
+$$\mathbf{q} + \tau_e \frac{\partial \mathbf{q}}{\partial t} = -k_{eq} \nabla T \tag{8}$$
 
 where  $\tau_e$  is the electron relaxation time and  $k_{eq}$  is the thermal conductivity, assuming that phonons are in equilibrium with themselves all the time. This hyperbolic one step heat conduction model is based on two assumptions: (a) Interactions between free electrons-electrons are negligible compared
 
@@ -186,8 +184,7 @@ $$c_e = n_e \left(\frac{\partial \langle \varepsilon \rangle}{\partial T_e}\righ
 
 where V represents the volume and  $\langle \varepsilon \rangle$  is the average kinetic energy per electron, which is estimated by:
 
-$$\langle \varepsilon \rangle = \frac{\int_{0}^{\infty} \frac{1}{e^{(\varepsilon - \mu)/(k_B T_e)} + 1} \rho_s \varepsilon de}{\int_{0}^{\infty} \frac{1}{e^{(\varepsilon - \mu)/(k_B T_e)} + 1} \rho_s de}$$
-(16)
+$$\langle \varepsilon \rangle = \frac{\int_{0}^{\infty} \frac{1}{e^{(\varepsilon - \mu)/(k_B T_e)} + 1} \rho_s \varepsilon de}{\int_{0}^{\infty} \frac{1}{e^{(\varepsilon - \mu)/(k_B T_e)} + 1} \rho_s de} \tag{16}$$
 
 where  $\varepsilon$  shows a free electron kinetic energy,  $k_B$  is the Boltzmann constant,  $\rho_s$  is the states density, which is calculated by:
 
@@ -199,8 +196,7 @@ where h stands for the Planck constant.
 
 Moreover, the chemical potential  $\mu$  is given by [29]:
 
-$$\mu = e_F \left[ 1 - \frac{\pi^2}{12} \left( \frac{k_B T_e}{e_F} \right)^2 + \frac{\pi^2}{12} \left( \frac{k_B T_e}{e_F} \right)^2 \right]$$
- (18)
+$$\mu = e_F \left[ 1 - \frac{\pi^2}{12} \left( \frac{k_B T_e}{e_F} \right)^2 + \frac{\pi^2}{12} \left( \frac{k_B T_e}{e_F} \right)^2 \right] \tag{18}$$
 
 where  $e_F$  is the Fermi energy and is estimated by:
 
@@ -220,23 +216,19 @@ where  $v^2$  shows the mean square speed.
 
 Moreover, electron relaxation time  $\tau_e$  is calculated by [32, 33]:
 
-$$\tau_e = \frac{3\sqrt{m_e} (k_B T_e)^{\frac{3}{2}}}{2\sqrt{2}\pi (Z^*)^2 n_e e^4 \ln \Lambda} \left(1 + e^{\frac{-\mu}{k_B T_e}}\right) F_{1/2}$$
- (22)
+$$\tau_e = \frac{3\sqrt{m_e} (k_B T_e)^{\frac{3}{2}}}{2\sqrt{2}\pi (Z^*)^2 n_e e^4 \ln \Lambda} \left(1 + e^{\frac{-\mu}{k_B T_e}}\right) F_{1/2} \tag{22}$$
 
 where  $Z^*$  represents the ionization state, e shows the electron charge,  $F_{1/2}$  is the Fermi integral and  $\ln \Lambda$  is the Coulomb logarithm given by [34]:
 
-$$\ln \Lambda = \frac{1}{2} \ln \left[ 1 + \left( \frac{b_{max}}{b_{min}} \right)^2 \right]$$
- (23)
+$$\ln \Lambda = \frac{1}{2} \ln \left[ 1 + \left( \frac{b_{max}}{b_{min}} \right)^2 \right] \tag{23}$$
 
 where the maximum collision parameter  $b_{max}$  is calculated by:
 
-$$b_{max} = \frac{\left(\frac{k_B T_e}{m_e}\right)^{\frac{1}{2}}}{\max\left(\omega, \omega_p\right)}$$
-(24)
+$$b_{max} = \frac{\left(\frac{k_B T_e}{m_e}\right)^{\frac{1}{2}}}{\max\left(\omega, \omega_p\right)} \tag{24}$$
 
 and the minimum collision parameter b<sub>min</sub> is given by:
 
-$$b_{min} = \max\left(\frac{Z^* e^2}{k_B T_e}, \frac{h}{2\pi (m_e k_B T_e)^{\frac{1}{2}}}\right)$$
-(25)
+$$b_{min} = \max\left(\frac{Z^* e^2}{k_B T_e}, \frac{h}{2\pi (m_e k_B T_e)^{\frac{1}{2}}}\right) \tag{25}$$
 
 where  $\omega$  is the laser angular frequency and  $\omega_p^{}$  is the plasma angular frequency estimated by:
 
@@ -246,8 +238,7 @@ $$\omega_p = \sqrt{\frac{n_e e^2}{m_e \varepsilon_0}} \tag{26}$$
 
 As it can be observed, all the TTMs (HTS (9), DHTS (10), STS (11)), except from the PTS (5), are based on the single-phase lag model, introduced by Tzou [35]. The general single-phase lag equation is the following:
 
-$$q(x, t + \tau) = -k(T)\nabla T(x, t)$$
-(27)
+$$q(x, t + \tau) = -k(T)\nabla T(x, t) \tag{27}$$
 
 where  $\tau$  is the heat flux lag period due to thermal inertia.
 
@@ -261,8 +252,7 @@ where  $\tau_q$  shows the heat flux phase lag due to thermal inertia (spatial e
 
 A Taylor expansion of the above equation gives:
 
-$$\mathbf{q}(x,t) + \tau_q \frac{\partial \mathbf{q}(x,t)}{\partial t} = -k \left\{ \nabla T(x,t) + \tau_T \frac{\partial [\nabla T(x,t)]}{\partial t} \right\}$$
-(29)
+$$\mathbf{q}(x,t) + \tau_q \frac{\partial \mathbf{q}(x,t)}{\partial t} = -k \left\{ \nabla T(x,t) + \tau_T \frac{\partial [\nabla T(x,t)]}{\partial t} \right\} \tag{29}$$
 
 If this equation is combined with the general form of the energy Eq. (2) and the heat flux vector is eliminated, then the temperature representation of the dual-phase lag model is given:
 
@@ -308,15 +298,13 @@ where  $r_o$  is the laser beam radius, assuming that it is estimated at positio
 
 The probability density  $S_{x \, spatial}^{gaussian}$  of the above equation is of the following form:
 
-$$S_{x \text{ spatial}}^{\text{gaussian}}(x) = A_{x \text{ spatial}}^{\text{gaussian}} e^{-\frac{x^2}{r_o^2}}$$
-(38)
+$$S_{x \text{ spatial}}^{\text{gaussian}}(x) = A_{x \text{ spatial}}^{\text{gaussian}} e^{-\frac{x^2}{r_o^2}} \tag{38}$$
 
 where  $A_{x \, spatial}^{gaussian}$  is the coefficient used to normalize  $S_{x \, spatial}^{gaussian}$  to 1 and is calculated by:
 
 $$\int_{-\infty}^{+\infty} S_{x \, spatial}^{gaussian}(x) dx = \int_{-\infty}^{+\infty} A_{x \, spatial}^{gaussian} e^{-\frac{x^2}{r_o^2}}$$
 
-$$-\infty \qquad dx = 1 \Rightarrow A_{x \, spatial}^{gaussian} = \frac{1}{r_o \sqrt{\pi}}$$
-(39)
+$$-\infty \qquad dx = 1 \Rightarrow A_{x \, spatial}^{gaussian} = \frac{1}{r_o \sqrt{\pi}} \tag{39}$$
 
 So.
 
@@ -329,8 +317,7 @@ $$S_{y \, spatial}^{gaussian}(y) = \frac{1}{r_o \sqrt{\pi}} e^{-\frac{y^2}{r_o^2
 
 Combining x and y-axis, the probability density according x and y-axis,  $S_{x,y \, spatial}^{gaussian}$  is [42, 43]:
 
-$$S_{x,y \, spatial}^{gaussian}(x,y) = \frac{1}{\pi r_o^2} e^{-\frac{x^2 + y^2}{r_o^2}}$$
- (42)
+$$S_{x,y \, spatial}^{gaussian}(x,y) = \frac{1}{\pi r_o^2} e^{-\frac{x^2 + y^2}{r_o^2}} \tag{42}$$
 
 # 3.2 Spatial Distribution of Laser Irradiation According to z-Axis
 
@@ -340,15 +327,13 @@ Spatial irradiation according to z-axis follows the Beer-Lambert law and the bal
 
 Usually, the spatial irradiation according to z-axis is described by a uniform distribution, with intensity  $I_{z,spatial}^{uniform}$  [12]:
 
-$$I_{z,spatial}^{uniform}(z) = e^{-\frac{z}{\delta_s + \delta_b}}$$
- (43)
+$$I_{z,spatial}^{uniform}(z) = e^{-\frac{z}{\delta_s + \delta_b}} \tag{43}$$
 
 where  $\delta_s$  is the optical penetration depth and  $\delta_b$  is the ballistic range of electrons.
 
 The probability density  $S_{z,spatial}^{uniform}$  of the above equation is of the following form:
 
-$$S_{z,spatial}^{uniform}(z) = A_{z,spatial}^{uniform} e^{-\frac{z}{\delta_s + \delta_b}}$$
- (44)
+$$S_{z,spatial}^{uniform}(z) = A_{z,spatial}^{uniform} e^{-\frac{z}{\delta_s + \delta_b}} \tag{44}$$
 
 where  $A_{z,spatial}^{uniform} \left[ \frac{1}{m} \right]$  is calculated by:
 
@@ -362,8 +347,7 @@ where L is the film thickness.
 
 So [27],
 
-$$S_{z,spatial}^{uniform}(z) = \frac{1}{\left(\delta_s + \delta_b\right) \left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{z}{\delta_s + \delta_b}}$$
-(46)
+$$S_{z,spatial}^{uniform}(z) = \frac{1}{\left(\delta_s + \delta_b\right) \left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{z}{\delta_s + \delta_b}} \tag{46}$$
 
 #### 3.3 Temporal Distribution of Laser Irradiation
 
@@ -390,8 +374,7 @@ where  $A_{temporal}^{rectangular}$  is calculated by:
 (44) 
 $$\int_{0}^{4t_{p}} S_{temporal}^{rectangular}(t)dt = \int_{0}^{4t_{p}} A_{temporal}^{rectangular}$$
 
-$$dt = 1 => A_{temporal}^{rectangular} = \frac{1}{4t_{p}}$$
-(50)
+$$dt = 1 => A_{temporal}^{rectangular} = \frac{1}{4t_{p}} \tag{50}$$
 
 Thus
 
@@ -401,25 +384,21 @@ $$S_{temporal}^{rectangular}(t) = \frac{1}{4t_p} \tag{51}$$
 
 The intensity of a temporal gaussian distribution  $I_{temporal}^{gaussian}$  is [41]:
 
-$$I_{temporal}^{gaussian}(t) = e^{-4\ln(2)\left(\frac{t-2t_p}{t_p}\right)^2}$$
- (52)
+$$I_{temporal}^{gaussian}(t) = e^{-4\ln(2)\left(\frac{t-2t_p}{t_p}\right)^2} \tag{52}$$
 
 The probability density  $S_{temporal}^{gaussian}$  of the above equation is of the following form [45]:
 
-$$S_{temporal}^{gaussian}(t) = A_{temporal}^{gaussian} e^{-4ln(2) \left(\frac{t-2t_p}{t_p}\right)^2}$$
- (53)
+$$S_{temporal}^{gaussian}(t) = A_{temporal}^{gaussian} e^{-4ln(2) \left(\frac{t-2t_p}{t_p}\right)^2} \tag{53}$$
 
 where  $A_{temporal}^{gaussian}$  is calculated by [46]:
 
 $$\int_{-\infty}^{+\infty} S_{temporal}^{gaussian}(t)dt = \int_{-\infty}^{+\infty} A_{temporal}^{gaussian} e^{-4ln(2)\left(\frac{t-2t_p}{t_p}\right)^2} dt = 1 =>$$
 
-$$=> A_{temporal}^{gaussian} = \sqrt{\frac{4\ln(2)}{\pi}} \frac{1}{t_p}$$
- (54)
+$$=> A_{temporal}^{gaussian} = \sqrt{\frac{4\ln(2)}{\pi}} \frac{1}{t_p} \tag{54}$$
 
 So,
 
-$$S_{temporal}^{gaussian}(t) = \sqrt{\frac{4ln(2)}{\pi}} \frac{1}{t_p} e^{-4ln(2)\left(\frac{t-2t_p}{t_p}\right)^2}$$
- (55)
+$$S_{temporal}^{gaussian}(t) = \sqrt{\frac{4ln(2)}{\pi}} \frac{1}{t_p} e^{-4ln(2)\left(\frac{t-2t_p}{t_p}\right)^2} \tag{55}$$
 
 However, the Gaussian distribution is  $\propto e^{-t^2}$ , so the wings of the distribution are falling quickly, thus this distribution is not always appropriate to describe real experiments [44].
 
@@ -429,13 +408,11 @@ However, the Gaussian distribution is  $\propto e^{-t^2}$ , so the wings of the 
 
 The intensity of a temporal hyperbolic secant distribution  $I_{temporal}^{sech^2}$  is [44]:
 
-$$I_{temporal}^{sech^2}(t) = \operatorname{sech}^2 \left[ 2\ln\left(1 + \sqrt{2}\right) \frac{t - 2t_p}{t_p} \right]$$
- (56)
+$$I_{temporal}^{sech^2}(t) = \operatorname{sech}^2 \left[ 2\ln\left(1 + \sqrt{2}\right) \frac{t - 2t_p}{t_p} \right] \tag{56}$$
 
 The probability density  $S_{temporal}^{sech^2}$  of the above equation is of the following form:
 
-$$S_{temporal}^{sech^{2}}(t) = A_{temporal}^{sech^{2}} sech^{2} \left[ 2ln \left( 1 + \sqrt{2} \right) \frac{t - 2t_{p}}{t_{p}} \right]$$
- (57)
+$$S_{temporal}^{sech^{2}}(t) = A_{temporal}^{sech^{2}} sech^{2} \left[ 2ln \left( 1 + \sqrt{2} \right) \frac{t - 2t_{p}}{t_{p}} \right] \tag{57}$$
 
 where  $A_{temporal}^{sech^2}$  is calculated by [47]:
 
@@ -459,8 +436,7 @@ Assuming that  $k = \frac{2ln(1+\sqrt{2})}{t_p}$  and  $u = k(t-2t_p)$ :
 
 $$\int_{-\infty}^{+\infty} A_{temporal}^{sech^2} sech^2 \left[ 2ln \left( 1 + \sqrt{2} \right) \frac{t - 2t_p}{t_p} \right]$$
 
-$$dt = \frac{A_{temporal}^{sech^2}}{k} \int_{-\infty}^{+\infty} sech^2(ku)$$
-(59)
+$$dt = \frac{A_{temporal}^{sech^2}}{k} \int_{-\infty}^{+\infty} sech^2(ku) \tag{59}$$
 
 $$du = \frac{A_{temporal}^{sech^2}}{k} [tanhu]_{-\infty}^{+\infty} = 2 \frac{A_{temporal}^{sech^2}}{k}$$
 
@@ -470,8 +446,7 @@ $$\lim_{u \to +\infty} \tanh u = \lim_{u \to +\infty} \frac{e^{u} - e^{-u}}{e^{u
 
 $$= \lim_{u \to +\infty} \frac{e^{u} - e^{-u}}{e^{u} + e^{-u}} \frac{e^{-u}}{e^{-u}}$$
 
-$$= \lim_{u \to +\infty} \frac{1 - e^{-2u}}{1 + e^{-2u}} = 1$$
-(60)
+$$= \lim_{u \to +\infty} \frac{1 - e^{-2u}}{1 + e^{-2u}} = 1 \tag{60}$$
 
 and
 
@@ -479,8 +454,7 @@ $$\lim_{u \to -\infty} \tanh u = \lim_{u \to -\infty} \frac{e^{u} - e^{-u}}{e^{u
 
 $$= \lim_{u \to -\infty} \frac{e^{u} - e^{-u}}{e^{u} + e^{-u}} \frac{e^{u}}{e^{u}}$$
 
-$$= \lim_{u \to +\infty} \frac{e^{2u} - 1}{e^{2u} + 1} = -1$$
-(61)
+$$= \lim_{u \to +\infty} \frac{e^{2u} - 1}{e^{2u} + 1} = -1 \tag{61}$$
 
 Eventually,
 
@@ -488,8 +462,7 @@ $$A_{temporal}^{sech^2} = \frac{ln(1+\sqrt{2})}{t_n} \tag{62}$$
 
 So.
 
-$$S_{temporal}^{sech^{2}}(t) = \frac{ln(1+\sqrt{2})}{t_{p}} sech^{2} \left[ 2ln(1+\sqrt{2}) \frac{t-2t_{p}}{t_{p}} \right]$$
-(63)
+$$S_{temporal}^{sech^{2}}(t) = \frac{ln(1+\sqrt{2})}{t_{p}} sech^{2} \left[ 2ln(1+\sqrt{2}) \frac{t-2t_{p}}{t_{p}} \right] \tag{63}$$
 
 The hyperbolic secant distribution is  $\propto e^{-t}$ , so the wings of the distribution are falling slowly, thus this distribution is often more appropriate to describe real experiments accurately.
 
@@ -497,13 +470,11 @@ The hyperbolic secant distribution is  $\propto e^{-t}$ , so the wings of the di
 
 The intensity of a temporal Lorentzian distribution  $I_{temporal}^{lorentzian}$  is [44]:
 
-$$I_{temporal}^{lorentzian}(t) = \left[1 + \frac{4}{1 + \sqrt{2}} \left(\frac{t - 2t_p}{t_p}\right)^2\right]^{-2}$$
- (64)
+$$I_{temporal}^{lorentzian}(t) = \left[1 + \frac{4}{1 + \sqrt{2}} \left(\frac{t - 2t_p}{t_p}\right)^2\right]^{-2} \tag{64}$$
 
 The probability density  $S_{temporal}^{lorentzian}$  of the above equation is of the following form:
 
-$$S_{temporal}^{lorentzian}(t) = A_{temporal}^{lorentzian} \left[ 1 + \frac{4}{1 + \sqrt{2}} \left( \frac{t - 2t_p}{t_p} \right)^2 \right]^{-2}$$
- (65)
+$$S_{temporal}^{lorentzian}(t) = A_{temporal}^{lorentzian} \left[ 1 + \frac{4}{1 + \sqrt{2}} \left( \frac{t - 2t_p}{t_p} \right)^2 \right]^{-2} \tag{65}$$
 
 where  $A_{temporal}^{lorentzian}$  is calculated by [8]:
 
@@ -511,8 +482,7 @@ $$\int_{-\infty}^{+\infty} S_{temporal}^{lorentzian}(t)dt = \int_{-\infty}^{+\in
 
 $$\left[1 + \frac{4}{1 + \sqrt{2}} \left(\frac{t - 2t_p}{t_p}\right)^2\right]^{-2} dt = 1 = >$$
 
-$$=>A_{temporal}^{lorentzian} = \frac{4\sqrt{\sqrt{2}-1}}{\pi t_p}$$
- (66)
+$$=>A_{temporal}^{lorentzian} = \frac{4\sqrt{\sqrt{2}-1}}{\pi t_p} \tag{66}$$
 
 So.
 
@@ -532,8 +502,7 @@ In order to estimate the full distribution over space and time, the x,y,z-spatia
 
 The probability density of the distribution with Gaussian x and y-spatial, uniform z-spatial and rectangular-temporal sub-distributions  $S_{x,y,z,spatial}^{rectangular\ temporal}$  is:
 
-$$S_{x,y,z,spatial}^{rectangular temporal}(x,y,z,t) = \frac{1}{4t_{p}\pi r_{o}^{2} \left(\delta_{s} + \delta_{b}\right) \left(1 - e^{-\frac{L}{\delta_{s} + \delta_{b}}}\right)} e^{-\frac{x^{2} + y^{2}}{r_{o}^{2}} - \frac{z}{\delta_{s} + \delta_{b}}}$$
-(68)
+$$S_{x,y,z,spatial}^{rectangular temporal}(x,y,z,t) = \frac{1}{4t_{p}\pi r_{o}^{2} \left(\delta_{s} + \delta_{b}\right) \left(1 - e^{-\frac{L}{\delta_{s} + \delta_{b}}}\right)} e^{-\frac{x^{2} + y^{2}}{r_{o}^{2}} - \frac{z}{\delta_{s} + \delta_{b}}} \tag{68}$$
 
 #### 3.4.2 Case 2: Gaussian temporal distribution
 
@@ -541,8 +510,7 @@ The probability density of the distribution with Gaussian x and y-spatial, unifo
 
 $$S_{x,y,z \text{ spatial}}^{\text{gaussian temporal}}(x, y, z, t)$$
 
-$$= \sqrt{\frac{4\ln(2)}{\pi}} \frac{1}{t_p \pi r_o^2 \left(\delta_s + \delta_b\right) \left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{x^2 + y^2}{r_o^2} - \frac{z}{\delta_s + \delta_b} - 4\ln(2)\left(\frac{t - 2t_p}{t_p}\right)^2}$$
-(69)
+$$= \sqrt{\frac{4\ln(2)}{\pi}} \frac{1}{t_p \pi r_o^2 \left(\delta_s + \delta_b\right) \left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{x^2 + y^2}{r_o^2} - \frac{z}{\delta_s + \delta_b} - 4\ln(2)\left(\frac{t - 2t_p}{t_p}\right)^2} \tag{69}$$
 
 #### 3.4.3 Case 3: Hyperbolic secant temporal distribution
 
@@ -552,8 +520,7 @@ $$S_{x,y,z \text{ spatial}}^{hyperbolic \text{ secant temporal}}(x, y, z, t)$$
 
 $$= \frac{ln(1+\sqrt{2})}{t_p\pi r_o^2(\delta_s+\delta_b)(1-e^{-\frac{L}{\delta_s+\delta_b}})}e^{-\frac{x^2+y^2}{c^2}-\frac{z}{\delta_s+\delta_b}}$$
 
-$$sech^2\left[2ln(1+\sqrt{2})\frac{t-2t_p}{t_p}\right]$$
-(70)
+$$sech^2\left[2ln(1+\sqrt{2})\frac{t-2t_p}{t_p}\right] \tag{70}$$
 
 ## 3.4.4 Case 4: Lorentzian temporal distribution
 
@@ -563,8 +530,7 @@ $$S_{x,y,z,spatial}^{lorentzial temporal}(x, y, z, t)$$
 
 $$= \frac{4\sqrt{\sqrt{2} - 1}}{t_p \pi^2 r_o^2 \left(\delta_s + \delta_b\right) \left(1 - e^{-\frac{t}{\delta_s + \delta_b}}\right)} e^{-\frac{x^2 + y^2}{r_o^2} - \frac{z}{\delta_s + \delta_b}}$$
 
-$$\left[1 + \frac{4}{1 + \sqrt{2}} \left(\frac{t - 2t_p}{t_p}\right)^2\right]^{-2}$$
-(71)
+$$\left[1 + \frac{4}{1 + \sqrt{2}} \left(\frac{t - 2t_p}{t_p}\right)^2\right]^{-2} \tag{71}$$
 
 As it is observed, all the above distributions are normalized to 1. However, in order to model the heat source irradiation, it is necessary to normalize these distributions to the laser energy absorbed by the metal (1 - R)E, where E is the total laser energy and R is the reflectivity of the metal. Thus, in order to normalize to (1 - R)E, each one of the four above cases should be multiplied with (1 - R)E. Moreover, it is observed [48] that  $\frac{E}{\pi r_o^2}$  equals the laser beam fluence F, so  $F = \frac{E}{\pi r_o^2}$ . Eventually, the four above cases are given as follows:
 
@@ -572,8 +538,7 @@ As it is observed, all the above distributions are normalized to 1. However, in 
 
 The probability density of the distribution with Gaussian x and y-spatial, uniform z-spatial and rectangular-temporal sub-distributions  $S_{x,y,z \, spatial, normalized}^{rectangular \, temporal}$ , which is normalized to (1 - R)E, is:
 
-$$S_{x,y,z}^{rectangular temporal}(x, y, z, t) = \frac{(1 - R)F}{4t_p(\delta_s + \delta_b)\left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{x^2 + y^2}{c_o^2} - \frac{z}{\delta_s + \delta_b}}$$
-(72)
+$$S_{x,y,z}^{rectangular temporal}(x, y, z, t) = \frac{(1 - R)F}{4t_p(\delta_s + \delta_b)\left(1 - e^{-\frac{L}{\delta_s + \delta_b}}\right)} e^{-\frac{x^2 + y^2}{c_o^2} - \frac{z}{\delta_s + \delta_b}} \tag{72}$$
 
 #### 3.4.6 Case 2: Gaussian temporal distribution (normalized)
 
@@ -595,8 +560,7 @@ $$S_{x,y,z}^{hyperbolic secant temporal}(x, y, z, t)$$
 
 $$= \frac{ln(1 + \sqrt{2})(1 - R)F}{t_p(\delta_s + \delta_b)(1 - e^{-\frac{L}{\delta_s + \delta_b}})} e^{-\frac{x^2 + y^2}{r_o^2} - \frac{z}{\delta_s + \delta_b}}$$
 
-$$sech^2 \left[ 2ln(1 + \sqrt{2}) \frac{t - 2t_p}{t_p} \right]$$
-(74)
+$$sech^2 \left[ 2ln(1 + \sqrt{2}) \frac{t - 2t_p}{t_p} \right] \tag{74}$$
 
 #### 3.4.8 Case 4: Lorentzian temporal distribution (normalized)
 
@@ -606,8 +570,7 @@ $$S_{x,y,z,spatial,normalized}^{lorentzial temporal}(x,y,z,t)$$
 
 $$= \frac{4(1-R)F\sqrt{\sqrt{2}-1}}{t_p\pi(\delta_s+\delta_b)\left(1-e^{-\frac{L}{\delta_s+\delta_b}}\right)}e^{-\frac{x^2+y^2}{t_o^2}-\frac{z}{\delta_s+\delta_b}}$$
 
-$$\left[1+\frac{4}{1+\sqrt{2}}\left(\frac{t-2t_p}{t_p}\right)^2\right]^{-2}$$
-(75)
+$$\left[1+\frac{4}{1+\sqrt{2}}\left(\frac{t-2t_p}{t_p}\right)^2\right]^{-2} \tag{75}$$
 
  $S_{x,y,z}^{rectangular temporal}$ ,  $S_{x,y,z}^{gaussian temporal}$ ,  $S_{x,y,z}^{hyperbolic secant temporal}$  and  $S_{x,y,z}^{lorentzial temporal}$  can be used in the Two-Temperature equations, in place of S, as they show power per volume induced to the electrons due to the absorption of the laser irradiation.
 
@@ -788,30 +751,25 @@ $$T(x,t) = X(x)\overline{T}(t) \tag{78}$$
 
 Thus, from the boundary conditions, it is calculated that:
 
-$$T(0,t) = 0 \Longrightarrow X(0)\overline{T}(t) = 0, \forall t \Longrightarrow X(0) = 0$$
- (79)
+$$T(0,t) = 0 \Longrightarrow X(0)\overline{T}(t) = 0, \forall t \Longrightarrow X(0) = 0 \tag{79}$$
 
-$$T(L,t) = 0 \Longrightarrow X(L)\overline{T}(t) = 0, \forall t \Longrightarrow X(L) = 0$$
- (80)
+$$T(L,t) = 0 \Longrightarrow X(L)\overline{T}(t) = 0, \forall t \Longrightarrow X(L) = 0 \tag{80}$$
 
 Moreover.
 
-$$\frac{\partial T}{\partial t} = X\bar{T}' \text{ and } \frac{\partial^2 T}{\partial x^2} = X'' \bar{T}$$
- (81)
+$$\frac{\partial T}{\partial t} = X\bar{T}' \text{ and } \frac{\partial^2 T}{\partial x^2} = X'' \bar{T} \tag{81}$$
 
 So, by rewriting the heat equation with the separated variables:
 
 $$X\bar{T}' = \frac{k}{\rho C_p} X'' \bar{T} = \sum \frac{\rho C_p}{k} \frac{\bar{T}'}{T} = \frac{X''}{X}$$
 
-$$= const. = \sum \begin{cases} \bar{T}' = \frac{k}{\rho C_p} \cdot const. \cdot T \\ X'' = const. \cdot X \end{cases}$$
-(82)
+$$= const. = \sum \begin{cases} \bar{T}' = \frac{k}{\rho C_p} \cdot const. \cdot T \\ X'' = const. \cdot X \end{cases} \tag{82}$$
 
 To solve the  $X'' = const. \cdot X$ , three cases are taken into consideration.
 
 ## 8.1.1 Case 1: *const.* = $\lambda^2 > 0$ , $\lambda > 0$
 
-$$X'' - \lambda^2 X = 0 => X(x) = Ae^{\lambda x} + Be^{-\lambda x}$$
- (83)
+$$X'' - \lambda^2 X = 0 => X(x) = Ae^{\lambda x} + Be^{-\lambda x} \tag{83}$$
 
 And from the boundary conditions:
 
@@ -824,8 +782,7 @@ $$= 0(trivial solution)$$
 
 #### 8.1.2 Case 2: const. = 0
 
-$$X'' = 0 \Longrightarrow X' = A \Longrightarrow X = Ax + B$$
- (84)
+$$X'' = 0 \Longrightarrow X' = A \Longrightarrow X = Ax + B \tag{84}$$
 
 and from the boundary conditions:
 
@@ -836,8 +793,7 @@ $$X(L) = 0 => AL = 0, L > 0 => A = 0$$
 
 # 8.1.3 Case3: *const.* = $-\lambda^2 < 0$ , $\lambda > 0$
 
-$$X'' + \lambda^2 X = 0 \Longrightarrow X(x) = A\cos(\lambda x) + B\sin(\lambda x)$$
- (85)
+$$X'' + \lambda^2 X = 0 \Longrightarrow X(x) = A\cos(\lambda x) + B\sin(\lambda x) \tag{85}$$
 
 and from the boundary conditions:
 
@@ -859,13 +815,11 @@ Moreover,
 
 $$\bar{T}' = \frac{k}{\rho C_p} \cdot const. \cdot T = -\frac{k}{\rho C_p} \left(\frac{n\pi}{L}\right)^2$$
 
-$$T => \bar{T} = C_n e^{-\frac{k}{\rho C_p} \left(\frac{n\pi}{L}\right)^2 t}$$
-(87)
+$$T => \bar{T} = C_n e^{-\frac{k}{\rho C_p} \left(\frac{n\pi}{L}\right)^2 t} \tag{87}$$
 
 Given that  $T(x, t) = X(x)\overline{T}(t)$  and assuming that  $A_n = B_n C_n$  then:
 
-$$T(x,t) = \sum_{n=1}^{\infty} A_n \sin(\frac{n\pi}{L}x) e^{-\frac{k}{\rho C_p} \left(\frac{n\pi}{L}\right)^2 t}$$
- (88)
+$$T(x,t) = \sum_{n=1}^{\infty} A_n \sin(\frac{n\pi}{L}x) e^{-\frac{k}{\rho C_p} \left(\frac{n\pi}{L}\right)^2 t} \tag{88}$$
 
 From the initial conditions:
 
@@ -879,13 +833,11 @@ $$= \int_0^L \sum_{n=1}^{\infty} A_n sin\left(\frac{n\pi}{L}x\right) sin\left(\f
 
 $$= \sum_{n=1}^{\infty} \int_0^L A_n sin\left(\frac{n\pi}{L}x\right) sin\left(\frac{n\pi}{L}x\right) dx$$
 
-$$= \sum_{n=1}^{\infty} \int_0^L A_n sin\left(\frac{n\pi}{L}x\right) sin\left(\frac{n\pi}{L}x\right) dx$$
-(89)
+$$= \sum_{n=1}^{\infty} \int_0^L A_n sin\left(\frac{n\pi}{L}x\right) sin\left(\frac{n\pi}{L}x\right) dx \tag{89}$$
 
 It is known from mathematics that:
 
-$$\int_{0}^{L} \sin\left(\frac{n\pi}{L}x\right) \sin\left(\frac{n\pi}{L}x\right) dx = \begin{cases} 0, n \neq m \\ \frac{L}{2}, n = m \end{cases}$$
- (90)
+$$\int_{0}^{L} \sin\left(\frac{n\pi}{L}x\right) \sin\left(\frac{n\pi}{L}x\right) dx = \begin{cases} 0, n \neq m \\ \frac{L}{2}, n = m \end{cases} \tag{90}$$
 
 So,
 
@@ -903,8 +855,7 @@ $$dx \Rightarrow \qquad \Rightarrow \qquad \qquad \qquad \qquad \qquad \qquad \q
 
 By substituting (91) to (88), eventually the analytical solution is:
 
-$$T(x,t) = \sum_{n=1}^{\infty} \frac{2}{L} \left( \int_{0}^{L} f(x) \sin\left(\frac{n\pi}{L}x\right) dx \right) \sin\left(\frac{n\pi}{L}x\right) e^{-\frac{k}{\rho C_{p}} \left(\frac{n\pi}{L}\right)^{2} t}$$
-(92)
+$$T(x,t) = \sum_{n=1}^{\infty} \frac{2}{L} \left( \int_{0}^{L} f(x) \sin\left(\frac{n\pi}{L}x\right) dx \right) \sin\left(\frac{n\pi}{L}x\right) e^{-\frac{k}{\rho C_{p}} \left(\frac{n\pi}{L}\right)^{2} t} \tag{92}$$
 
 As it is observed, even for the simplest form of heat Eq. (1D, zero heat sources and boundary conditions), the calculations are rather complicated. Now, given that TTM problems involve the combination of various phenomena (convection, radiation, heat sources, ablation, conjunction of  $T_e$  and  $T_i$ , etc.), the complexity increases drastically and only some highly simplified versions of these problems can be solved analytically. Furthermore, these analytical calculations require deep mathematical knowledge, which sometimes is out of the interests of an engineer. On the contrary, in the engineering and industrial world, lasers are used in very complex manufacturing processes (with complex geometries and combination of various phenomena), which makes the calculations of the TTMs with only analytical methods
 
@@ -932,14 +883,11 @@ To solve this equation with FDM [90], the following Taylor expansions (explicit 
 $$\frac{\partial T}{\partial t} = \frac{T_{i,j,k,l+1} - T_{i,j,k,l}}{\Delta t} \tag{94}$$
 
 
-$$\frac{\partial^2 T}{\partial x^2} = \frac{T_{i-1,j,k,l} - 2T_{i,j,k,l} + T_{i+1,j,k,l}}{\Delta x^2}$$
-(95)
+$$\frac{\partial^2 T}{\partial x^2} = \frac{T_{i-1,j,k,l} - 2T_{i,j,k,l} + T_{i+1,j,k,l}}{\Delta x^2} \tag{95}$$
 
-$$\frac{\partial^2 T}{\partial v^2} = \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta v^2}$$
-(96)
+$$\frac{\partial^2 T}{\partial v^2} = \frac{T_{i,j-1,k,l} - 2T_{i,j,k,l} + T_{i,j+1,k,l}}{\Delta v^2} \tag{96}$$
 
-$$\frac{\partial^2 T}{\partial z^2} = \frac{T_{i,j,k-1,l} - 2T_{i,j,k,l} + T_{i,j,k+1,l}}{\Delta z^2}$$
- (97)
+$$\frac{\partial^2 T}{\partial z^2} = \frac{T_{i,j,k-1,l} - 2T_{i,j,k,l} + T_{i,j,k+1,l}}{\Delta z^2} \tag{97}$$
 
 ## PDF page 21
 
@@ -961,13 +909,11 @@ $$\rho C_{p} \frac{\partial T}{\partial t} - k \left[ \frac{\partial^{2} T}{\par
 
 $$= S = > \rho C_{p} \frac{\partial T}{\partial t} + \nabla (-k) \nabla T$$
 
-$$= S = > \rho C_{p} \frac{\partial T}{\partial t} + \nabla \cdot \mathbf{q} = S \text{ in } \Omega$$
-(99)
+$$= S = > \rho C_{p} \frac{\partial T}{\partial t} + \nabla \cdot \mathbf{q} = S \text{ in } \Omega \tag{99}$$
 
 To apply the FEM, the above equation is implemented and weighted with a test function  $\varphi$  [91]:
 
-$$\int_{\Omega} \rho C_p \frac{\partial T}{\partial t} \varphi dV + \int_{\Omega} (\nabla \cdot \mathbf{q}) \varphi dV = \int_{\Omega} S \varphi dV$$
- (100)
+$$\int_{\Omega} \rho C_p \frac{\partial T}{\partial t} \varphi dV + \int_{\Omega} (\nabla \cdot \mathbf{q}) \varphi dV = \int_{\Omega} S \varphi dV \tag{100}$$
 
 According to the divergence theorem [92], applied to  $q\varphi$ :
 
@@ -975,8 +921,7 @@ $$\int_{\Omega} \nabla \cdot (\boldsymbol{q}\varphi) dV = \int_{\partial\Omega} 
 
 However,
 
-$$\int_{\Omega} \nabla \cdot (\boldsymbol{q}\varphi) dV = \int_{\Omega} (\nabla \cdot \boldsymbol{q}) \varphi dV + \int_{\Omega} \boldsymbol{q} \cdot \nabla \varphi dV$$
- (102)
+$$\int_{\Omega} \nabla \cdot (\boldsymbol{q}\varphi) dV = \int_{\Omega} (\nabla \cdot \boldsymbol{q}) \varphi dV + \int_{\Omega} \boldsymbol{q} \cdot \nabla \varphi dV \tag{102}$$
 
 So.
 
@@ -985,15 +930,13 @@ $$\int_{\Omega} (\nabla \cdot \mathbf{q}) \varphi dV + \int_{\Omega} \mathbf{q} 
 
 $$= \int_{\partial \Omega} (\mathbf{q} \varphi) \cdot \mathbf{n} dA \Rightarrow \int_{\Omega} (\nabla \cdot \mathbf{q}) \varphi dV$$
 
-$$= -\int_{\Omega} \mathbf{q} \cdot \nabla \varphi dV + \int_{\partial \Omega} (\mathbf{q} \varphi) \cdot \mathbf{n} dA$$
-(103)
+$$= -\int_{\Omega} \mathbf{q} \cdot \nabla \varphi dV + \int_{\partial \Omega} (\mathbf{q} \varphi) \cdot \mathbf{n} dA \tag{103}$$
 
 By substituting  $\int (\nabla \cdot \boldsymbol{q}) \varphi dV$  to (100):
 
 $$\int_{\Omega} \rho C_{p} \frac{\partial T}{\partial t} \varphi dV - \int_{\Omega} \mathbf{q} \cdot \nabla \varphi dV 
 + \int_{\partial \Omega} (\mathbf{q} \varphi) \cdot \mathbf{n} dA 
-= \int_{\Omega} S \varphi dV (weak formulation)$$
-(104)
+= \int_{\Omega} S \varphi dV (weak formulation) \tag{104}$$
 
 The test function  $\varphi$  most commonly is a polynomial. However, it can also be another function or have a constant value
 
@@ -1005,7 +948,7 @@ The Fig. 4 above shows an example of a 2D triangular mesh elements discretizatio
 
 Fig. 4 Triangular FEM mesh
 
-$$\int_{\Omega} \rho_h C_{p,h} \frac{\partial \mathbf{T}_h}{\partial t} \varphi_h dV - \int_{\Omega} \mathbf{q}_h \cdot \nabla \varphi_h dV = \int_{\Omega} S_h \varphi_h dV \qquad (105)$$
+$$\int_{\Omega} \rho_h C_{p,h} \frac{\partial \mathbf{T}_h}{\partial t} \varphi_h dV - \int_{\Omega} \mathbf{q}_h \cdot \nabla \varphi_h dV = \int_{\Omega} S_h \varphi_h dV \tag{105}$$
 
 In this case,  $\varphi$  is zero for all the elements, except from the surrounding "pink" elements. So, only these elements support the "red" node and only for these nodes the equation above is calculated.
 
@@ -1013,8 +956,7 @@ On the other hand, to calculate the temperature at a boundary node (for example 
 
 $$\int_{\Omega} \rho_{h} C_{p,h} \frac{\partial T_{h}}{\partial t} \varphi_{h} dV - \int_{\Omega} \mathbf{q}_{h} \cdot \nabla \varphi_{h}$$
 
-$$dV + \int_{\partial \Omega} (\mathbf{q}_{h} \varphi_{h}) \cdot \mathbf{n} dA = \int_{\Omega} S_{h} \varphi_{h} dV$$
-(106)
+$$dV + \int_{\partial \Omega} (\mathbf{q}_{h} \varphi_{h}) \cdot \mathbf{n} dA = \int_{\Omega} S_{h} \varphi_{h} dV \tag{106}$$
 
 Fig. 5 Triangular FVM cells
 
@@ -1036,8 +978,7 @@ $$\int_{\Omega} \rho_{h} C_{p,h} \frac{\partial \mathbf{T}_{h}}{\partial t} \var
 
 $$dV + \int_{\partial \Omega} (\mathbf{q}_{h} \varphi_{h}) \cdot \mathbf{n}$$
 
-$$dA = \int_{\Omega} S_{h} \varphi_{h} dV$$
-(107)
+$$dA = \int_{\Omega} S_{h} \varphi_{h} dV \tag{107}$$
 
 To apply the FVM, firstly, the control surface or the control volume should be discretized into cells. In the example below, the cells are triangular (Fig. 5). Moreover, in contrast with FEM, in FVM each cell is assumed to be an individual domain  $\Omega_h$ . So, in FVM, the temperature calculated by the Eq. (107) is estimated in a "theoretical" point in the middle of the cell.
 
@@ -1047,20 +988,17 @@ As it is observed, in FVM heat flux is estimated by the same equation for both i
 
 In order to understand how MMs work, it is important, firstly, to introduce what the Radial-Basis Function Interpolation (RBF) [97] is. Temperature *T* (as any other field variable) can be expanded by a finite number of functions:
 
-$$T(x, y, z, t) = \sum_{j=1}^{N} a_j X_j(x, y, z, t)$$
- (108)
+$$T(x, y, z, t) = \sum_{j=1}^{N} a_j X_j(x, y, z, t) \tag{108}$$
 
 where *a* is the expansion coefficient, which is defined by least squares method or direct collocation of the temperature at the data centers and *X* is an expansion function.
 
 Commonly, in MMs, RBF are used as expansion functions. Many different types of RBF exist (polyharmonics splines, Gaussian, multiquadrics), however in this MM example, the inverse Muliquadrics RBF is used:
 
-$$X_{j}(x, y, z, t) = \left[r_{j}^{2}(x, y, z, t) + c^{2}\right]^{-\frac{1}{2}}$$
-(109)
+$$X_{j}(x, y, z, t) = \left[r_{j}^{2}(x, y, z, t) + c^{2}\right]^{-\frac{1}{2}} \tag{109}$$
 
 where c is a curve shape parameter, which is defined ad-hoc and  $r_j$  is the Euclidean distance of a field point from the data center and is estimated for a given t as:
 
-$$r_j(x, y, z, t) = \sqrt{(x - x_j)^2 + (y - y_j)^2 + (z - z_j)^2}$$
- (110)
+$$r_j(x, y, z, t) = \sqrt{(x - x_j)^2 + (y - y_j)^2 + (z - z_j)^2} \tag{110}$$
 
 where  $x_i$ ,  $y_i$ ,  $z_i$  are the data center coordinates.
 
@@ -1068,8 +1006,7 @@ In order to understand how MMs work, the same heat Eq. (93), as previously, is s
 
 According to (108), temperature T can be written for NB + NI data centers as:
 
-$$T(x, y, z, t) = \sum_{j=1}^{NB+NI} a_j X_j(x, y, z, t)$$
- (111)
+$$T(x, y, z, t) = \sum_{j=1}^{NB+NI} a_j X_j(x, y, z, t) \tag{111}$$
 
 So, by substituting the above function (111) to the heat Eq. (93):
 
@@ -1089,8 +1026,7 @@ Fig. 7 Schematic representation of the combination of MD with FEM
 
 ## PDF page 24
 
-$$= \sum_{j=1}^{NB+NI} a_j \varphi_j(x, y, z, t) = S$$
- (112)
+$$= \sum_{j=1}^{NB+NI} a_j \varphi_j(x, y, z, t) = S \tag{112}$$
 
 Then, the same substitutions should be applied and to the boundary conditions. Afterwards, these relations should be solved with iterations regarding the chosen time step, in order to calculate the temperature of each data center for all the time intervals.
 
@@ -1137,13 +1073,11 @@ where  $\sigma$  and  $\varepsilon$  are length and energy scales, respectively.
 
 This function is appropriate to express the potentials of monoatomic molecules (Ne, Ar, Kr, Xe). However, this function is not so accurate into expressing the potentials of metallic molecules. Although, estimation of system potential through pair-potentials is the simplest method, its validity is questionable. Thus, it is necessary to move to many-body potentials for the estimation of the heat transfer system potential. The most appropriate system potential for metals, which is calculated via many-body potentials is the Embedded Atom Method (EAM) [100]:
 
-$$\Phi = \sum_{p} H_p \left( \sum_{q \neq p} \rho_q^a (r_{pq}) \right) + \frac{1}{2} \sum_{p, q(q \neq 1)} \varphi(r_{pq})$$
- (117)
+$$\Phi = \sum_{p} H_p \left( \sum_{q \neq p} \rho_q^a (r_{pq}) \right) + \frac{1}{2} \sum_{p, q(q \neq 1)} \varphi(r_{pq}) \tag{117}$$
 
 where H is the embedded function and it represents the energy needed to move particle p into the electron cloud,  $\rho^a$  is the spherically averaged atomic electron density and  $\varphi$  is the electrostatic pair-potential, which can be estimated regarding the Coulomb potentials:
 
-$$\varphi(r_{pq}) = \frac{1}{4\pi\varepsilon_o} \sum_{p} \frac{Z_p}{|r_q - r_p|}$$
-(118)
+$$\varphi(r_{pq}) = \frac{1}{4\pi\varepsilon_o} \sum_{p} \frac{Z_p}{|r_q - r_p|} \tag{118}$$
 
 where  $\varepsilon_o$  is the vacuum permittivity and Z is the electron charge.
 
@@ -1168,7 +1102,7 @@ $$(120)$$
 
 Then (120) is solved numerically with Verlet integration. The Verlet integration uses the following algorithm [101]:
 
-$$\mathbf{r}_{p}\left(t + \Delta t_{MD}\right) = \mathbf{r}_{p}(t) + \left.\frac{d\mathbf{r}_{p}}{dt}\right|_{t} \Delta t_{MD} + \frac{1}{2} \left.\frac{d^{2}\mathbf{r}_{p}}{dt^{2}}\right|_{t} \Delta t_{MD}^{2} \quad (121)$$
+$$\mathbf{r}_{p}\left(t + \Delta t_{MD}\right) = \mathbf{r}_{p}(t) + \left.\frac{d\mathbf{r}_{p}}{dt}\right|_{t} \Delta t_{MD} + \frac{1}{2} \left.\frac{d^{2}\mathbf{r}_{p}}{dt^{2}}\right|_{t} \Delta t_{MD}^{2} \tag{121}$$
 
 $$\frac{d\mathbf{r_p}}{dt}\bigg|_{t+\Delta t_{MD}} = \frac{d\mathbf{r_p}}{dt}\bigg|_{t} + \frac{\frac{d^2\mathbf{r_p}}{dt^2}\bigg|_{t} + \frac{d^2\mathbf{r_p}}{dt^2}\bigg|_{t+\Delta t_{MD}}}{2} \Delta t_{MD} \tag{122}$$
 
@@ -1189,7 +1123,7 @@ $$\frac{(d^2r_p)}{(dt^2)}\Big|_{(t+\Delta t_{MD})}$$
 
 (4) Calculation
 
-$$\left. \frac{d\mathbf{r_p}}{dt} \right|_{t+\Delta t_{MD}} = \left. \frac{d\mathbf{r_p}}{dt} \right|_{t+\frac{1}{2}\Delta t_{MD}} + \frac{1}{2} \left. \frac{d^2 \mathbf{r_p}}{dt^2} \right|_{t+\Delta t_{MD}} \Delta t_{MD} \quad (125)$$
+$$\left. \frac{d\mathbf{r_p}}{dt} \right|_{t+\Delta t_{MD}} = \left. \frac{d\mathbf{r_p}}{dt} \right|_{t+\frac{1}{2}\Delta t_{MD}} + \frac{1}{2} \left. \frac{d^2 \mathbf{r_p}}{dt^2} \right|_{t+\Delta t_{MD}} \Delta t_{MD} \tag{125}$$
 
 The major advantage of MD simulations is that they increase the microscopic understanding of heat transfer phenomena, such as the three-phase interface (solid surface, liquid melting pool and evaporation), nucleation theory, shock wave propagation, etc. that cannot be studied with any macroscopic methods, discussed previously. The main limitation of MD is that it requires a great amount of time, in order to give results, as very short time steps are taken (in order to
 
@@ -1207,8 +1141,7 @@ Many different ANNs have been developed. To solve the heat transfer partial diff
 
 $$T^* = \frac{T - T_o}{T_o} \tag{126}$$
 
-$$x^* = \frac{x}{x_L} \text{ and } y^* = \frac{y}{y_L} \text{ and } z^* = \frac{z}{z_L}$$
- (127)
+$$x^* = \frac{x}{x_L} \text{ and } y^* = \frac{y}{y_L} \text{ and } z^* = \frac{z}{z_L} \tag{127}$$
 
 $$t^* = \frac{t}{t_L} \tag{128}$$
 
@@ -1230,16 +1163,13 @@ where y is the sum of the node's inputs.
 
 This NN can be generalized for L hidden layers and M hidden units in each hidden layer. Moreover, in order to symbolize the inputs and the outputs, it is assumed that the  $x^*$  input is the  $1^{st}$  unit of the  $0^{th}$  layer,  $t^*$  input is the  $2^{nd}$  unit of the  $0^{th}$  layer and  $u^*$  is the  $1^{st}$  unit of the (L+1) layer. Thus,  $u^*$  can be expressed as:
 
-$$u^* = \sum_{k=1}^{M} (W_{k,1}^{L+1} z_k^L) + b_1^{L+1}$$
-(131)
+$$u^* = \sum_{k=1}^{M} (W_{k,1}^{L+1} z_k^L) + b_1^{L+1} \tag{131}$$
 
 where
 
-$$z_i^1 = \sigma(W_{1,i}^1 x^* + W_{2,i}^1 t^* + b_i^1)$$
- (132)
+$$z_i^1 = \sigma(W_{1,i}^1 x^* + W_{2,i}^1 t^* + b_i^1) \tag{132}$$
 
-$$z_{i}^{j} = \sigma \left[ \sum_{k=1}^{M} \left( W_{k,i}^{j} z_{k}^{j-1} + b_{i}^{j} \right) \right]$$
- (133)
+$$z_{i}^{j} = \sigma \left[ \sum_{k=1}^{M} \left( W_{k,i}^{j} z_{k}^{j-1} + b_{i}^{j} \right) \right] \tag{133}$$
 
 where:
 
@@ -1251,8 +1181,7 @@ $$k = 1, \dots, M$$
 
 During the training of the ANN, each pair of  $x^*$  and  $t^*$  inputs give a  $u^*$  output. This  $u^*(x^*, t^*)$  output is compared to the value of  $T^*(x^*, t^*)$ . This comparison is carried out through a loss function. This process is given schematically in Fig. 10. In this example, loss function  $J_{LOSS}$  is calculated as:
 
-$$J_{LOSS} = \frac{1}{N} \sum_{i=1}^{N} \left| u^* \left( x_i^*, t_{des}^* \right) - T^* \left( x_i^*, t_{des}^* \right) \right|^2$$
- (134)
+$$J_{LOSS} = \frac{1}{N} \sum_{i=1}^{N} \left| u^* \left( x_i^*, t_{des}^* \right) - T^* \left( x_i^*, t_{des}^* \right) \right|^2 \tag{134}$$
 
 where N is the number of training points selected and  $t_{des}^*$  is the desired time for which the loss function is calculated.
 
