@@ -8,6 +8,8 @@ Transcription of `alexopoulou_markopoulos_2024_critical_assessment_two_temperatu
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
+Second engine: Marker with pdftotext lines read pages 4, 6, 8, 12-14, 16, 18-19, 25, 27, 29-31, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
+
 ## PDF page 1
 
 #### **REVIEW ARTICLE**
@@ -132,6 +134,29 @@ $$\mathbf{q} + \tau_e \frac{\partial \mathbf{q}}{\partial t} = -k_{eq} \nabla T 
 
 where  $\tau_e$  is the electron relaxation time and  $k_{eq}$  is the thermal conductivity, assuming that phonons are in equilibrium with themselves all the time. This hyperbolic one step heat conduction model is based on two assumptions: (a) Interactions between free electrons-electrons are negligible compared
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos  
+by the electron-lattice interaction time, which is the  
+diffusion in the lattice. Here, the heat transfer occurs  
+due to the ion-ion collisions. In this stage, a very  
+relaxation, given by the equations [18, 19]:  
+lattice subsystems respectively), were combined with the  
+laser irradiation, only to the electrons and not to the whole  
+respectively [13]. This implies that the electron and lattice subsystems are in local equilibrium with themselves  
+and the energy in each subsystem is transported only diffusively. However, for much shorter laser pulses, these equations are not applicable, mainly for two reasons. Firstly,  
+according to (5) energy is transported with infinity speed,  
+which is not true according to Joseph and Preziosi [20],  
+who mentioned a finite speed of energy propagation. Secondly, it is observed that the energy in each one of the  
+electron and lattice subsystems is transported not only diffusively but also ballistically [21]. When a metal is irradiated by an ultrashort laser, the free electrons (which are  
+the excited electrons that left their corresponding atoms  
+and lie close to the Fermi surface) move with very high  
+speed, close to their Fermi velocity and propagate through  
+the metal without experiencing any scattering. This collisionless heat transport between the electrons is called ballistic phenomenon. On the other hand, the rest electrons  
+are close to their corresponding atom) move with much less  
+speed, so the heat transfer between these electrons occurs  
+diffusive phenomenon [11].
+
 ## PDF page 5
 
 to free electron-phonon interactions and (b) The phonons are always in thermal equilibrium with themselves, thus their distribution functions are unaffected by the free electron-phonon interactions.
@@ -255,6 +280,11 @@ A Taylor expansion of the above equation gives:
 $$\mathbf{q}(x,t) + \tau_q \frac{\partial \mathbf{q}(x,t)}{\partial t} = -k \left\{ \nabla T(x,t) + \tau_T \frac{\partial [\nabla T(x,t)]}{\partial t} \right\} \tag{29}$$
 
 If this equation is combined with the general form of the energy Eq. (2) and the heat flux vector is eliminated, then the temperature representation of the dual-phase lag model is given:
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos  
+where 𝜀0 is the free space electrical permittivity.
 
 ## PDF page 7
 
@@ -401,6 +431,10 @@ So,
 $$S_{temporal}^{gaussian}(t) = \sqrt{\frac{4ln(2)}{\pi}} \frac{1}{t_p} e^{-4ln(2)\left(\frac{t-2t_p}{t_p}\right)^2} \tag{55}$$
 
 However, the Gaussian distribution is  $\propto e^{-t^2}$ , so the wings of the distribution are falling quickly, thus this distribution is not always appropriate to describe real experiments [44].
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos
 
 ## PDF page 9
 
@@ -612,21 +646,43 @@ According to Cattaneo-Vernotte equation, Fourier law is less accurate in describ
 
 Qiu and Tien [15] used the Mac Cormack scheme of FVM with an uniform grid system in order to solve the HTS model. The results were in a good agreement with experimental data. Liu [62] developed a numerical method, which was based on Laplace transformation and Gaussian elimination algorithm, in order to solve the HTS heat transfer equations for multi-layer films irradiated by ultrashort lasers. To check the accuracy of the numerical model, the analytical equations for two-layer and three-layer films were, also, estimated. Tunc et al. [63] created an HTS model in order to study numerically the irradiation of two-layer films by an ultrashort laser. The two-layer films were Au/Si, Au/Ni, Au/W, Au/Al and Au/Pb. The results showed that the electron temperatures on the Au-surface were rather low, due to the high value of gold's G. Moreover, it was found that as the
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos  
+between simulation and experiments and that the electron  
+transport mechanism, due to femtosecond laser irradiation,  
+The simulation showed that at the early stages of laser  
+irradiation, electron heat conduction was the dominant heat  
+transfer mechanism, whereas after some picoseconds, also  
+the thermal shock wave mechanism started to appear. After  
+electron-lattice equilibrium, both mechanisms were involved  
+in an equal rate. Bora et al. [61] proposed a promising ANN  
+to solve the PTS heat transfer equations for double-layer  
+films irradiated by ultrashort pulsed lasers. The network was  
+then tested for an Au/Cr double-layer film. Anisimov and  
+Rethfeld [13] estimated the analytical solution of a PTS  
+model for four limiting cases: a)t ≪ 𝜏e , b)𝜏e ≪ 𝜏p ≪ 𝜏i ,  
+c)for a laser beam distribution of Q(t) = Qo 𝜏t , where Qo  
+is an initial theoretical laser heat flux and d)for Ti − Tm ≪ Tm .  
+Nicarel et al. [12] proposed a mathematical model to solve  
+the PTS model for metallic films, such as Au, irradiated by  
+an ultrashort laser. This model implemented the Zhukovsky
+
 ## PDF page 13
 
 laser intensity increased and the pulse duration decreased, the electron temperature increased. Furthermore, the thermal damage threshold was higher, when the substrate layer was a material of high G.
 
 ## **4.5 Dual Hyperbolic Two Step Model (DHTS)**
 
-Chen et al. [[64\]](#page-29-18) created a FDM simulation to solve the DHTS equations for Au flms. The model was coupled with material removal equations, which described the thermal (melting and evaporation) and non-thermal (hot electron blast) mechanisms. Dai and Niu [[65\]](#page-29-19) developed a FDM to solve the DHTS heat transfer equations for a double-layer (Au/ Cr) flm irradiated by an ultrashort pulsed laser. The results showed that for very small interfacial contact between Au and Cr, the temperature jump was very high.
+Chen et al. [[64\]](#page-29-18) created a FDM simulation to solve the DHTS equations for Au films. The model was coupled with material removal equations, which described the thermal (melting and evaporation) and non-thermal (hot electron blast) mechanisms. Dai and Niu [[65\]](#page-29-19) developed a FDM to solve the DHTS heat transfer equations for a double-layer (Au/ Cr) flm irradiated by an ultrashort pulsed laser. The results showed that for very small interfacial contact between Au and Cr, the temperature jump was very high.
 
 ## **4.6 Semiclassical Two Step Model (STS)**
 
-Ren et al. [\[66](#page-29-20)] created a STS model to study the irradiation of Au flms by an ultrashort laser. The equations of the STS model were solved with FDM. The results showed that the STS model predicted lower values of electron and lattice temperatures, which were more accurate than the results of parabolic and hyperbolic TTMs, especially for high laser fuence and pulse duration.
+Ren et al. [\[66](#page-29-20)] created a STS model to study the irradiation of Au films by an ultrashort laser. The equations of the STS model were solved with FDM. The results showed that the STS model predicted lower values of electron and lattice temperatures, which were more accurate than the results of parabolic and hyperbolic TTMs, especially for high laser fluence and pulse duration.
 
 ## **4.7 Dual Phase Lag Model (DPL)**
 
-Tzou [\[38](#page-28-35)] proposed the DPL model. This universal model could examine the physical responses of heat conduction both into the micro- and macro-scale. In order to prove the validity of the model, the author solved a one-dimensional example by developing a numerical algorithm, which was based on the Laplace inversion integral, the Fourier integral and the Riemann sum approximation. Yang [[67](#page-29-21)] used the inverse DPL model to estimate the strength of an ultrashort pulsed laser with Gaussian temporal profle which irradiated a medium with constant thermal properties. The inverse DPL problem was solved with Finite Element Diferential Method (FEDM), which is a combination of FEM and FDM. Dutta et al. [[68\]](#page-29-22) investigated the analytical solution of a DPL model, which described the irradiation of A6061 and Cu3Zn2 nanoflms by an ultrashort pulsed laser. The laser source was Gaussian and took into consideration the absorptivity and refectivity of the flms. The analytical model was based on the Duhamel's theorem and the fnite integral transform approach. The limitation of this study was that the numerical results for Al and Cu flms were compared with the experimental results for gold, because experiments on Al and Cu could not be found.
+Tzou [\[38](#page-28-35)] proposed the DPL model. This universal model could examine the physical responses of heat conduction both into the micro- and macro-scale. In order to prove the validity of the model, the author solved a one-dimensional example by developing a numerical algorithm, which was based on the Laplace inversion integral, the Fourier integral and the Riemann sum approximation. Yang [[67](#page-29-21)] used the inverse DPL model to estimate the strength of an ultrashort pulsed laser with Gaussian temporal profile which irradiated a medium with constant thermal properties. The inverse DPL problem was solved with Finite Element Differential Method (FEDM), which is a combination of FEM and FDM. Dutta et al. [[68\]](#page-29-22) investigated the analytical solution of a DPL model, which described the irradiation of A6061 and Cu3Zn2 nanofilms by an ultrashort pulsed laser. The laser source was Gaussian and took into consideration the absorptivity and reflectivity of the films. The analytical model was based on the Duhamel's theorem and the finite integral transform approach. The limitation of this study was that the numerical results for Al and Cu films were compared with the experimental results for gold, because experiments on Al and Cu could not be found.
 
 ## **4.8 Summary of the State‑of‑the‑Art of All the TTMs**
 
@@ -634,7 +690,11 @@ All the above papers are summed up into Table [1](#page-13-0).
 
 # **5 State‑of‑the‑Art: Comparative Studies Between Two or More TTMs**
 
-Qiu and Tien [[30\]](#page-28-27) studied the irradiation of metallic flms according to the classical heat conductivity (POS) and the PTS model. The models of the irradiation of an Au-surface by a nanosecond and a picosecond pulsed laser were solved numerically with FDM by the Crank–Nicholson method. The results showed that in the case of the picosecond laser POS model overpredicted the lattice temperature and underpredicted the heat-afected zone, whereas for the nanosecond laser no diference between the two models was observed. To validate the models, experiments were carried out. Specifcally, the authors tried to estimate Te by measuring with a probe laser beam the refectivity change of the metal's surface. However, according to the authors the calculation of the optical properties involved high uncertainty, so the results may have low validity. Nevertheless, by comparing the picosecond laser simulations with the experiment, they observed that the PTS model gives a solution which is much closer to the experimental results. Qiu et al. [[69](#page-29-23)] created a POS and a PTS model in order to investigate the thermical and mechanical responses of an Au-flm irradiated by a nanosecond laser. The models were solved numerically with FDM by the Crank–Nicholson scheme and the results showed that for nanosecond pulse durations, POS was equally accurate as the PTS model. Hector Jr. et al. [[70\]](#page-29-24) created a PTS and an HTS model to examine the irradiation of a metallic flm by a mode locked Nd:YAG laser, which had a very small pulse duration. The models were solved analytically and the results showed that for extremely short pulse durations, the PTS model severely underestimated the surface temperatures. On the other hand, the results of the HTS model were much more realistic. However, as the pulse frequency decreased, the diferences between the PTS and HTS models also decreased. Majchrzak [[26](#page-28-23)] developed a PTS and an HTS model to study the irradiation of a metallic flm by a pulsed laser of 100 ps pulse duration. The results showed that for bigger values of laser pulse duration (in this case for 100 ps), there were some diferences between the PTS and HTS models, regarding the electron and lattice temperatures, but these diferences were not so severe as in the case of 0.1 ps for example. Liu et al. [[71](#page-29-25)] solved with FDM two TTMs. The one model was a PTS and the other was an HTS. Then, they compared the simulation solutions with experimental data from literature. The results showed that both models gave abruptly the same Te. On the other hand, the damage threshold predicted by the HTS model
+Qiu and Tien [[30\]](#page-28-27) studied the irradiation of metallic films according to the classical heat conductivity (POS) and the PTS model. The models of the irradiation of an Au-surface by a nanosecond and a picosecond pulsed laser were solved numerically with FDM by the Crank–Nicholson method. The results showed that in the case of the picosecond laser POS model overpredicted the lattice temperature and underpredicted the heat-affected zone, whereas for the nanosecond laser no difference between the two models was observed. To validate the models, experiments were carried out. Specifically, the authors tried to estimate Te by measuring with a probe laser beam the reflectivity change of the metal's surface. However, according to the authors the calculation of the optical properties involved high uncertainty, so the results may have low validity. Nevertheless, by comparing the picosecond laser simulations with the experiment, they observed that the PTS model gives a solution which is much closer to the experimental results. Qiu et al. [[69](#page-29-23)] created a POS and a PTS model in order to investigate the thermical and mechanical responses of an Au-flm irradiated by a nanosecond laser. The models were solved numerically with FDM by the Crank–Nicholson scheme and the results showed that for nanosecond pulse durations, POS was equally accurate as the PTS model. Hector Jr. et al. [[70\]](#page-29-24) created a PTS and an HTS model to examine the irradiation of a metallic flm by a mode locked Nd:YAG laser, which had a very small pulse duration. The models were solved analytically and the results showed that for extremely short pulse durations, the PTS model severely underestimated the surface temperatures. On the other hand, the results of the HTS model were much more realistic. However, as the pulse frequency decreased, the differences between the PTS and HTS models also decreased. Majchrzak [[26](#page-28-23)] developed a PTS and an HTS model to study the irradiation of a metallic flm by a pulsed laser of 100 ps pulse duration. The results showed that for bigger values of laser pulse duration (in this case for 100 ps), there were some differences between the PTS and HTS models, regarding the electron and lattice temperatures, but these differences were not so severe as in the case of 0.1 ps for example. Liu et al. [[71](#page-29-25)] solved with FDM two TTMs. The one model was a PTS and the other was an HTS. Then, they compared the simulation solutions with experimental data from literature. The results showed that both models gave abruptly the same Te. On the other hand, the damage threshold predicted by the HTS model
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…
 
 ## PDF page 14
 
@@ -644,24 +704,28 @@ Qiu and Tien [[30\]](#page-28-27) studied the irradiation of metallic flms accor
 |---------------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | Parabolic one step model (POS)  |                                                                                                        |                                                                                   |                                                                             |
 | Ho et al. [49]                  | Temperature distribution, evapora<br>tion rate, melting and ablation<br>depth                          | Al, Cu, Au<br>Pulse duration: 26 ns<br>Laser intensity: 1–2.25 J/cm2              | Numerical (Eulerian equations and<br>isentropic gas equation)               |
-| Yilbas and Shuja [50]           | Temperature distribution                                                                               | Ni, Ta, Steel<br>Pulse duration: 1.2–1.4 μs<br>Laser fuence: 1010W/m2             | Analytical                                                                  |
+| Yilbas and Shuja [50]           | Temperature distribution                                                                               | Ni, Ta, Steel<br>Pulse duration: 1.2–1.4 μs<br>Laser fluence: 1010W/m2             | Analytical                                                                  |
 | Oane et al. [51]                | Temperature distribution                                                                               | Au<br>Pulse duration: 20 ns<br>Laser intensity: 0.2 J/cm2                         | Analytical (Zhukovsky formalism<br>and integral transform technique<br>ITT) |
 | Parabolic two step model (PTS)  |                                                                                                        |                                                                                   |                                                                             |
 | Koba and Dai [52]               | Heat transport in a 3D-microsphere                                                                     | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 J/m2                        | FDM                                                                         |
-| Zhai et al. [53]                | Heat conduction coupled with<br>Knudsen number in 1D and 2D<br>flms                                    | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 J/m2                        | FDM                                                                         |
+| Zhai et al. [53]                | Heat conduction coupled with<br>Knudsen number in 1D and 2D<br>films                                    | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 J/m2                        | FDM                                                                         |
 | Shen et al. [54]                | Heat conduction coupled with<br>Knudsen number                                                         | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 J/m2                        | FDM                                                                         |
-| Balasubramni et al. [55]        | Thermionic electron emission dur<br>ing femtosecond laser ablation<br>of flm                           | Au<br>Pulse duration: 0.2 ps<br>Laser fuence: 1012 W/cm2                          | FEM                                                                         |
+| Balasubramni et al. [55]        | Thermionic electron emission dur<br>ing femtosecond laser ablation<br>of flm                           | Au<br>Pulse duration: 0.2 ps<br>Laser fluence: 1012 W/cm2                          | FEM                                                                         |
 | Fang et al. [56]                | Dependency of Te and Ce from G<br>and electron density of states,<br>respectively                      | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 0.2–0.7 J/cm2                    | FEM                                                                         |
 | Saghebfar et al. [40]           | Single-shot laser pulse irradiation<br>of two-layer flm, with and with<br>out the ballistic phenomenon | Au/Cr<br>Pulse duration: 0.03 ps<br>Laser intensity: 0.2 J/cm2                    | FEM                                                                         |
 | Liu et al. [57]                 | Temperature distribution during<br>laser sintering                                                     | Silver paste-Glass substrate<br>Pulse duration: 10 ps<br>Laser energy: 0.4–2.2 μJ | FEM                                                                         |
-| Schmidt et al. [58]             | Laser ablation                                                                                         | Ag, Al, Fe, Ni<br>Pulse duration: 0.03 ps<br>Laser fuence: 1011–1013 J/cm2        | FEM                                                                         |
-| Naldo et al. [59]               | Defnition of G                                                                                         | Au<br>Pulse duration: not given<br>Laser intensity: not given                     | FEM                                                                         |
-| Yamashita et al. [60]           | Thermal shock wave propagation<br>(kinetic energy of atoms)                                            | Al<br>Pulse duration: 0.1 ps<br>Laser fuence: 1012 W/cm2                          | MD and FDM                                                                  |
-| Bora et al. [61]                | Heat conduction in two-layer flms<br>and predictions for diferent laser<br>parameters                  | Au/Cr<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 and 500 J/m2             | ANN                                                                         |
-| Anisimov and Rethfeld [13]      | Temperature distribution                                                                               | Au<br>Pulse duration: 1 ps<br>Laser fuence: 1010 W/cm2                            | Analytical                                                                  |
-| Nicarel et al. [12]             | Spatial and temporal distribution<br>of Te                                                             | Au<br>Pulse duration: 0.1 ps<br>Laser fuence: 1015 W/cm2                          | Analytical (Zhukovsky formalism)                                            |
+| Schmidt et al. [58]             | Laser ablation                                                                                         | Ag, Al, Fe, Ni<br>Pulse duration: 0.03 ps<br>Laser fluence: 1011–1013 J/cm2        | FEM                                                                         |
+| Naldo et al. [59]               | Definition of G                                                                                         | Au<br>Pulse duration: not given<br>Laser intensity: not given                     | FEM                                                                         |
+| Yamashita et al. [60]           | Thermal shock wave propagation<br>(kinetic energy of atoms)                                            | Al<br>Pulse duration: 0.1 ps<br>Laser fluence: 1012 W/cm2                          | MD and FDM                                                                  |
+| Bora et al. [61]                | Heat conduction in two-layer films<br>and predictions for different laser<br>parameters                  | Au/Cr<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.4 and 500 J/m2             | ANN                                                                         |
+| Anisimov and Rethfeld [13]      | Temperature distribution                                                                               | Au<br>Pulse duration: 1 ps<br>Laser fluence: 1010 W/cm2                            | Analytical                                                                  |
+| Nicarel et al. [12]             | Spatial and temporal distribution<br>of Te                                                             | Au<br>Pulse duration: 0.1 ps<br>Laser fluence: 1015 W/cm2                          | Analytical (Zhukovsky formalism)                                            |
 | Hyperbolic one step model (HOS) |                                                                                                        |                                                                                   |                                                                             |
 | Mochnacki and Paruch [25]       | Temperature distribution                                                                               | Au<br>Pulse duration: 0.1 ps<br>Laser intensity: 13.7 J/m2                        | FDM                                                                         |
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos
 
 ## PDF page 15
 
@@ -693,15 +757,20 @@ was much closer to the experimental results, compared to the PTS model. Chen and
 
 | Authors                 | TTMs compared                                               | Phenomena studied                                                  | Laser parameters/material                                                      | Computational method                                             | Conclusions                                                                                                                                                                                                               |
 |-------------------------|-------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Qiu and Tien [30]       | Comparative studies between two or more TTMs<br>POS and PTS | Heat transfer                                                      | Laser intensity: 10 and 20 mJ/cm2<br>Pulse duration: 1 ns and 10 ps<br>Au      | FDM                                                              | For 10 ps, PTS was more accurate<br>for 1 ns there was no signifcant<br>than the POS model, whereas<br>diference                                                                                                          |
+| Qiu and Tien [30]       | Comparative studies between two or more TTMs<br>POS and PTS | Heat transfer                                                      | Laser intensity: 10 and 20 mJ/cm2<br>Pulse duration: 1 ns and 10 ps<br>Au      | FDM                                                              | For 10 ps, PTS was more accurate<br>for 1 ns there was no significant<br>than the POS model, whereas<br>difference                                                                                                          |
 | Qiu et al. [69]         | POS and PTS                                                 | responses of a laser irradiated<br>Thermical and mechanical<br>flm | Laser intensity: 250, 650 and<br>Pulse duration: 30 ns<br>104 J/m2<br>Au       | FDM                                                              | POS model described equally accu<br>rately the phenomena as the PTS                                                                                                                                                       |
-| Hector Jr. et al. [70]  | PTS and HTS                                                 | Tempera-ture distribution on mate<br>rial's surface                | Pulse duration: 100 ps                                                         | Analytical                                                       | the diferences between the two<br>As the pulse duration increased,<br>models got smaller                                                                                                                                  |
-| Maj-chrzak [26]         | PTS and HTS                                                 | Heat transfer                                                      | Pulse duration: 0.1 and 100 ps<br>Laser intensity: 4182 J/m2<br>Au             | FDM                                                              | Slight diferences for 0.1 ps and no<br>diferences for 100 ps                                                                                                                                                              |
-| Liu et al. [71]         | PTS and HTS                                                 | Heat transfer                                                      | Pulse duration: 0.096 ps<br>Laser intensity: 10 J/m2<br>Au                     | FDM                                                              | Some not so big diferences between<br>the two models                                                                                                                                                                      |
-| Chen and Beraun<br>[27] | DHTS and HTS and PTS                                        | Heat transfer and damage threshold                                 | Laser intensity: 10 J/m2<br>Pulse duration: 0.1 ps<br>Au                       | Meshless method                                                  | PTS severely underesti-mated the<br>more accurate, with DHTS being<br>damage threshold, whereas HTS<br>Minor diferences in temperature<br>predictions. On the other hand,<br>and DHTS models were much<br>slightly better |
-| Niu and Dai [72]        | PTS and DHTS                                                | Heat transfer and ablation of two<br>layer flm                     | Laser intensity: 500, 1000 and<br>Pulse duration: 0.1 ps<br>2000 J/m2<br>Au/Cr | FDM                                                              | Signifcant diferences in both tem<br>perature and ablation predictions                                                                                                                                                    |
-| Shen and Zhang<br>[73]  | POS and HOS and DPL                                         | Tempera-ture distribution                                          | Laser intensity: 1012 J/m2<br>Pulse duration: 10 ps                            | Analytical (Green's function<br>and method of superposi<br>tion) | DPL was signif-cantly more accu<br>rate than the other two models                                                                                                                                                         |
+| Hector Jr. et al. [70]  | PTS and HTS                                                 | Tempera-ture distribution on mate<br>rial's surface                | Pulse duration: 100 ps                                                         | Analytical                                                       | the differences between the two<br>As the pulse duration increased,<br>models got smaller                                                                                                                                  |
+| Maj-chrzak [26]         | PTS and HTS                                                 | Heat transfer                                                      | Pulse duration: 0.1 and 100 ps<br>Laser intensity: 4182 J/m2<br>Au             | FDM                                                              | Slight differences for 0.1 ps and no<br>differences for 100 ps                                                                                                                                                              |
+| Liu et al. [71]         | PTS and HTS                                                 | Heat transfer                                                      | Pulse duration: 0.096 ps<br>Laser intensity: 10 J/m2<br>Au                     | FDM                                                              | Some not so big differences between<br>the two models                                                                                                                                                                      |
+| Chen and Beraun<br>[27] | DHTS and HTS and PTS                                        | Heat transfer and damage threshold                                 | Laser intensity: 10 J/m2<br>Pulse duration: 0.1 ps<br>Au                       | Meshless method                                                  | PTS severely underesti-mated the<br>more accurate, with DHTS being<br>damage threshold, whereas HTS<br>Minor differences in temperature<br>predictions. On the other hand,<br>and DHTS models were much<br>slightly better |
+| Niu and Dai [72]        | PTS and DHTS                                                | Heat transfer and ablation of two<br>layer flm                     | Laser intensity: 500, 1000 and<br>Pulse duration: 0.1 ps<br>2000 J/m2<br>Au/Cr | FDM                                                              | Significant differences in both tem<br>perature and ablation predictions                                                                                                                                                    |
+| Shen and Zhang<br>[73]  | POS and HOS and DPL                                         | Tempera-ture distribution                                          | Laser intensity: 1012 J/m2<br>Pulse duration: 10 ps                            | Analytical (Green's function<br>and method of superposi<br>tion) | DPL was signifi-cantly more accu<br>rate than the other two models                                                                                                                                                         |
 | Xu et al. [74]          | HOS and DPL                                                 | Heat transfer                                                      | Theoretical study (no values)                                                  | FEDM                                                             | DPL gave realistic results, whereas<br>HOS gave unrealistic tempera<br>tures below 0 K                                                                                                                                    |
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+film  
+V. E. Alexopoulou, A. P. Markopoulos
 
 ## PDF page 17
 
@@ -744,6 +813,24 @@ $$\rho C_p \frac{\partial T}{\partial t} = k \frac{\partial^2 T}{\partial x^2} \
 with initial conditions: T(x, 0) = f(x) and boundary conditions: T(0, t) = T(L, t) = 0.
 
 As it is observed above, this is a very simple heat equation of a 1D rod without any heat sources (S = 0). To solve this problem, the method of separation of variables [89] is used, so it is assumed that:
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+incident laser pulses were modeled with Gaussian, Lorentzian and hyperbolic secant distributions.  
+hyperbolic secant temporal distributions. Halford [78]  
+with Lorentzian temporal distributions. Laser Induced  
+can be produced by Nd:YAG lasers [86]. According to  
+and Lorentzian laser beam profiles on the distribution  
+V. E. Alexopoulou, A. P. Markopoulos  
+As it is observed by the papers above, till now, hyperbolic secant and Lorentzian temporal laser beam models  
+have, mainly, been used to study the lasers’ optical characteristics and properties. On the other hand, according to  
+the authors’ best knowledge, no hyperbolic secant or Lorentzian temporal laser beam models were found to be used  
+in laser-matter interaction simulations. Furthermore, no  
+TTMs that use hyperbolic secant or Lorentzian temporal  
+distributions for the laser sources were found. However,  
+to accurately describe experimental situations. Thus, as  
+modelling of the ultrashort pulsed laser sources of TTMs  
+and compare the accuracy of the results with those of the
 
 ## PDF page 19
 
@@ -840,6 +927,12 @@ It is known from mathematics that:
 $$\int_{0}^{L} \sin\left(\frac{n\pi}{L}x\right) \sin\left(\frac{n\pi}{L}x\right) dx = \begin{cases} 0, n \neq m \\ \frac{L}{2}, n = m \end{cases} \tag{90}$$
 
 So,
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…  
+X(L) = 0 =\\> Bsin(𝜆L) = 0 =\\> sin  
+X(L) = 0 =\\> Ae𝜆L − Ae−𝜆L
 
 ## PDF page 20
 
@@ -1127,6 +1220,17 @@ $$\left. \frac{d\mathbf{r_p}}{dt} \right|_{t+\Delta t_{MD}} = \left. \frac{d\mat
 
 The major advantage of MD simulations is that they increase the microscopic understanding of heat transfer phenomena, such as the three-phase interface (solid surface, liquid melting pool and evaporation), nucleation theory, shock wave propagation, etc. that cannot be studied with any macroscopic methods, discussed previously. The main limitation of MD is that it requires a great amount of time, in order to give results, as very short time steps are taken (in order to
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…  
+rp t + ΔtMD = rp (t) +  
+\\| ΔtMD +  
+\\|t+ΔtMD  
+ΔtMD  
+rp t + ΔtMD = rp (t) +  
+ΔtMD  
+ΔtMD
+
 ## PDF page 26
 
 **Fig. 9** Schematic representation of an ANN
@@ -1191,6 +1295,10 @@ The main advantages of the usage of ANN to solve the heat transfer equation or t
 
 Fig. 11 Mind map for the selection of the most appropriate computational method for solving TTMs
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…
+
 ## PDF page 28
 
 the limitation of ANN is the requirement for many training points, which may not be available or they may need very expensive experiments in order to be acquired. Furthermore, the accuracy of ANN in TTM problems is questionable, as Te cannot be acquired experimentally and thus the training set is based only on simulation results acquired with FDM, FVM, FEM, etc. However, all numerical methods contain errors on their own, so the combination of the numerical errors with the ANN-errors leads to highly inaccurate results. Thus, it is suggested to use ANN only for some very general predictions and then to move on to a numerical method for more details [\[106](#page-30-28)].
@@ -1239,107 +1347,120 @@ The novelty of the current review paper is that it organizes and visualizes all 
 - 11. Gamaly EG, Rode AV (2013) Physics of ultra-short laser interaction with matter: from phonon excitation to ultimate transformations. Prog Quantum Electron 37(5):215–323. [https://doi.org/10.](https://doi.org/10.1016/j.pquantelec.2013.05.001) [1016/j.pquantelec.2013.05.001](https://doi.org/10.1016/j.pquantelec.2013.05.001)
 - 12. Nicarel A, Oane M, Mihailescu IN, Ristoscu C (2021) Fourier two-temperature model to describe ultrafast laser pulses interaction with metals: A novel mathematical technique. Phys Lett A 392:127155. <https://doi.org/10.1016/j.physleta.2021.127155>
 - 13. Anisimov S, Rethfeld B (1997) On the theory of ultrashort laser pulse interaction with a metal. Nonres Laser-Matter Interact 3093(1):192–203
-- 14. Hohlfeld J, Wellershof SS, Güdde J, Conrad U, Jähnke V, Matthias E (2000) Electron and lattice dynamics following optical excitation of metals. Chem Phys 251(1–3):237–258. [https://](https://doi.org/10.1016/S0301-0104(99)00330-4) [doi.org/10.1016/S0301-0104\(99\)00330-4](https://doi.org/10.1016/S0301-0104(99)00330-4)
+- 14. Hohlfeld J, Wellershoff SS, Güdde J, Conrad U, Jähnke V, Matthias E (2000) Electron and lattice dynamics following optical excitation of metals. Chem Phys 251(1–3):237–258. [https://](https://doi.org/10.1016/S0301-0104(99)00330-4) [doi.org/10.1016/S0301-0104\(99\)00330-4](https://doi.org/10.1016/S0301-0104(99)00330-4)
 - 15. Qiu TQ, Tien CL (1993) Heat transfer mechanisms during short-pulse laser heating of metals. J Heat Transfer 115(4):835–841. <https://doi.org/10.1115/1.2911377>
 - 16. L'Annunziata MF (2016) Cherenkov. Radioactivity. Elsevier, Amsterdam
 - 17. Singh N (2004) Relaxation between electrons and surface phonons of a homogeneously photoexcited metal flm. Pramana - J Phys 63(5):1083–1087. <https://doi.org/10.1007/BF02704347>
 - 18. Kaganov M, Lifshitz I, Tanatarov L (1957) Relaxation between Electrons and the Crystalline Lattice, J. Exptl. Theoret. Phys., 4(2):232–237
 - 19. Allen PB (1987) Theory of thermal relaxation of electrons in metals. Phys Rev Lett 59(13):1460–1463. [https://doi.org/10.](https://doi.org/10.1103/PhysRevLett.59.1460) [1103/PhysRevLett.59.1460](https://doi.org/10.1103/PhysRevLett.59.1460)
 - 20. Joseph DD, Preziosi L (1989) Heat waves. Rev Mod Phys 61(1):41–73. <https://doi.org/10.1103/RevModPhys.61.41>
-- 21. Brorson SD, Fujimoto JG, Ippen EP (1987) Dynamics in thin gold flms. Phys Rev Lett 59(17):1962–1965
+- 21. Brorson SD, Fujimoto JG, Ippen EP (1987) Dynamics in thin gold films. Phys Rev Lett 59(17):1962–1965
 - 22. Maurer MJ (1969) Relaxation model for heat conduction in metals. J Appl Phys 40(13):5123–5130. [https://doi.org/10.](https://doi.org/10.1063/1.1657362) [1063/1.1657362](https://doi.org/10.1063/1.1657362)
 - 23. Cattaneo C (1958) A form of heat conduction equation which eliminates the paradox of instantaneous propagation. Compte Rendus 247:431–433
 - 24. Vernotte P (1958) Les paradoxes de la theorie continue de l'equation de la chaleur. Compte Rendus 246:3154–3155
-- 25. Mochnacki B, Paruch M (2013) Cattaneo-Vernotte equation identifcation of relaxation time using evolutionary algorithms. J Appl Math Comput Mech 12(4):97–102. [https://doi.org/10.](https://doi.org/10.17512/jamcm.2013.4.12) [17512/jamcm.2013.4.12](https://doi.org/10.17512/jamcm.2013.4.12)
+- 25. Mochnacki B, Paruch M (2013) Cattaneo-Vernotte equation identification of relaxation time using evolutionary algorithms. J Appl Math Comput Mech 12(4):97–102. [https://doi.org/10.](https://doi.org/10.17512/jamcm.2013.4.12) [17512/jamcm.2013.4.12](https://doi.org/10.17512/jamcm.2013.4.12)
 
 - 26. Majchrzak E (2012) Parabolic and hyperbolic two-temperature models of microscopic heat transfer: Comparison of numerical solutions. Mater Sci Forum 706–709:1454–1459
-- 27. Chen JK, Beraun JE (2001) Numerical study of ultrashort laser pulse interactions with metal flms. Numer Heat Transf Part A Appl 40(1):1–20. [https://doi.org/10.1080/104077801300348](https://doi.org/10.1080/104077801300348842) [842](https://doi.org/10.1080/104077801300348842)
+- 27. Chen JK, Beraun JE (2001) Numerical study of ultrashort laser pulse interactions with metal films. Numer Heat Transf Part A Appl 40(1):1–20. [https://doi.org/10.1080/104077801300348](https://doi.org/10.1080/104077801300348842) [842](https://doi.org/10.1080/104077801300348842)
 - 28. Chen JK, Tzou DY, Beraun JE (2006) A semiclassical two-temperature model for ultrafast laser heating. Int J Heat Mass Transf 49(1–2):307–316. [https://doi.org/10.1016/j.ijheatmasstransfer.](https://doi.org/10.1016/j.ijheatmasstransfer.2005.06.022) [2005.06.022](https://doi.org/10.1016/j.ijheatmasstransfer.2005.06.022)
 - 29. Ashcroft N, Mermin I (1976) *Solid State Physics*. Harcourt, Orlando
 - 30. Qiu TQ, Tien CL (1992) Short-pulse laser heating on metals. Int J Heat Mass Transf 35(3):719–726. [https://doi.org/10.1016/](https://doi.org/10.1016/0017-9310(92)90131-B) [0017-9310\(92\)90131-B](https://doi.org/10.1016/0017-9310(92)90131-B)
-- 31. Jiang L, Tsai HL (2005) Improved two-temperature model and its application in ultrashort laser heating of metal flms. J Heat Transfer 127(10):1167–1173.<https://doi.org/10.1115/1.2035113>
-- 32. Libof R (2003) *Kinetic Theory Classical, Quantum, and Relativistic Descriptions*. Springer, New York
+- 31. Jiang L, Tsai HL (2005) Improved two-temperature model and its application in ultrashort laser heating of metal films. J Heat Transfer 127(10):1167–1173.<https://doi.org/10.1115/1.2035113>
+- 32. Liboff R (2003) *Kinetic Theory Classical, Quantum, and Relativistic Descriptions*. Springer, New York
 - 33. Jiang L, Tsai HL (2004) Prediction of crater shape in femtosecond laser ablation of dielectrics. J Phys D Appl Phys 37(10):1492–1496.<https://doi.org/10.1088/0022-3727/37/10/012>
 - 34. Jiang L, Tsai HL (2005) Energy transport and material removal in wide bandgap materials by a femtosecond laser pulse. Int J Heat Mass Transf 48(3–4):487–499. [https://doi.org/10.1016/j.](https://doi.org/10.1016/j.ijheatmasstransfer.2004.09.016) [ijheatmasstransfer.2004.09.016](https://doi.org/10.1016/j.ijheatmasstransfer.2004.09.016)
 - 35. Yu Tzou D (1993) An engineering assessment to the relaxation time in thermal wave propagation. Int J Heat Mass Transf 36(7):1845–1851. [https://doi.org/10.1016/S0017-9310\(05\)](https://doi.org/10.1016/S0017-9310(05)80171-1) [80171-1](https://doi.org/10.1016/S0017-9310(05)80171-1)
 - 36. Bai C, Lavine AS (1995) On hyperbolic heat conduction and the second law of thermodynamics. J Heat Transfer 117(2):256–263. <https://doi.org/10.1115/1.2822514>
 - 37. Zhang Z (2020) *Nano and Microscale Heat Transfer. Springer, Switzerland*
-- 38. Tzou DY (1995) A unifed feld approach for heat conduction from macro- to micro-scales. J Heat Transfer 117(1):8–16. <https://doi.org/10.1115/1.2822329>
+- 38. Tzou DY (1995) A unified field approach for heat conduction from macro- to micro-scales. J Heat Transfer 117(1):8–16. <https://doi.org/10.1115/1.2822329>
 - 39. Wang L, Zhou X, Wei X (2007) Heat conduction: mathematical models and analytical solutions. Springer, Berlin
 - 40. Saghebfar M, Tehrani MK, Darbani SMR, Majd AE (2017) Femtosecond pulse laser irradiation of gold/chromium double-layer metal flm: The role of interface boundary resistance in twotemperature model simulations. Thin Solid Films 636:464–473. <https://doi.org/10.1016/j.tsf.2017.06.032>
 - 41. Masina BN, Bodkin R, Mwakikunga B, Forbes A (2011) Laser beam shaping for studying thermally induced damage. Laser Beam Shap XII 8130:81300H.<https://doi.org/10.1117/12.898514>
 - 42. Chien SK, Tsai KT, Li YH, Wu YT, Chen WL (2020) A simple and accurate 3d numerical model for laser cladding. J Glob Hist 36:39–60.<https://doi.org/10.1017/jmech.2019.30>
-- 43. Caiazzo F, Alferi V (2018) Simulation of laser heating of aluminum and model validation via two-color pyrometer and shape assessment. Materials (Basel) 11(9):1506. [https://doi.org/10.](https://doi.org/10.3390/ma11091506) [3390/ma11091506](https://doi.org/10.3390/ma11091506)
+- 43. Caiazzo F, Alfieri V (2018) Simulation of laser heating of aluminum and model validation via two-color pyrometer and shape assessment. Materials (Basel) 11(9):1506. [https://doi.org/10.](https://doi.org/10.3390/ma11091506) [3390/ma11091506](https://doi.org/10.3390/ma11091506)
 - 44. Shchatsinin I (2009) Free Clusters and Free Molecules in Strong Shaped Laser Fields. Dissertation, Freie Universität Berlin
 - 45. Advanced kinetics, "Mathematical description of ultrashort laser pulses," pp. 1–8, 2016, [Online]. [https://www.ethz.ch/content/](https://www.ethz.ch/content/dam/ethz/special-interest/chab/physical-chemistry/ultrafast-spectroscopy-dam/documents/lectures/advancedkineticsFS16/Exdef/advkin_exercise10.pdf) [dam/ethz/special-interest/chab/physical-chemistry/ultrafast-spect](https://www.ethz.ch/content/dam/ethz/special-interest/chab/physical-chemistry/ultrafast-spectroscopy-dam/documents/lectures/advancedkineticsFS16/Exdef/advkin_exercise10.pdf) [roscopy-dam/documents/lectures/advancedkineticsFS16/Exdef/](https://www.ethz.ch/content/dam/ethz/special-interest/chab/physical-chemistry/ultrafast-spectroscopy-dam/documents/lectures/advancedkineticsFS16/Exdef/advkin_exercise10.pdf) [advkin\\_exercise10.pdf](https://www.ethz.ch/content/dam/ethz/special-interest/chab/physical-chemistry/ultrafast-spectroscopy-dam/documents/lectures/advancedkineticsFS16/Exdef/advkin_exercise10.pdf).
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…
 
 ## PDF page 30
 
 - 46. Zinn-Justin J (2004) Gaussian Integrals. In: Zinn-Justin J (ed) Path Integr Quantum Mech. Oxford University Press
 - 47. Boreman J (2013) On behalf of the fsh. Fisheries 38(8):343. <https://doi.org/10.1080/03632415.2013.813484>
-- 48. Sharif A, Farid N, Wang M, Choy KL, O'Connor GM (2022) The role of fuence in determining the response of thin molybdenum flms to ultrashort laser irradiation; from laser-induced crystallization to ablation via photomechanical ablation and nanostructure formation. Appl Surf Sci 592:153315. [https://doi.](https://doi.org/10.1016/j.apsusc.2022.153315) [org/10.1016/j.apsusc.2022.153315](https://doi.org/10.1016/j.apsusc.2022.153315)
+- 48. Sharif A, Farid N, Wang M, Choy KL, O'Connor GM (2022) The role of fluence in determining the response of thin molybdenum films to ultrashort laser irradiation; from laser-induced crystallization to ablation via photomechanical ablation and nanostructure formation. Appl Surf Sci 592:153315. [https://doi.](https://doi.org/10.1016/j.apsusc.2022.153315) [org/10.1016/j.apsusc.2022.153315](https://doi.org/10.1016/j.apsusc.2022.153315)
 - 49. Ho JR, Grigoropoulos CP, Humphrey JAC (1995) Computational study of heat transfer and gas dynamics in the pulsed laser evaporation of metals. J Appl Phys 78(7):4696–4709. [https://doi.org/](https://doi.org/10.1063/1.359817) [10.1063/1.359817](https://doi.org/10.1063/1.359817)
 - 50. Yilbas BS, Shuja SZ (1997) Heat transfer analysis of laser heated surfaces—conduction limited case. Appl Surf Sci 108(1):167– 175. [https://doi.org/10.1016/S0169-4332\(96\)00570-3](https://doi.org/10.1016/S0169-4332(96)00570-3)
 - 51. Oane M, Mihailescu IN, Sava B (2019) The linearized fourier thermal model applied to Au nanoparticles 1D and 2D lattices under intense nanoseconds laser irradiation pulses. J Mater Sci Eng 08(01):1–6. <https://doi.org/10.4172/2169-0022.1000513>
-- 52. Kaba IK, Dai W (2005) A stable three-level fnite diference scheme for solving the parabolic two-step model in a 3D microsphere heated by ultrashort-pulsed lasers. J Comput Appl Math 181(1):125–147.<https://doi.org/10.1016/j.cam.2004.11.024>
+- 52. Kaba IK, Dai W (2005) A stable three-level finite difference scheme for solving the parabolic two-step model in a 3D microsphere heated by ultrashort-pulsed lasers. J Comput Appl Math 181(1):125–147.<https://doi.org/10.1016/j.cam.2004.11.024>
 - 53. Zhai S, Huang L, Weng Z, Dai W (2020) Parabolic two-step model and accurate numerical scheme for nanoscale heat conduction induced by ultrashort-pulsed laser heating. J Comput Appl Math 369:112591.<https://doi.org/10.1016/j.cam.2019.112591>
 - 54. Shen S, Dai W, Cheng J (2020) Fractional parabolic two-step model and its accurate numerical scheme for nanoscale heat conduction/. J Comput Appl Math 375:112812. [https://doi.org/10.](https://doi.org/10.1016/j.cam.2020.112812) [1016/j.cam.2020.112812](https://doi.org/10.1016/j.cam.2020.112812)
 - 55. Balasubramni T, Kim SH, Jeong SH (2009) Enhanced two temperature modeling of ultrashort laser ablation for the investigation of thermionic emission characteristics. Appl Surf Sci 255(24):9601–9604. [https://doi.org/10.1016/j.apsusc.2009.04.](https://doi.org/10.1016/j.apsusc.2009.04.080) [080](https://doi.org/10.1016/j.apsusc.2009.04.080)
-- 56. Fang R, Wei H, Li Z, Zhang D (2012) Improved two-temperature model including electron density of states efects for Au during femtosecond laser pulses. Solid State Commun 152(2):108–111. <https://doi.org/10.1016/j.ssc.2011.10.031>
+- 56. Fang R, Wei H, Li Z, Zhang D (2012) Improved two-temperature model including electron density of states effects for Au during femtosecond laser pulses. Solid State Commun 152(2):108–111. <https://doi.org/10.1016/j.ssc.2011.10.031>
 - 57. Liu Q, Xu B, Zhang Y, Wang X, Mei X, Wang X (2021) Picosecond laser sintering of silver paste printed by laser induced forward transfer. Opt Laser Technol 135:106712. [https://doi.org/](https://doi.org/10.1016/j.optlastec.2020.106712) [10.1016/j.optlastec.2020.106712](https://doi.org/10.1016/j.optlastec.2020.106712)
 - 58. Schmidt V, Husinsky W, Betz G (2002) Ultrashort laser ablation of metals: pump-probe experiments, the role of ballistic electrons and the two-temperature model. Appl Surf Sci 197(198):145– 155. [https://doi.org/10.1016/S0169-4332\(02\)00318-5](https://doi.org/10.1016/S0169-4332(02)00318-5)
 - 59. Naldo SB, Bernotas AV, Donovan BF (2020) Understanding the sensitivity of the two-temperature model for electron-phonon coupling measurements. J Appl Phys 128(8):085102. [https://](https://doi.org/10.1063/5.0019719) [doi.org/10.1063/5.0019719](https://doi.org/10.1063/5.0019719)
 - 60. Yamashita Y, Yokomine T, Ebara S, Shimizu A (2006) Heat transport analysis for femtosecond laser ablation with molecular dynamics-two temperature model method. Fusion Eng Des 81(8):1695–1700. [https://doi.org/10.1016/j.fusengdes.2005.09.](https://doi.org/10.1016/j.fusengdes.2005.09.011) [011](https://doi.org/10.1016/j.fusengdes.2005.09.011)
-- 61. Bora A, Dai W, Wilson JP, Boyt JC (2021) Neural network method for solving parabolic two-temperature microscale heat conduction in double-layered thin flms exposed to ultrashortpulsed lasers. Int J Heat Mass Transf 178:121616. [https://doi.](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121616) [org/10.1016/j.ijheatmasstransfer.2021.121616](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121616)
+- 61. Bora A, Dai W, Wilson JP, Boyt JC (2021) Neural network method for solving parabolic two-temperature microscale heat conduction in double-layered thin films exposed to ultrashortpulsed lasers. Int J Heat Mass Transf 178:121616. [https://doi.](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121616) [org/10.1016/j.ijheatmasstransfer.2021.121616](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121616)
 
-- 62. Liu KC (2007) Analysis of thermal behavior in multi-layer metal thin flms based on hyperbolic two-step model. Int J Heat Mass Transf 50(7–8):1397–1407. [https://doi.org/10.1016/j.ijheatmass](https://doi.org/10.1016/j.ijheatmasstransfer.2006.09.018) [transfer.2006.09.018](https://doi.org/10.1016/j.ijheatmasstransfer.2006.09.018)
-- 63. Tunç KMM, Günay ME, Bayata F (2020) "Analysis of the thermalization dynamics of two-layer thin flms irradiated by femtosecond laser. Optik (Stuttg) 208(164137):2020. [https://doi.org/](https://doi.org/10.1016/j.ijleo.2019.164137) [10.1016/j.ijleo.2019.164137](https://doi.org/10.1016/j.ijleo.2019.164137)
-- 64. Chen JK, Beraun JE, Grimes LE, Tzou DY (2002) Modeling of femtosecond laser-induced non-equilibrium deformation in metal flms. Int J Solids Struct 39(12):3199–3216. [https://doi.org/10.](https://doi.org/10.1016/S0020-7683(02)00242-1) [1016/S0020-7683\(02\)00242-1](https://doi.org/10.1016/S0020-7683(02)00242-1)
-- 65. Dai W, Niu T (2008) A fnite diference scheme for solving a nonlinear hyperbolic two-step model in a double-layered thin flm exposed to ultrashort-pulsed lasers with nonlinear interfacial conditions. Nonlinear Anal Hybrid Syst 2(1):121–143. [https://](https://doi.org/10.1016/j.nahs.2007.07.001) [doi.org/10.1016/j.nahs.2007.07.001](https://doi.org/10.1016/j.nahs.2007.07.001)
-- 66. Ren Y, Chen JK, Zhang Y (2012) Modeling of ultrafast phase changes in metal flms induced by an ultrashort laser pulse using a semi-classical two-temperature model. Int J Heat Mass Transf 55(5–6):1620–1627. [https://doi.org/10.1016/j.ijheatmasstransfer.](https://doi.org/10.1016/j.ijheatmasstransfer.2011.11.018) [2011.11.018](https://doi.org/10.1016/j.ijheatmasstransfer.2011.11.018)
+- 62. Liu KC (2007) Analysis of thermal behavior in multi-layer metal thin films based on hyperbolic two-step model. Int J Heat Mass Transf 50(7–8):1397–1407. [https://doi.org/10.1016/j.ijheatmass](https://doi.org/10.1016/j.ijheatmasstransfer.2006.09.018) [transfer.2006.09.018](https://doi.org/10.1016/j.ijheatmasstransfer.2006.09.018)
+- 63. Tunç KMM, Günay ME, Bayata F (2020) "Analysis of the thermalization dynamics of two-layer thin films irradiated by femtosecond laser. Optik (Stuttg) 208(164137):2020. [https://doi.org/](https://doi.org/10.1016/j.ijleo.2019.164137) [10.1016/j.ijleo.2019.164137](https://doi.org/10.1016/j.ijleo.2019.164137)
+- 64. Chen JK, Beraun JE, Grimes LE, Tzou DY (2002) Modeling of femtosecond laser-induced non-equilibrium deformation in metal films. Int J Solids Struct 39(12):3199–3216. [https://doi.org/10.](https://doi.org/10.1016/S0020-7683(02)00242-1) [1016/S0020-7683\(02\)00242-1](https://doi.org/10.1016/S0020-7683(02)00242-1)
+- 65. Dai W, Niu T (2008) A finite difference scheme for solving a nonlinear hyperbolic two-step model in a double-layered thin flm exposed to ultrashort-pulsed lasers with nonlinear interfacial conditions. Nonlinear Anal Hybrid Syst 2(1):121–143. [https://](https://doi.org/10.1016/j.nahs.2007.07.001) [doi.org/10.1016/j.nahs.2007.07.001](https://doi.org/10.1016/j.nahs.2007.07.001)
+- 66. Ren Y, Chen JK, Zhang Y (2012) Modeling of ultrafast phase changes in metal films induced by an ultrashort laser pulse using a semi-classical two-temperature model. Int J Heat Mass Transf 55(5–6):1620–1627. [https://doi.org/10.1016/j.ijheatmasstransfer.](https://doi.org/10.1016/j.ijheatmasstransfer.2011.11.018) [2011.11.018](https://doi.org/10.1016/j.ijheatmasstransfer.2011.11.018)
 - 67. Yang CY (2014) Estimation of the heat source of laser pulses by a dual-phase-lag model. Int J Heat Mass Transf 73:358–364. <https://doi.org/10.1016/j.ijheatmasstransfer.2014.01.054>
 - 68. Dutta J, Biswas R, Kundu B (2020) Analytical solution of dualphase-lag based heat transfer model in ultrashort pulse laser heating of A6061 and Cu3Zn2 nano flm. Opt Laser Technol 128:106207.<https://doi.org/10.1016/j.optlastec.2020.106207>
 - 69. Qiu T, Tien C, Shannon M, Russo R (1994) Gold Films During Nanosecond Laser Pulse. J Experimental Heat Transfer, 7:175–188
 - 70. Hector LG, Kim WS, Ozisik MN (1992) Hyperbolic heat conduction due to a mode locked laser pulse train. Int J Eng Sci 30(12):1731–1744. [https://doi.org/10.1016/0020-7225\(92\)](https://doi.org/10.1016/0020-7225(92)90091-T) [90091-T](https://doi.org/10.1016/0020-7225(92)90091-T)
 - 71. Liu Y, Li L, Lou Q (2019) A hyperbolic lattice Boltzmann method for simulating non-Fourier heat conduction. Int J Heat Mass Transf 131:772–780. [https://doi.org/10.1016/j.ijheatmass](https://doi.org/10.1016/j.ijheatmasstransfer.2018.11.110) [transfer.2018.11.110](https://doi.org/10.1016/j.ijheatmasstransfer.2018.11.110)
-- 72. Niu T, Dai W (2009) A hyperbolic two-step model based fnite diference scheme for studying thermal deformation in a doublelayered thin flm exposed to ultrashort-pulsed lasers. Int J Therm Sci 48(1):34–49. [https://doi.org/10.1016/j.ijthermalsci.2008.02.](https://doi.org/10.1016/j.ijthermalsci.2008.02.001) [001](https://doi.org/10.1016/j.ijthermalsci.2008.02.001)
+- 72. Niu T, Dai W (2009) A hyperbolic two-step model based finite difference scheme for studying thermal deformation in a doublelayered thin flm exposed to ultrashort-pulsed lasers. Int J Therm Sci 48(1):34–49. [https://doi.org/10.1016/j.ijthermalsci.2008.02.](https://doi.org/10.1016/j.ijthermalsci.2008.02.001) [001](https://doi.org/10.1016/j.ijthermalsci.2008.02.001)
 - 73. Shen J, Zhang X (2022) Analysis of dual-phase-lag heat conduction in a two-dimensional slab heated by a moving annular laser pulse. Appl Math Model 105:160–178. [https://doi.org/10.1016/j.](https://doi.org/10.1016/j.apm.2021.12.024) [apm.2021.12.024](https://doi.org/10.1016/j.apm.2021.12.024)
 - 74. Xu BB, Gao XW, Cui M (2021) High precision simulation and analysis of non-Fourier heat transfer during laser processing". Int J Heat Mass Transf 178:121574. [https://doi.org/10.1016/j.ijhea](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121574) [tmasstransfer.2021.121574](https://doi.org/10.1016/j.ijheatmasstransfer.2021.121574)
-- 75. Singh RK, Singh M, Rajouria SK, Sharma RP (2017) High power terahertz radiation generation by optical rectifcation of a shaped pulse laser in axially magnetized plasma. Phys Plasmas 24(10):103103.<https://doi.org/10.1063/1.4994296>
-- 76. Jain V, Soni KK, Maheshwari KP, Malav H, Jaiman NK (2015) Efect of laser-pulse-shape on the transference of laser energy into the energy of fast ions in radiation pressure dominant regime. Indian J Pure Appl Phys 53(12):785–789
-- 77. Terzić B, Reeves C, Kraft GA (2016) Combining harmonic generation and laser chirping to achieve high spectral density in Compton sources. Phys Rev Accel Beams 19(4):1–8. [https://doi.](https://doi.org/10.1103/PhysRevAccelBeams.19.044403) [org/10.1103/PhysRevAccelBeams.19.044403](https://doi.org/10.1103/PhysRevAccelBeams.19.044403)
+- 75. Singh RK, Singh M, Rajouria SK, Sharma RP (2017) High power terahertz radiation generation by optical rectification of a shaped pulse laser in axially magnetized plasma. Phys Plasmas 24(10):103103.<https://doi.org/10.1063/1.4994296>
+- 76. Jain V, Soni KK, Maheshwari KP, Malav H, Jaiman NK (2015) Effect of laser-pulse-shape on the transference of laser energy into the energy of fast ions in radiation pressure dominant regime. Indian J Pure Appl Phys 53(12):785–789
+- 77. Terzić B, Reeves C, Krafft GA (2016) Combining harmonic generation and laser chirping to achieve high spectral density in Compton sources. Phys Rev Accel Beams 19(4):1–8. [https://doi.](https://doi.org/10.1103/PhysRevAccelBeams.19.044403) [org/10.1103/PhysRevAccelBeams.19.044403](https://doi.org/10.1103/PhysRevAccelBeams.19.044403)
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+V. E. Alexopoulou, A. P. Markopoulos
 
 ## PDF page 31
 
-- 78. Halford C (1971) The efect of non-resonant dispersion on short hyperbolic secant laser pulses. Physics Letters, 35A(5):357–358
-- 79. Mollenauer LF, Tomlinson WJ, Stolen RH, Gordon JP (1983) Extreme Picosecond Pulse Narrowing Via the Soliton Efect in Single-Mode Optical Fibers. Optics Letters, 8(5): 204. [https://](https://doi.org/10.1364/cleo.1983.thq4) [doi.org/10.1364/cleo.1983.thq4.](https://doi.org/10.1364/cleo.1983.thq4)
+- 78. Halford C (1971) The effect of non-resonant dispersion on short hyperbolic secant laser pulses. Physics Letters, 35A(5):357–358
+- 79. Mollenauer LF, Tomlinson WJ, Stolen RH, Gordon JP (1983) Extreme Picosecond Pulse Narrowing Via the Soliton Effect in Single-Mode Optical Fibers. Optics Letters, 8(5): 204. [https://](https://doi.org/10.1364/cleo.1983.thq4) [doi.org/10.1364/cleo.1983.thq4.](https://doi.org/10.1364/cleo.1983.thq4)
 - 80. Chen YK, Wu MC, Tanbun-Ek T, Logan RA, Chin MA (1991) Subpicosecond monolithic colliding-pulse mode-locked multiple quantum well lasers. Appl Phys Lett 58(12):1253–1255. [https://](https://doi.org/10.1063/1.104327) [doi.org/10.1063/1.104327](https://doi.org/10.1063/1.104327)
 - 81. Piovella N (1991) A hyperbolic secant solution for the superradiance in free electron lasers. Opt Commun 83(1–2):92–96. [https://](https://doi.org/10.1016/0030-4018(91)90528-L) [doi.org/10.1016/0030-4018\(91\)90528-L](https://doi.org/10.1016/0030-4018(91)90528-L)
 - 82. Melinger JS (1995) Selective excitation of vibrational overtones in an anharmonic ladder with frequency- and amplitude- modulated laser pulses. Choice Rev Online 33(9):33–1251
-- 83. Chan KC, Liu HF (1995) Short pulse generation by higher order soliton-efect compression: efects of optical fber characteristics. IEEE J Quantum Electron 31(12):2226–2235. [https://doi.org/10.](https://doi.org/10.1109/3.477751) [1109/3.477751](https://doi.org/10.1109/3.477751)
-- 84. Kablukov SI, Zlobina EA, Podivilov EV, Babin SA (2012) Output spectrum of Yb-doped fber lasers. Opt Lett 37(13):2508. <https://doi.org/10.1364/ol.37.002508>
-- 85. Shixing T, Liling Y, Xincai Z, Teng H, Jianzhang L, Qixian P (2013) Nonlinear efects of hyperbolic secant pulse transmission in fber. Infrared and Laser Engineering, 42(10): 9–11
+- 83. Chan KC, Liu HF (1995) Short pulse generation by higher order soliton-effect compression: effects of optical fiber characteristics. IEEE J Quantum Electron 31(12):2226–2235. [https://doi.org/10.](https://doi.org/10.1109/3.477751) [1109/3.477751](https://doi.org/10.1109/3.477751)
+- 84. Kablukov SI, Zlobina EA, Podivilov EV, Babin SA (2012) Output spectrum of Yb-doped fiber lasers. Opt Lett 37(13):2508. <https://doi.org/10.1364/ol.37.002508>
+- 85. Shixing T, Liling Y, Xincai Z, Teng H, Jianzhang L, Qixian P (2013) Nonlinear effects of hyperbolic secant pulse transmission in fiber. Infrared and Laser Engineering, 42(10): 9–11
 - 86. Zakuskin AS, Labutin TA (2022) Spectrochimica Acta Part B : atomic spectroscopy processing of thomson scattering spectra for diagnostics of laser-induced plasma. Spectrochim Acta Part B At Spectrosc 190:106394. [https://doi.org/10.1016/j.sab.2022.](https://doi.org/10.1016/j.sab.2022.106394) [106394](https://doi.org/10.1016/j.sab.2022.106394)
-- 87. Maldonado JL (2017) Spectrochimica Acta part B simultaneous height adjust ftting : An alternative automated ftting procedure for laser-induced plasma spectra composed by multiple Lorentzian profles. Spectrochim Acta Part B At Spectrosc 134:1–5. <https://doi.org/10.1016/j.sab.2017.05.004>
-- 88. Petrović VM, Miladinović TB (2014) Infuence of the spatial and temporal distribution of an incident laser beam profle on the energy distribution of ionized photoelectrons. J Exp Theor Phys 119(4):651–656.<https://doi.org/10.1134/S1063776114100082>
-- 89. Wanxie Z, Xiangxiang Z (1993) Method of separation of variables and Hamiltonian system. Numer Methods Partial Difer Equ 9(1):63–75. <https://doi.org/10.1002/num.1690090107>
-- 90. Wicaksana A (2016) Conservative fnite-diference methods on general grids. CRC Press, Boca Raton
-- 91. Jin B, Li B, Zhou Z (2018) An analysis of the crank-nicolson method for subdifusion. IMA J Numer Anal 38(1):518–541. <https://doi.org/10.1093/imanum/drx019>
+- 87. Maldonado JL (2017) Spectrochimica Acta part B simultaneous height adjust fitting : An alternative automated fitting procedure for laser-induced plasma spectra composed by multiple Lorentzian profiles. Spectrochim Acta Part B At Spectrosc 134:1–5. <https://doi.org/10.1016/j.sab.2017.05.004>
+- 88. Petrović VM, Miladinović TB (2014) Influence of the spatial and temporal distribution of an incident laser beam profile on the energy distribution of ionized photoelectrons. J Exp Theor Phys 119(4):651–656.<https://doi.org/10.1134/S1063776114100082>
+- 89. Wanxie Z, Xiangxiang Z (1993) Method of separation of variables and Hamiltonian system. Numer Methods Partial Differ Equ 9(1):63–75. <https://doi.org/10.1002/num.1690090107>
+- 90. Wicaksana A (2016) Conservative finite-difference methods on general grids. CRC Press, Boca Raton
+- 91. Jin B, Li B, Zhou Z (2018) An analysis of the crank-nicolson method for subdiffusion. IMA J Numer Anal 38(1):518–541. <https://doi.org/10.1093/imanum/drx019>
 - 92. Markvorsen S (2006) The direct Flow parametric Proof of Gauss ' Divergence Theorem revisited. pp. 1–24, [Online]. [https://](https://orbit.dtu.dk/en/publications/the-direct-flow-parametric-proof-of-gauss-divergence-theorem-revisited(197c67b5-6a5e-4d9d-866e-1ad50052fafb).html) [orbit.dtu.dk/en/publications/the-direct-fow-parametric-proof](https://orbit.dtu.dk/en/publications/the-direct-flow-parametric-proof-of-gauss-divergence-theorem-revisited(197c67b5-6a5e-4d9d-866e-1ad50052fafb).html)[of-gauss-divergence-theorem-revisited\(197c67b5-6a5e-4d9d-](https://orbit.dtu.dk/en/publications/the-direct-flow-parametric-proof-of-gauss-divergence-theorem-revisited(197c67b5-6a5e-4d9d-866e-1ad50052fafb).html)[866e-1ad50052fafb\).html](https://orbit.dtu.dk/en/publications/the-direct-flow-parametric-proof-of-gauss-divergence-theorem-revisited(197c67b5-6a5e-4d9d-866e-1ad50052fafb).html).
 
 - 93. Zienkiewicz O, Taylor R, Zhu J (2005) "Finite Element Method for Solid and Structural Mechanics. Elseiver, Amsterdam
-- 94. Bunting CF (2008) Introduction to the fnite element method". IEEE Int Symp Electromagn Compat. [https://doi.org/10.1109/](https://doi.org/10.1109/ISEMC.2008.4652216) [ISEMC.2008.4652216](https://doi.org/10.1109/ISEMC.2008.4652216)
+- 94. Bunting CF (2008) Introduction to the finite element method". IEEE Int Symp Electromagn Compat. [https://doi.org/10.1109/](https://doi.org/10.1109/ISEMC.2008.4652216) [ISEMC.2008.4652216](https://doi.org/10.1109/ISEMC.2008.4652216)
 - 95. Pentenrieder B (2005) Finite Element Solutions of Heat Conduction Problems in Complicated 3D Geometries Using the Multigrid Method. Diploma Thesis, Technische Universitat Munchen
 - 96. Eymard R, Gallouet T, Herbin R (2000) Finite Volume Methods. In: Ciarlet P, Lions J, Handbook of Numerical Analysis, 7th edn, Elsevier, Amsterdam, pp. 713–1018
 - 97. Wright G (2003) Radial Basis Function Interpolation: Numerical and Analytical Developments. Dissertation, University of Colorado
 - 98. Patel VG, Rachchh NV (2019) Meshless method—Review on recent developments. Mater Today Proc 26:1598–1603. [https://](https://doi.org/10.1016/j.matpr.2020.02.328) [doi.org/10.1016/j.matpr.2020.02.328](https://doi.org/10.1016/j.matpr.2020.02.328)
-- 99. Smirnova JA, Zhigilei LV, Garrison BJ (1999) Combined molecular dynamics and fnite element method technique applied to laser induced pressure wave propagation. Comput Phys Commun 118(1):11–16. [https://doi.org/10.1016/S0010-4655\(98\)00175-1](https://doi.org/10.1016/S0010-4655(98)00175-1)
+- 99. Smirnova JA, Zhigilei LV, Garrison BJ (1999) Combined molecular dynamics and finite element method technique applied to laser induced pressure wave propagation. Comput Phys Commun 118(1):11–16. [https://doi.org/10.1016/S0010-4655\(98\)00175-1](https://doi.org/10.1016/S0010-4655(98)00175-1)
 - 100. Daw MS, Foiles SM, Baskes MI (1993) The embedded-atom method : a review of theory and applications. Mater Sci Rep. 9:251–310
 - 101. Vorob'ev IN (2011) Molecular dynamics method for proteins with ionization-conformation coupling and equilibrium titration. Mol Biol (Mosk) 45(2):346–355
-- 102. Li Q, Liu C (2012) Molecular dynamics simulation of heat transfer with efects of fuid-lattice interactions. Int J Heat Mass Transf 55(25–26):8088–8092. [https://doi.org/10.1016/j.ijhea](https://doi.org/10.1016/j.ijheatmasstransfer.2012.08.045) [tmasstransfer.2012.08.045](https://doi.org/10.1016/j.ijheatmasstransfer.2012.08.045)
-- 103. Jain AK, Mao J, Mohiuddin KM (1996) Artifcial neural networks: a tutorial. Computer 29(3):31–44. [https://doi.org/10.](https://doi.org/10.1109/2.485891) [1109/2.485891](https://doi.org/10.1109/2.485891)
+- 102. Li Q, Liu C (2012) Molecular dynamics simulation of heat transfer with effects of fluid-lattice interactions. Int J Heat Mass Transf 55(25–26):8088–8092. [https://doi.org/10.1016/j.ijhea](https://doi.org/10.1016/j.ijheatmasstransfer.2012.08.045) [tmasstransfer.2012.08.045](https://doi.org/10.1016/j.ijheatmasstransfer.2012.08.045)
+- 103. Jain AK, Mao J, Mohiuddin KM (1996) Artificial neural networks: a tutorial. Computer 29(3):31–44. [https://doi.org/10.](https://doi.org/10.1109/2.485891) [1109/2.485891](https://doi.org/10.1109/2.485891)
 - 104. Kingma DP, Ba JL, (2015) "Adam: A method for stochastic optimization," 3rd Int. Conf. Learn. Represent. ICLR 2015—Conf. Track Proc., pp. 1–15
 - 105. Liu T, Li D (2007) Convergence of the BFGS-SQP method for degenerate problems. Numer Funct Anal Optim 28(7–8):927– 944. <https://doi.org/10.1080/01630560701405002>
-- 106. Mijwil MM (2018) Artifcial Neural Networks Advantages and Disadvantages. LinkedIn, no. March, pp. 1–2, [Online]. [https://](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/) [www.linkedin.com/pulse/artificial-neural-networks-advantages](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/)[disadvantages-maad-m-mijwel/](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/).
+- 106. Mijwil MM (2018) Artificial Neural Networks Advantages and Disadvantages. LinkedIn, no. March, pp. 1–2, [Online]. [https://](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/) [www.linkedin.com/pulse/artificial-neural-networks-advantages](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/)[disadvantages-maad-m-mijwel/](https://www.linkedin.com/pulse/artificial-neural-networks-advantages-disadvantages-maad-m-mijwel/).
 
-**Publisher's Note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional afliations.
+**Publisher's Note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+A Critical Assessment Regarding Two‑Temperature Models: An Investigation of the Different…
+

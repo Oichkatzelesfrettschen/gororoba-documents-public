@@ -8,6 +8,8 @@ Transcription of `alexopoulou_markopoulos_2025_heat_transfer_hydrodynamic_electr
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
+Second engine: Marker with pdftotext lines read pages 4, 9, 13, 16, 22-23, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
+
 ## PDF page 1
 
 # Highly-accurate, fully-coupled heat transferhydrodynamic-electromagnetic simulation for modeling and optimizing laser-driven particle acceleration for laboratory astrophysics
@@ -121,6 +123,37 @@ Fig.1 | Workflow of the unified simulation and optimization framework for laser-
 116
 
 Background on the physical mechanism of TNSA
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+prepulse/ pedestal  
+Laser  
+parameters  
+Heat transfer  
+model  
+Electron & lattice  
+Hydrodynamic  
+model  
+Preplasma scale length,  
+Electromagnetic  
+model  
+Ion, positron, electron  
+beams  
+Unified  
+model  
+Validation  
+with experimental data form TITAN, TPW, OMEGA EP, ORION  
+Controlled preplasma application  
+in the current HED lasers  
+Controlled preplasma methodology  
+development  
+Sensitivity analysis  
+Controlled preplasma application  
+in the next-generation of PW  
+lasers  
+Preplasma scaling laws  
+development  
+Optimization
 
 ## PDF page 5
 
@@ -343,6 +376,27 @@ To design an effective optimization strategy (Fig.1f) for laser-driven particle 
 
 Second, based on the sensitivity analysis results, we propose a practical method for controlling the dominant phenomenon (Fig.1f2). To support this control, we develop
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+Experiments  
+Our model  
+TITAN-0.7 ps  
+OMEGA EP  
+(cold preplasma)  
+(hot preplasma)  
+(cold preplasma)  
+(hot preplasma)  
+TITAN-2 ps  
+TITAN-0.7 ps  
+Our model  
+Experiments  
+TITAN-0.7 ps  
+Peak relativistic electron temperatures  
+Positron yield (%)  
+Positron yield (%)  
+Peak positron energy (MeV)  
+Preplasma scale lengths
+
 ## PDF page 10
 
 - four predictive scaling laws (Fig.1f3) that directly relate the behavior of the
@@ -550,6 +604,44 @@ Fig. 4 | Implementation of the controlled preplasma methodology for current HED 
 
 463
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+2 harmonic  
+HED laser  
+laser  
+2 harmonic  
+HED laser  
+Controlled preplasma  
+Te,cold = 18൫I14,prepulse λμm  
+Cold preplasma scale  
+Te,cold = 10൫I14,prepulse λμm ൯  
+I14,prepulse λμm ≤ 0.03  
+(1 − R)I14,prepulse λ2μm  
+Zpreplasma = 10൫I14,prepulse λ2μm ൯  
+(1 − R)I14,prepulse λμm  
+I14,prepulse λμm \\> 0.03  
+Zpreplasma = 8൫I14,prepulse λ2μm ൯  
+I14,prepulse λμm ≤ 0.03  
+Hot preplasma scale  
+Cold preplasma electron  
+temperature (eV)  
+Ionization state  
+I14,prepulse λμm \\> 0.03  
+(1 − R)I14,prepulse λμm  
+(1 − R)I14,prepulse λ2μm  
+OMEGA EP-1450J  
+TITAN-2ps  
+TITAN-0.7ps  
+ORION-100J  
+ORION-500J  
+No preplasma  
+15 μm controlled  
+preplasma  
+30 μm controlled  
+preplasma  
+Laser configurations  
+Preplasma conditions
+
 ## PDF page 14
 
 wavelength product  $(1 - R) \cdot I_{14} \cdot \lambda_{\mu m}^2$  and the preplasma expansion time  $\Delta t$ , allowing for robust and generalizable scaling relationships.
@@ -608,6 +700,28 @@ To quantify this effect, we use our model with the parameters of the 10 PW (2 ×
 ### **Discussion**
 
 Here we present a comprehensive modeling and optimization framework for laser-driven particle acceleration, focusing on the TNSA and NBW mechanisms. We begin by addressing the limitations of existing models: in the case of TNSA, current approaches show inconsistent predictive accuracy and neglect critical physical effects such as preplasma effect, radiation yield, electron attenuation, Trident pair production
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+Standard setup  
+“Probe” PW  
+laser  
+“Seed” PW  
+laser  
+Controlled preplasma setup  
+“Seed” PW  
+laser  
+laser  
+“Seed” PW  
+laser  
+Controlled preplasma  
+“Probe” PW  
+laser  
+“Probe” PW  
+laser  
+“Probe” PW  
+laser  
+“Seed” PW
 
 ## PDF page 17
 
@@ -870,6 +984,14 @@ $$E_v = Y_R T_e \tag{35}$$
 827 
 $$w_{\gamma} = w_{\gamma}^{\infty} \left( 1 - e^{\sigma_{\text{atot}} n_{i} d} \right)$$
 
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+(2e−ϑ /χ2c B)√θ/sinθ, d ≤ (1/3)dCSDA  
+0.23(0.717 + cosθ)cosθ, d \\> (1/3)dCSDA  
+= dCSDA  
+dγ = 1/ρσatot ൫Eγ ൯  
+σatot ni d
+
 ## PDF page 23
 
 828 
@@ -922,6 +1044,12 @@ $$\tau_{acc} = \sqrt{t_p^2 + \tau_{expansion}^2 + (r_{beam}/v_{drift})^2} \tag{4
 - A prediction is considered totally accurate (0% error) if it falls within the experimental
 - uncertainty range (i.e., within the upper and lower bounds of the black bars). If the
 - model result lies outside this range, the relative error is computed with respect to the
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+we = ∫2me c2 (σe-→2e-e+ )ni [−ρPcollisional  
+collisional  
+τnorm =
 
 ## PDF page 24
 

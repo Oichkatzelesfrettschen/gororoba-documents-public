@@ -8,6 +8,8 @@ Transcription of `anderson_2023_observation_effect_gravity_motion_antimatter.pdf
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
+Second engine: Marker with pdftotext lines read page 2, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
+
 ## PDF page 1
 
 # Observation of the effect of gravity on the motion of antimatter
@@ -47,6 +49,49 @@ Trapping and accumulation<sup>22</sup> of antihydrogen are now routine, with up 
 on their motion when they escape and annihilate on the material walls of the apparatus. The trapped anti-atoms are not created at rest but have a distribution of kinetic energies consistent with the trap depth of about 0.5 K (we employ temperature-equivalent energy units). Gravity is expected to be manifested as a difference in the number of annihilation events from anti-atoms escaping via the top or the bottom of the trap.
 
 The experimental layout is shown in Fig. 1. Antiprotons from the CERN Antiproton Decelerator<sup>30</sup> and the ELENA (Extra Low ENergy Antiproton)<sup>31</sup> ring are first caught in a separate, high voltage Penning trap in a 3 T solenoid magnet (not shown). ELENA typically delivers  $7.5 \times 10^6$  antiprotons at 100 keV every 120 s. About  $5 \times 10^5$  of these are dynamically captured. After being cooled by co-trapped electrons, antiprotons are injected into ALPHA-g and dynamically re-trapped. A superconducting solenoid provides the background field of 1 T for confining the charged particles. Positrons from a Surko-type accumulator<sup>32</sup> are also injected into ALPHA-g and re-trapped; there are typically  $3 \times 10^6$  available for each mixing cycle with antiprotons. The beamline
+
+<!-- lines of the running head, figures and margins, from the PDF text layer -->
+
+Transfer coil  
+Upper MCP  
+Mirror coil G  
+(with bias)  
+Main solenoid  
+Ultra high vacuum  
+Isolation vacuum  
+Liquid helium volume  
+Mini-octupole  
+Radial time projection chamber  
+Analysis coil  
+Barrel scintillator  
+Main external solenoid  
+Mirror coil F  
+Mirror coil E  
+chamber  
+Mirror coil D  
+Mirror coil C  
+Penning trap  
+electrodes  
+Mirror coil B  
+Vertical position (cm)  
+Barrel  
+scintillator  
+Liquid helium  
+volume  
+Mirror coil A  
+Background  
+coil  
+Lower MCP and  
+Capture  
+solenoid  
+Penning  
+trap  
+electrodes  
+Antiprotons  
+Positrons  
+μ-wave, e+, e– and p-  
+Axial field (T)  
+Nature \\| Vol 621 \\| 28 September 2023 \\| 717
 
 ## PDF page 3
 
