@@ -2,7 +2,7 @@ Source: https://archive.org/details/londonedinburghp26lond
 PDF sha256: 3c91dd097286d832b2b41715246a93a585a45f9d27752693ec7c164f77beabc8
 License: public domain (Philosophical Magazine 3rd series vol. 26, published 1845; Cayley died 1895)
 Language: eng
-Fidelity: machine (failed: second-reader, repetition)
+Fidelity: machine (failed: text-layer)
 
 # Transcription of cayley_1845_philosophical_magazine_vol26_jacobi_elliptic_functions_and_quaternions.pdf
 
@@ -10,7 +10,7 @@ Transcription of `cayley_1845_philosophical_magazine_vol26_jacobi_elliptic_funct
 
 Method: pages 1-630 by Surya OCR 0.17.0 at 200 dpi (layout-ordered text, formulas as LaTeX between `<math>` tags), read from the page-image OCR pass of the documents repositories. No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
-Second engine: Surya OCR 0.17.0 alone read pages 102, 198, 286, 382, 480, 560, replacing a first OCR reading that looped or came back empty. These pages are machine output and were not compared against their page images.
+Second engine: Codex gpt-6.3-astra medium read pages 8, 167, 577, 582, 584; Surya OCR 0.17.0 alone read pages 102, 198, 286, 382, 480, 560, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
 
@@ -113,37 +113,17 @@ AND G. W. M. REYNOLDS, PARIS.
 
 ## PDF page 8
 
-10.0
-. . . . . . . . . . . . . . . . . . . . 
-111 - 1 1
-ALL AND ADDRESS OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PART
-. . . . . . . . . . . . . . . . . . . . 
-CARRIED IN THE TANK
-.
-The second second
-í
-.
-Jan Village
-TISH
-HISTORY
-1 7 1 1 1 1 1
-_____
-and the second second
-200
-THE RESERVE OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF THE PARTY OF
-0.100
-and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second seco
-· . . . . . . . . . . . . . . . . . . .
+BRITISH MUSEUM
 
+[Royal coat of arms]
 
+NATUR[illegible] HISTORY BRANCH
 
--
+BRITISH MUSEUM
 
--
+M [Royal coat of arms] D
 
-
-٠
------
+NATURAL HISTORY.
 
 ## PDF page 9
 
@@ -10640,54 +10620,49 @@ the Mémoires de l'Institut, vol. iii. p. 383.
 
 ## PDF page 167
 
-Mr. Hopkins on the Mechanism of Glacial Motion.
-153
-R is therefore a function of the two independent variables <math>\theta</math>
-and <math>\phi</math>; and I shall now proceed to find the values of <math>\theta</math> and <math>\phi</math>,
-which render R a maximum or a minimum.
-Differentiating
-with respect to φ, we have
-<math display="block">0 = X \sin \phi - Y \cos \phi,</math>
-which shows that for any assigned value of <math>\theta</math>, or position of the
-line of separation, the maximum value of R will be that of the
-resultant of X and Y, and the corresponding value of $\phi$, that
-of the angle which the direction of that resultant makes with
-Differentiating with respect to <math>\theta</math>, we have
-the axis of <math>x</math>.
-<math display="block">0 = \frac{dX}{dA}\cos\phi + \frac{dY}{dA}\sin\phi.</math>
-Substituting for X and Y in these two equations, we obtain
-<math display="block">(X_1 \cos \theta + f_1 \sin \theta) \sin \phi - (Y_1 \sin \theta + f_1 \cos \theta) \cos \phi = 0,</math>
-<math display="block">(X_1 \sin \theta - f_1 \cos \theta) \cos \phi - (Y_1 \cos \theta - f_1 \sin \theta) \sin \phi = 0.</math>
-Eliminating <math>\phi</math>, we have
-<math>(X_1 \cos \theta + f_1 \sin \theta) (X_1 \sin \theta - f_1 \cos \theta)</math>
-<math display="block">-(Y_1 \sin \theta + f_1 \cos \theta)(Y_1 \cos \theta - f_1 \sin \theta) = 0,</math>
-: <math>(X_1 f_i + Y_1 f_i) (\sin^2 \theta - \cos^2 \theta) + (X_1^2 - Y_1^2) \sin \theta \cos \theta = 0</math>;
-<math display="block">\therefore \tan 2 \theta = \frac{2f_i}{X_i - Y_i}.</math>
-(1.)
-Again, from the two preceding equations containing <math>\theta</math> and <math>\phi</math>,
-we have
-<math>(X_1 + f_i \tan \theta) \tan \phi - (Y_1 \tan \theta + f_i) = 0,</math><br>
-<math>(X_1 \tan \theta - f_i) - (Y_1 - f_i \tan \theta) \tan \phi = 0,</math>
+Mr. Hopkins *on the Mechanism of Glacial Motion.* 153
+
+$R$ is therefore a function of the two independent variables $\theta$ and $\phi$; and I shall now proceed to find the values of $\theta$ and $\phi$, which render $R$ a maximum or a minimum. Differentiating with respect to $\phi$, we have
+
+$$0=X\sin\phi-Y\cos\phi,$$
+
+which shows that for any assigned value of $\theta$, or position of the line of separation, the maximum value of $R$ will be that of the resultant of $X$ and $Y$, and the corresponding value of $\phi$, that of the angle which the direction of that resultant makes with the axis of $x$. Differentiating with respect to $\theta$, we have
+
+$$0=\frac{dX}{d\theta}\cos\phi+\frac{dY}{d\theta}\sin\phi.$$
+
+Substituting for $X$ and $Y$ in these two equations, we obtain
+
+$$(X_1\cos\theta+f_1\sin\theta)\sin\phi-(Y_1\sin\theta+f_1\cos\theta)\cos\phi=0,$$
+$$(X_1\sin\theta-f_1\cos\theta)\cos\phi-(Y_1\cos\theta-f_1\sin\theta)\sin\phi=0.$$
+
+Eliminating $\phi$, we have
+
+$$\begin{aligned}
+&(X_1\cos\theta+f_1\sin\theta)(X_1\sin\theta-f_1\cos\theta)\\
+&\quad-(Y_1\sin\theta+f_1\cos\theta)(Y_1\cos\theta-f_1\sin\theta)=0,
+\end{aligned}$$
+
+$$\therefore (X_1f_1+Y_1f_1)(\sin^2\theta-\cos^2\theta)+(X_1^2-Y_1^2)\sin\theta\cos\theta=0;$$
+
+$$\therefore \tan 2\theta=\frac{2f_1}{X_1-Y_1}.\quad .\quad .\quad .\quad .\quad .\tag{1.}$$
+
+Again, from the two preceding equations containing $\theta$ and $\phi$, we have
+
+$$(X_1+f_1\tan\theta)\tan\phi-(Y_1\tan\theta+f_1)=0,$$
+$$(X_1\tan\theta-f_1)-(Y_1-f_1\tan\theta)\tan\phi=0,$$
+
 or
-<math>X_1 \tan \phi - Y_1 \tan \theta + f_1 \tan \theta \tan \phi - f_1 = 0</math>
-<math>X_1 \tan \theta - Y_1 \tan \phi + f_1 \tan \theta \tan \phi - f_1 = 0.</math>
-<math>\theta</math> and <math>\phi</math> enter exactly in the same manner in these two equa-
-tions, and must therefore be equal. Hence
-<math display="block">\tan 2 \phi = \frac{2f_i}{X_i - Y_i} \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot \cdot</math>
-(2.)
-Equation (1.) shows that there are two positions of the line
-of separation through any proposed point, at right angles to
-each other, for one of which the resultant action between the
-particles on opposite sides of the line at the proposed point is
-a maximum, and for the other a minimum; and since φ deter-
-mines the direction of the resultant action, equation (2.) proves
-that direction to coincide with the normal to the line of sepa-
-ration, whenever that line is in a position for which the result-
-ant action is a maximum or minimum. These conclusions
-may also be arrived at by somewhat different though equiva-
-lent reasoning, as follows.
-Phil. Mag. S. 3. Vol. 26. No. 171. Feb. 1845.
-<math>\mathbf{M}</math>
+
+$$X_1\tan\phi-Y_1\tan\theta+f_1\tan\theta\tan\phi-f_1=0,$$
+$$X_1\tan\theta-Y_1\tan\phi+f_1\tan\theta\tan\phi-f_1=0.$$
+
+$\theta$ and $\phi$ enter exactly in the same manner in these two equations, and must therefore be equal. Hence
+
+$$\tan 2\phi=\frac{2f_1}{X_1-Y_1}.\quad .\quad .\quad .\quad .\quad .\quad .\quad .\tag{2.}$$
+
+Equation (1.) shows that there are two positions of the line of separation through any proposed point, at right angles to each other, for one of which the resultant action between the particles on opposite sides of the line at the proposed point is a maximum, and for the other a minimum; and since $\phi$ determines the direction of the resultant action, equation (2.) proves that direction to coincide with the normal to the line of separation, whenever that line is in a position for which the resultant action is a maximum or minimum. These conclusions may also be arrived at by somewhat different though equivalent reasoning, as follows.
+
+*Phil. Mag.* S. 3. Vol. 26. No. 171. *Feb.* 1845.  M
 
 ## PDF page 168
 
@@ -35422,41 +35397,114 @@ If then we observe that generally (10.)
 
 ## PDF page 577
 
-of Algebraic Equations of the Fifth Degree.
-561
-<math>f_{\pi}'</math> denoting what <math>f_{\pi}</math> becomes when <math>a_{i}</math> is changed into <math>a_{i2}</math>; we
-shall readily perceive that the six groups of equations on
-which, as we have seen, all the different expressions for P
-depend will be reducible to the three following groups,
-<math>i_1 = 0,</math> <math>i_1 = 0,</math> <math>i'_1 = 0,</math> <math>i'_1 = 0,</math> <math>i'_1 = 0,</math> <math>i'_1 = 0,</math> <math>i'_2 = 0,</math> <math>i'_3 = 0,</math> <math>i'_4 = 0,</math> (i.)
-<math>k_1 = 0, \ k_1 = 0, \ k_1 = 0, \ k'_1 = 0, \ k'_2 = 0, \ k'_3 = 0, \ k'_4 = 0, \ k'_4 = 0, \ k'_4 = 0, \ k'_5 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = 0, \ k'_6 = </math>
-<math display="block">\begin{array}{cccccccccccccccccccccccccccccccccccc</math>
-<math>\binom{25}{n}</math>, <math>\binom{35}{n}</math>, <math>\binom{45}{n}</math> may denote either the three inter-
-changes (25), (35), (45), or (34), (24), (23), the com-
-plementary interchanges relatively to i1, k1, l1. For greater
-uniformity the same index v has been retained throughout the
-groups; the expression for P being in every case unaffected
-in value by writing 2, 3, 4, 5 successively instead of v.
-28. But for our purpose it will not be necessary from each
-pair of these equations actually to find an expression for P in terms of <math>x_1, x_2, \dots x_5</math>. In effect, if we denote by <math>P_{f(a,b)}(c,d)</math>...
-that value of P which is derived from the pair of equations
-<math>f_{\alpha}(ab)(cd) \dots = 0, f_{\nu}(ab)(cd) \dots = 0;</math> the twelve values
-of which P is susceptible will be represented by
-<math display="block">
-\begin{array}{cccccccccccccccccccccccccccccccccccc</math>
-so that without proceeding any further we may perceive that the roots of the equation <math>P^{12} + B_1 P^{11} + ... = 0</math> must be such
-as to admit of being distributed into three groups which are
-related to each other in a very remarkable manner; the second
-pair of roots in each group being derivable from the first pair
-by merely introducing <math>a_{i}</math> instead of <math>a_{i}</math>. Indeed the groups
-themselves may all of them be derived from
-<math>P_f, P_{f(\beta s)_n}, P_{f'}, P_{f'(\beta s)_n},</math>
+*of Algebraic Equations of the Fifth Degree.*　　　　561
+
+$f'_\tau$ denoting what $f_\tau$ becomes when $a_1$ is changed into $a_2$; we shall readily perceive that the six groups of equations on which, as we have seen, all the different expressions for P depend will be reducible to the three following groups,
+
+$$
+\left.\begin{array}{r}
+i_1=0,\\
+i_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+i_1=0,\\
+i_\upsilon(\underset{..}{25})_n=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+i'_1=0,\\
+i'_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+i'_1=0,\\
+i'_\upsilon(\underset{..}{25})_n=0,
+\end{array}\right\}
+\tag{i.}
+$$
+
+$$
+\left.\begin{array}{r}
+k_1=0,\\
+k_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+k_1=0,\\
+k_\upsilon(\underset{..}{35})_n=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+k'_1=0,\\
+k'_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+k'_1=0,\\
+k'_\upsilon(\underset{..}{35})_n=0,
+\end{array}\right\}
+\tag{k.}
+$$
+
+$$
+\left.\begin{array}{r}
+l_1=0,\\
+l_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+l_1=0,\\
+l_\upsilon(\underset{..}{45})_n=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+l'_1=0,\\
+l'_\upsilon=0,
+\end{array}\right\}
+\quad
+\left.\begin{array}{r}
+l'_1=0,\\
+l'_\upsilon(\underset{..}{45})_n=0,
+\end{array}\right\}
+\tag{l.}
+$$
+
+$(\underset{..}{25})_n$, $(\underset{..}{35})_n$, $(\underset{..}{45})_n$ may denote either the three interchanges $(\underset{..}{25})$, $(\underset{..}{35})$, $(\underset{..}{45})$, or $(\underset{..}{34})$, $(\underset{..}{24})$, $(\underset{..}{23})$, the complementary interchanges relatively to $i_1$, $k_1$, $l_1$. For greater uniformity the same index $\upsilon$ has been retained throughout the groups; the expression for P being in every case unaffected in value by writing 2, 3, 4, 5 successively instead of $\upsilon$.
+
+28. But for our purpose it will not be necessary from each pair of these equations actually to find an expression for P in terms of $x_1,x_2,\ ..\ x_5$. In effect, if we denote by $\mathrm{P}_{f(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})\,..}$ that value of P which is derived from the pair of equations $f_\alpha(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..=0$, $f_\upsilon(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..=0$; the twelve values of which P is susceptible will be represented by
+
+$$
+\left.\begin{array}{llll}
+\mathrm{P}_i,&\mathrm{P}_{i(\underset{..}{25})_n},&
+\mathrm{P}_{i'},&\mathrm{P}_{i'(\underset{..}{25})_n},\\
+\mathrm{P}_k,&\mathrm{P}_{k(\underset{..}{35})_n},&
+\mathrm{P}_{k'},&\mathrm{P}_{k'(\underset{..}{35})_n},\\
+\mathrm{P}_l,&\mathrm{P}_{l(\underset{..}{45})_n},&
+\mathrm{P}_{l'},&\mathrm{P}_{l'(\underset{..}{45})_n}:
+\end{array}\right\}
+\ .\quad .\quad .
+\tag{m.}
+$$
+
+so that without proceeding any further we may perceive that the roots of the equation $\mathrm{P}^{12}+\mathrm{B}_1\mathrm{P}^{11}+..=0$ must be such as to admit of being distributed into three groups which are related to each other in a very remarkable manner; the second pair of roots in each group being derivable from the first pair by merely introducing $a_2$ instead of $a_1$. Indeed the groups themselves may all of them be derived from
+
+$$
+\mathrm{P}_f,\quad \mathrm{P}_{f(\underset{..}{\beta\varepsilon})_n},\quad
+\mathrm{P}_{f'},\quad \mathrm{P}_{f'(\underset{..}{\beta\varepsilon})_n},
+$$
+
 which will represent four roots of the equation for P.
-SECTION V.
+
+### SECTION V.
+
 29. At first view it might be imagined that, if
-<math display="block">V_{F} = P_{f} + P_{f(\beta \cdot i)_{n}} + P_{f'} + P_{f'(\beta \cdot i)_{n}},</math>
-Phil. Mag. S. 3. No. 176. Suppl. Vol. 26.
-2 P
+
+$$
+\mathrm{V}_{\mathrm{F}}=\mathrm{P}_f+\mathrm{P}_{f(\underset{..}{\beta\varepsilon})_n}+\mathrm{P}_{f'}+\mathrm{P}_{f'(\underset{..}{\beta\varepsilon})_n},
+$$
+
+*Phil. Mag.* S. 3. No. 176. *Suppl.* Vol. 26.　　　　　　　　 2 P
 
 ## PDF page 578
 
@@ -35629,43 +35677,71 @@ from which there will result
 
 ## PDF page 582
 
-Mr. G. B. Jerrard's Reflections on the Resolution
-566
-<math>x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = \dots + x_n = </math>
-<math display="block">s^{4n}x_{\beta} = \ldots + s^{(4+1)n}\Theta_n + \ldots,</math>
-<math>x_{y}^{3n}x_{y} = \dots + x^{(3+2)n}\Theta_{n} + \dots,</math>
-<math display="block">i^{2n}x_{\delta}=\cdots+i^{(2+3)n}\Theta_n+\cdots,</math>
-<math>x_s = \dots + x^{(1+4)n} \Theta_n + \dots</math>
-the successive coefficients of <math>\Theta_{n+h}</math> being <math>i^{5n}</math>, <math>i^{5n+h}</math>, <math>i^{5n+2h}</math>,
-<math>i^{5}n+3h</math>, <math>i^{5}n+4h</math>, or <math>(i^h)^0</math>, <math>(i^h)^1</math>, <math>(i^h)^2</math>, <math>(i^h)^3</math>, <math>(i^h)^4</math>.
-And if we reflect that the system (0.) will remain unaltered
-if, substituting <math>i^a\Theta_1</math>, <math>i^{2a}\Theta_2</math>, <math>i^{3a}\Theta_3</math>, <math>i^{4a}\Theta_4</math> instead of <math>\Theta_1</math>, <math>\Theta_2</math>,
-<math>\Theta_3</math>, <math>\Theta_4</math> respectively, we make suitable substitutions among <math>x_{\alpha}</math>,
-<math>x_{\beta}, x_{\gamma}, x_{\delta}, x_{i}</math>; and that <math>\Theta_{n}</math>, or <math>r_{4-n}v^{n}</math>, inust be such as to ad-
-mit of being equated either to <math>r_{4-n}^{\prime}(\rho t)^n</math> or to <math>r_{4-n}^{\prime\prime}(\rho^4 u)^n</math>; we
-shall have little difficulty in perceiving that
-<math display="block">\left\{ \Theta_{n}^{\ 5} - \frac{1}{5^{5}} (x_{\alpha} + i^{4n} x_{\beta} + i^{3n} x_{\gamma} + i^{2n} x_{\delta} + i^{n} x_{i})^{5} \right\} \times</math>
-<math display="block">
-\left\{ \Theta_{n}^{5} - \frac{1}{5^{5}} (x_{\alpha} + i^{n} x_{\beta} + i^{2n} x_{\gamma} + i^{3n} x_{\delta} + i^{4n} x_{i})^{5} \right\} \times 
-</math>
-34. We are thus permitted
-<math display="block">\Theta_{n}^{I_{5}} = \frac{1}{5^{5}} (x_{\alpha} + i^{4n}x_{\beta} + i^{3n}x_{\gamma} + i^{2n}x_{\delta} + i^{n}x_{\epsilon})^{5},</math>
-<math display="block">\Theta_{n}^{I_{5}} = \frac{1}{5^{5}} (x_{\alpha} + i^{n}x_{\beta} + i^{2n}x_{\gamma} + i^{3n}x_{\delta} + i^{4n}x_{\epsilon})^{5};</math>
-(t.)
-<math>\Theta_n^{1,5}</math>, <math>\Theta_n^{1,5}</math> being respectively equal to <math>r_{4-n}^{1}(\rho t)^n</math>, <math>r_{4-n}^{1}(\rho^4 u)^n</math>.
+566　Mr. G. B. Jerrard’s *Reflections on the Resolution*
+
+$$
+\begin{aligned}
+\iota^{5n}x_\alpha &= .. + \iota^{(5+0)n}\Theta_n + ..,\\
+\iota^{4n}x_\beta &= .. + \iota^{(4+1)n}\Theta_n + ..,\\
+\iota^{3n}x_\gamma &= .. + \iota^{(3+2)n}\Theta_n + ..,\\
+\iota^{2n}x_\delta &= .. + \iota^{(2+3)n}\Theta_n + ..,\\
+\iota^n x_\varepsilon &= .. + \iota^{(1+4)n}\Theta_n + ..;
+\end{aligned}
+$$
+
+the successive coefficients of $\Theta_{n+h}$ being $\iota^{5n}$, $\iota^{5n+h}$, $\iota^{5n+2h}$, $\iota^{5n+3h}$, $\iota^{5n+4h}$, or $(\iota^h)^0$, $(\iota^h)^1$, $(\iota^h)^2$, $(\iota^h)^3$, $(\iota^h)^4$.
+
+And if we reflect that the system $(\theta.)$ will remain unaltered if, substituting $\iota^a\Theta_1$, $\iota^{2a}\Theta_2$, $\iota^{3a}\Theta_3$, $\iota^{4a}\Theta_4$ instead of $\Theta_1$, $\Theta_2$, $\Theta_3$, $\Theta_4$ respectively, we make suitable substitutions among $x_\alpha$, $x_\beta$, $x_\gamma$, $x_\delta$, $x_\varepsilon$; and that $\Theta_n$, or $r_{4-n}v^n$, must be such as to admit of being equated either to $r'_{4-n}(\rho\,t)^n$ or to $r''_{4-n}(\rho^4\,u)^n$; we shall have little difficulty in perceiving that
+
+$$
+\left.
+\begin{aligned}
+\left\{\Theta_n^5-\frac{1}{5^5}(x_\alpha+\iota^{4n}x_\beta+\iota^{3n}x_\gamma+\iota^{2n}x_\delta+\iota^nx_\varepsilon)^5\right\}&\times\\
+\left\{\Theta_n^5-\frac{1}{5^5}(x_\alpha+\iota^nx_\beta+\iota^{2n}x_\gamma+\iota^{3n}x_\delta+\iota^{4n}x_\varepsilon)^5\right\}&=0.
+\end{aligned}
+\right\}
+\tag{s.}
+$$
+
+34. We are thus permitted to assume
+
+$$
+\left.
+\begin{aligned}
+\Theta'_n{}^5&=\frac{1}{5^5}(x_\alpha+\iota^{4n}x_\beta+\iota^{3n}x_\gamma+\iota^{2n}x_\delta+\iota^nx_\varepsilon)^5,\\
+\Theta''_n{}^5&=\frac{1}{5^5}(x_\alpha+\iota^nx_\beta+\iota^{2n}x_\gamma+\iota^{3n}x_\delta+\iota^{4n}x_\varepsilon)^5;
+\end{aligned}
+\right\}\ .\ .
+\tag{t.}
+$$
+
+$\Theta'_n{}^5$, $\Theta''_n{}^5$ being respectively equal to $r'_{4-n}(\rho\,t)^n$, $r''_{4-n}(\rho^4\,u)^n$.
+
 35. It follows therefore that
-<math>\Theta_{n}^{\prime b} = \Theta_{4n}^{\prime \prime a}</math>.
-(u.)
+
+$$
+\Theta'_n{}^5=\Theta''_{4n}{}^5.\quad .\quad .\quad .\quad .\quad .\quad .
+\tag{u.}
+$$
+
 Whence we deduce
-<math>\Theta', 5 = \Theta'', 5, \quad \Theta', 5 = \Theta'', 5,</math>
-<math>\Theta_4^{l,5} = \Theta_1^{l,5}, \quad \Theta_3^{l,5} = \Theta_3^{l,5};</math>
-observing that <math>\Theta^{5}_{5a+b} = \Theta_{b}^{5}</math>.
-SECTION VII.
-36. Let us now consider <math>\Theta_n</math> in relation to the different
-values of P. To indicate that the expression which may take
-the place of <math>\Theta_n</math> is a function of <math>P_{f(ab)(cd)}</math>., I annex to <math>\Theta_n</math>
-the index of P. Thus
-<math>\Theta_{n,f(ab)(cd)}</math>.
+
+$$
+\begin{aligned}
+\Theta'_1{}^5&=\Theta''_4{}^5,\quad &\Theta'_2{}^5&=\Theta''_3{}^5,\\
+\Theta'_4{}^5&=\Theta''_1{}^5,\quad &\Theta'_3{}^5&=\Theta''_2{}^5;
+\end{aligned}
+$$
+
+observing that $\Theta_{5a+b}^5=\Theta_b^5$.
+
+### SECTION VII.
+
+36. Let us now consider $\Theta_n$ in relation to the different values of P. To indicate that the expression which may take the place of $\Theta_n$ is a function of $\mathrm{P}_{f(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..}$, I annex to $\Theta_n$ the index of P. Thus
+
+$$
+\Theta_{n,f(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..}
+$$
 
 ## PDF page 583
 
@@ -35710,51 +35786,92 @@ ducing certain relations among <math>x_1, x_2, \dots x_5^*</math>); but that it 
 
 ## PDF page 584
 
-Mr. G. B. Jerrard's Reflections on the Resolution
-568
-apply to <math>\Theta'_{n,f}</math>. On the contrary, <math>(v_2)</math> and <math>(v_3)</math> will be clearly
-applicable to <math>\Theta''_{n,f}</math>, and not to <math>\Theta'_{n,f}</math>.
-If we take <math>\zeta_1 = \zeta_2 = 0</math>, we shall have
-<math display="block">\Theta'_{n,f} = \frac{1}{5} (x_{\alpha} + i^{4n} x_{\beta} + i^{3n} x_{\gamma} + i^{2n} x_{\delta} + i^{n} x_{\epsilon}),</math>
-<math display="block">\Theta''_{n,f} = \frac{1}{5} (x_{\alpha} + i^{n} x_{\beta} + i^{2n} x_{\gamma} + i^{3n} x_{\delta} + i^{4n} x_{\epsilon}),</math>
-(x.)
-But having decided upon thus fixing the meanings of <math>\Theta'_{n,f}</math>
-and <math>\Theta''_{n,f}</math>, we must be careful, in evolving particular forms
-either of <math>\Theta_{n,f(ab)}</math> (cd)... or of <math>(\Theta_{n,f})</math> (ab) (cd)..., to attend
-to the equations (x.) as well as to (v.) or (w.).
+568 Mr. G. B. Jerrard’s *Reflections on the Resolution*
+
+apply to $\Theta'_{n,f}$. On the contrary, $(\mathrm{v}_2.)$ and $(\mathrm{v}_3.)$ will be clearly applicable to $\Theta''_{n,f}$, and not to $\Theta'_{n,f}$.
+
+If we take $\zeta_1=\zeta_2=0$, we shall have
+
+$$
+\left.
+\begin{aligned}
+\Theta'_{n,f}&=\frac{1}{5}(x_\alpha+\iota^{4n}x_\beta+\iota^{3n}x_\gamma+\iota^{2n}x_\delta+\iota^n x_\varepsilon),\\[6pt]
+\Theta''_{n,f}&=\frac{1}{5}(x_\alpha+\iota^n x_\beta+\iota^{2n}x_\gamma+\iota^{3n}x_\delta+\iota^{4n}x_\varepsilon),
+\end{aligned}
+\right\}.
+\tag{x.}
+$$
+
+But having decided upon thus fixing the meanings of $\Theta'_{n,f}$ and $\Theta''_{n,f}$, we must be careful, in evolving particular forms either of $\Theta_{n,f(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..}$ or of $(\Theta_{n,f})(\underset{..}{\mathrm{ab}})(\underset{..}{\mathrm{cd}})..$, to attend to the equations (x.) as well as to (v.) or (w.).
+
 There may also subsist
-<math display="block">
-\Theta'_{n,f(\beta,\epsilon)} = (\Theta''_{n,f}) (\gamma \delta), 
-\Theta''_{n,f(\beta,\epsilon)} = (\Theta''_{n,f}) (\beta \delta), 
-\vdots
-</math>
-<math display="block">
-\bullet ''_{n,f(\beta,\epsilon)} = (\bullet \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ \circ </math>
-(y.)
+
+$$
+\left.
+\begin{aligned}
+\Theta'_{n,f(\underset{..}{\beta\varepsilon})}&=(\Theta''_{n,f})(\underset{..}{\gamma\delta}),\\
+\Theta''_{n,f(\underset{..}{\beta\varepsilon})}&=(\Theta''_{n,f})(\underset{..}{\beta\varepsilon}),
+\end{aligned}
+\right\}.\quad .\quad .\quad .\quad .
+\tag{y.}
+$$
+
 and
-<math display="block">
-\Theta'_{n,f(\alpha\beta)} = (\Theta''_{n,f}) (\gamma \varepsilon), 
-\Theta''_{n,f(\alpha\beta)} = (\Theta''_{n,f}) (\alpha\beta), 
-</math>
-(z.)
-<math>\Theta_{n,f(\beta,\epsilon)}</math> being equal to <math>\Theta_{n,f(\gamma,\delta)}</math>, and <math>\Theta_{n,f(\alpha,\beta)}</math> to <math>\Theta_{n,f(\gamma,\epsilon)}</math>.
-SECTION VIII.
+
+$$
+\left.
+\begin{aligned}
+\Theta'_{n,f(\underset{..}{\alpha\beta})}&=(\Theta''_{n,f})(\underset{..}{\gamma\varepsilon}),\\
+\Theta''_{n,f(\underset{..}{\alpha\beta})}&=(\Theta''_{n,f})(\underset{..}{\alpha\beta}),
+\end{aligned}
+\right\}.\quad .\quad .\quad .\quad .
+\tag{z.}
+$$
+
+$\Theta_{n,f(\underset{..}{\beta\varepsilon})}$ being equal to $\Theta_{n,f(\underset{..}{\gamma\delta})}$, and $\Theta_{n,f(\underset{..}{\alpha\beta})}$ to $\Theta_{n,f(\underset{..}{\gamma\varepsilon})}$.
+
+## Section VIII.
+
 39. Again, if we examine the equation
-<math display="block">\Theta_n\left(\beta,\varepsilon\right) = \frac{1}{5} \left(x_\alpha + \iota^n x_\beta + \iota^{3n} x_\gamma + \iota^{2n} x_\delta + \iota^{4n} x_\epsilon\right),</math>
-on designating, for the moment, <math>\Theta_n\left(\beta,\varepsilon\right)</math> by <math>I_n</math>, we shall per-
-ceive that
-<math>I_0 + I_1 + I_2 + I_3 + I_4 = x_\alpha = \Theta_0 + \Theta_1 + \Theta_2 + \Theta_3 + \Theta_4</math>
-<math display="block">I_0 + \iota^4 I_1 + \iota^3 I_2 + \iota^2 I_3 + \iota I_4 = x_\beta = \Theta_0 + \iota \Theta_1 + \iota^2 \Theta_2 + \iota^3 \Theta_3 + \iota^4 \Theta_4,</math>
-<math display="block">{\rm I}_0 + {\it i}^2 {\rm I}_1 + {\it i}^4 {\rm I}_2 + {\it i} {\rm I}_3 + {\it i}^3 {\rm I}_4 = x_{\gamma} = \Theta_0 + {\it i}^2 \Theta_1 + {\it i}^4 \Theta_2 + {\it i} \Theta_3 + {\it i}^3 \Theta_4,</math>
-<math display="block">I_0 + i^3 I_1 + i I_2 + i^4 I_3 + i^2 I_4 = x_5 = \Theta_0 + i^3 \Theta_1 + i \Theta_2 + i^4 \Theta_3 + i^2 \Theta_4,</math>
-<math display="block">I_0 + \iota I_1 + \iota^2 I_2 + \iota^3 I_3 + \iota^4 I_4 = x_{\iota} = \Theta_0 + \iota^4 \Theta_1 + \iota^3 \Theta_2 + \iota^2 \Theta_3 + \iota \Theta_4;</math>
+
+$$
+\Theta_n(\underset{..}{\beta\varepsilon})=\frac{1}{5}(x_\alpha+\iota^n x_\beta+\iota^{3n}x_\gamma+\iota^{2n}x_\delta+\iota^{4n}x_\varepsilon),
+$$
+
+on designating, for the moment, $\Theta_n(\underset{..}{\beta\varepsilon})$ by $\mathrm{I}_n$, we shall perceive that
+
+$$
+\begin{aligned}
+\mathrm{I}_0+\mathrm{I}_1+\mathrm{I}_2+\mathrm{I}_3+\mathrm{I}_4&=x_\alpha=\Theta_0+\Theta_1+\Theta_2+\Theta_3+\Theta_4,\\
+\mathrm{I}_0+\iota^4\mathrm{I}_1+\iota^3\mathrm{I}_2+\iota^2\mathrm{I}_3+\iota\mathrm{I}_4&=x_\beta=\Theta_0+\Theta_1+\iota^2\Theta_2+\iota^3\Theta_3+\iota^4\Theta_4,\\
+\mathrm{I}_0+\iota^2\mathrm{I}_1+\iota^4\mathrm{I}_2+\iota\mathrm{I}_3+\iota^3\mathrm{I}_4&=x_\gamma=\Theta_0+\iota^2\Theta_1+\iota^4\Theta_2+\iota\Theta_3+\iota^3\Theta_4,\\
+\mathrm{I}_0+\iota^3\mathrm{I}_1+\iota\mathrm{I}_2+\iota^4\mathrm{I}_3+\iota^2\mathrm{I}_4&=x_\delta=\Theta_0+\iota^3\Theta_1+\iota\Theta_2+\iota^4\Theta_3+\iota^2\Theta_4,\\
+\mathrm{I}_0+\iota\mathrm{I}_1+\iota^2\mathrm{I}_2+\iota^3\mathrm{I}_3+\iota^4\mathrm{I}_4&=x_\varepsilon=\Theta_0+\iota^4\Theta_1+\iota^3\Theta_2+\iota^2\Theta_3+\iota\Theta_4;
+\end{aligned}
+$$
+
 from which will result
-<math display="block">5\Theta_n = (3 + \iota^{2n} + \iota^{3n}) I_n + \{1 + 2(\iota^{2n} + \iota^{3n})\} I_{2n}</math>
-<math>+\{1+2(i^n+i^{4n})\}I_{3n}+(3+i^n+i^{4n})I_{4n};</math>
+
+$$
+\begin{aligned}
+5\Theta_n={}&(3+\iota^{2n}+\iota^{3n})\mathrm{I}_n+\{1+2(\iota^{2n}+\iota^{3n})\}\mathrm{I}_{2n}\\
+&+\{1+2(\iota^n+\iota^{4n})\}\mathrm{I}_{3n}+(3+\iota^n+\iota^{4n})\mathrm{I}_{4n};
+\end{aligned}
+$$
+
 which connects one system with the other.
+
 Hence if we denote
-<math>3 + i^2 + i^3</math>, <math>1 + 2(i^2 + i^3)</math>, <math>1 + 2(i + i^4)</math>, <math>3 + i + i^4</math>, <math>a</math>, <math>c</math>, <math>d</math>,
-by <math>a</math>,
+
+$$
+\begin{array}{cccc}
+3+\iota^2+\iota^3,&1+2(\iota^2+\iota^3),&1+2(\iota+\iota^4),&3+\iota+\iota^4,\\
+a,&b,&c,&d,
+\end{array}
+$$
+
+by
+
 respectively, we shall have
 
 ## PDF page 585
