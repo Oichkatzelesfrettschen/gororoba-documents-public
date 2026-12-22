@@ -2,13 +2,15 @@ Source: https://eisenbud.github.io/papers/pdfs/2024-001.pdf
 PDF sha256: 6666098048874c50263f0faf7f4612399f789ee2f5079cc6cba1b6d4c3148c6a
 License: CC-BY-SA-4.0
 Language: eng
-Fidelity: machine (failed: text-layer, display-math, repetition)
+Fidelity: machine (failed: text-layer, display-math)
 
 # Transcription of eisenbud_2024_hyperelliptic_curves_ulrich_sheaves_complete_intersection_two_quadrics.pdf
 
 Transcription of `eisenbud_2024_hyperelliptic_curves_ulrich_sheaves_complete_intersection_two_quadrics.pdf` in this directory, 25 pages; each `## PDF page` heading marks a page of the PDF.
 
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
+
+Second engine: Codex gpt-6.3-astra medium read page 14, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
 
@@ -600,37 +602,51 @@ of free graded R-modules. This is an exact complex because both  $M_i = \ker(F_{
 
 ## PDF page 14
 
-*Example* 5.1. In case of a hypersurface ring R = P/(f) the Tate resolutions are the double infinite periodic complexes
+**14**　　　　　　　　　　　　　　　　　　　　　　　　　**D. Eisenbud and F.-O. Schreyer**
 
-$$\cdots \stackrel{\overline{\phi}}{\longleftarrow} R^n \stackrel{\overline{\psi}}{\longleftarrow} R^n \stackrel{\overline{\phi}}{\longleftarrow} R^n \stackrel{\overline{\psi}}{\longleftarrow} \cdots$$
+---
 
-obtained from matrix factorizations  $(\phi, \psi)$  of f, cf. [Eis80].
+*Example 5.1.* In case of a hypersurface ring $R=P/(f)$ the Tate resolutions are the double infinite periodic complexes
 
-Remark 5.2. Auslander and Buchweitz [AB89] used Tate resolutions to define the MCM approximation of M for arbitrary Cohen-Macaulay rings. When R is Gorenstein, as in our case, we set  $M^{\text{es}} = \operatorname{coker} \left( G_1^* \to G_0^* \right)$ , the essential MCM approximation, so that  $M^{\text{es}}$  is an MCM over R. By [AB89] there is an induced map  $M^{\text{es}} \to M$  and the modules M and  $M^{\text{es}}$  have free resolutions that differ in only finitely many terms: If  $R^n \to M$  is a map from a graded free  $P_X$  module such that
+$$
+\cdots \xleftarrow{\overline{\phi}} R^n \xleftarrow{\overline{\psi}} R^n \xleftarrow{\overline{\phi}} R^n \xleftarrow{\overline{\psi}} \cdots
+$$
 
-$$0 \longleftarrow M \longleftarrow M^{\text{es}} \oplus R^n$$
+obtained from matrix factorizations $(\phi,\psi)$ of $f$, *cf.* [Eis80].
 
-is a surjection, then the kernel of this homomorphism has a finite free resolution of length codepth M-1. Auslander–Buchweitz define this homomorphism to be the MCM approximation of M if n is taken to be minimal.
+*Remark 5.2.* Auslander and Buchweitz [AB89] used Tate resolutions to define the MCM approximation of $M$ for arbitrary Cohen–Macaulay rings. When $R$ is Gorenstein, as in our case, we set $M^{\mathrm{es}}=\operatorname{coker}(G_1^*\to G_0^*)$, the *essential MCM approximation*, so that $M^{\mathrm{es}}$ is an MCM over $R$. By [AB89] there is an induced map $M^{\mathrm{es}}\to M$ and the modules $M$ and $M^{\mathrm{es}}$ have free resolutions that differ in only finitely many terms: If $R^n\to M$ is a map from a graded free $P_X$ module such that
 
-**Proposition 5.3.** Let  $P_X = P/(q_1, ..., q_c)$  be the homogeneous coordinate ring of a complete intersection of quadrics. Let M be a  $P_X$ -module which has a linear resolution as a P-module. Then  $\operatorname{Ext}_{P_X}(M,k)$  is a  $C = \operatorname{Ext}_{P_X}(k,k)$ -module which is free as a  $k[t_1, ..., t_c]$ -module. If moreover M is a Cohen-Macaulay  $P_X$ -module of codimension  $\ell$  then the Tate resolution of M has the form
+$$
+0\longleftarrow M\longleftarrow M^{\mathrm{es}}\oplus R^n
+$$
 
-$$\cdots \longleftarrow P_X^{b_{-2}}(3) \longleftarrow P_X^{b_{-1}}(2) \longleftarrow P_X^{b_0}(1) \longleftarrow \cdots \longleftarrow P_X^{b_\ell}(-\ell+2) \longleftarrow 0$$
+is a surjection, then the kernel of this homomorphism has a finite free resolution of length $\operatorname{codepth} M-1$. Auslander–Buchweitz define this homomorphism to be the MCM approximation of $M$ if $n$ is taken to be minimal.
 
-$$\downarrow \phi_0 \qquad \qquad \phi_1 \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi_\ell \qquad \qquad \phi$$
+**Proposition 5.3.** *Let $P_X=P/(q_1,\ldots,q_c)$ be the homogeneous coordinate ring of a complete intersection of quadrics. Let $M$ be a $P_X$-module which has a linear resolution as a $P$-module. Then $\operatorname{Ext}_{P_X}(M,k)$ is a $\mathrm{C}=\operatorname{Ext}_{P_X}(k,k)$-module which is free as a $k[t_1,\ldots,t_c]$-module. If moreover $M$ is a Cohen–Macaulay $P_X$-module of codimension $\ell$ then the Tate resolution of $M$ has the form*
 
-with  $b_{\ell-i} = a_i$  with an overlap of length  $\ell$ . The bottom row, which is a quotient complex, is the Eisenbud-Shamash resolution of M as a  $P_X$ -module, and the top row, a subcomplex, is its  $P_X$  dual.
+$$
+\begin{array}{ccccccccccccc}
+\cdots & \longleftarrow & P_X^{b_{-2}}(3) & \longleftarrow & P_X^{b_{-1}}(2) & \longleftarrow & P_X^{b_0}(1) & \longleftarrow & \cdots & \longleftarrow & P_X^{b_\ell}(-\ell+2) & \longleftarrow & 0 \\
+& & & & \scriptstyle{\phi_0}\big\uparrow & & \scriptstyle{\phi_1}\big\uparrow & & & & \scriptstyle{\phi_\ell}\big\uparrow & & \\
+& & 0 & \longleftarrow & P_X^{a_0} & \longleftarrow & P_X^{a_1}(-1) & \longleftarrow & \cdots & \longleftarrow & P_X^{a_\ell}(-\ell) & \longleftarrow & \cdots
+\end{array}
+$$
 
-*Proof.* As in the special case explained in the proof of Proposition 4.4, the Eisenbud–Shamash graded free resolution of M as a  $P_X$  module [Eis80, Theorem 7.2] can be constructed from a series of higher homotopies on a graded P-free resolution F of M. Because the  $q_i$  have degree 2, all the higher homotopies are linear maps, so the construction yields a minimal linear resolution of M whose underlying graded free module is a divided power algebra over  $P_X$  on C generators tensored with the underlying module of F, and this implies that  $\operatorname{Ext}_{P_X}(M,k)$  is a free module over the dual algebra,  $k[t_1,\ldots,t_C]$ .
+*with $b_{\ell-i}=a_i$ with an overlap of length $\ell$. The bottom row, which is a quotient complex, is the Eisenbud–Shamash resolution of $M$ as a $P_X$-module, and the top row, a subcomplex, is its $P_X$ dual.*
 
-If M is Cohen-Macaulay of codimension  $\ell$  then the  $(\ell+1)^{\text{th}}$  syzygy of M is a maximal Cohen-Macaulay module, and by [ES21] the Tate resolution of M has the given form.
+*Proof.* As in the special case explained in the proof of Proposition 4.4, the Eisenbud–Shamash graded free resolution of $M$ as a $P_X$ module [Eis80, Theorem 7.2] can be constructed from a series of higher homotopies on a graded $P$-free resolution $F$ of $M$. Because the $q_i$ have degree 2, all the higher homotopies are linear maps, so the construction yields a minimal linear resolution of $M$ whose underlying graded free module is a divided power algebra over $P_X$ on $c$ generators tensored with the underlying module of $F$, and this implies that $\operatorname{Ext}_{P_X}(M,k)$ is a free module over the dual algebra, $k[t_1,\ldots,t_c]$.
+
+If $M$ is Cohen–Macaulay of codimension $\ell$ then the $(\ell+1)^{\mathrm{th}}$ syzygy of $M$ is a maximal Cohen–Macaulay module, and by [ES21] the Tate resolution of $M$ has the given form. $\square$
 
 In [ES21] there is an explicit description of all maps in the Tate resolution in case of a nested pair of complete intersections such as the following.
 
-*Example* 5.4. Consider the coordinate ring  $P_U$  of a g-dimensional isotropic subspace U in the complete intersection X of two quadrics as a  $P_X$ -module. The Tate resolution  $\mathbb{T}(P_U)$  has an overlap of length  $\ell = \operatorname{codim}_X \mathbb{P}(U^*) = 2g - 1 - (g - 1) = g$ . In case g = 3 it has Betti table
+*Example 5.4.* Consider the coordinate ring $P_U$ of a $g$-dimensional isotropic subspace $U$ in the complete intersection $X$ of two quadrics as a $P_X$-module. The Tate resolution $\mathbb{T}(P_U)$ has an overlap of length $\ell=\operatorname{codim}_X\mathbb{P}(U^*)=2g-1-(g-1)=g$. In case $g=3$ it has Betti table
 
-$$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
+| $\cdots$ | $28$ | $20$ | $12$ | $5$ | $1$ | | | | |
+|---|---|---|---|---|---|---|---|---|---|
+| | | | $1$ | $5$ | $12$ | $20$ | $28$ | $36$ | $\cdots$ |
 
-The vertical maps in the display of  $\mathbb{T}(P_U)$  are northwest diagonal maps in the Betti table, which are represented by matrices of quadratic forms. For example the map  $\phi_0$  as in Proposition 5.3 is given by a
+The vertical maps in the display of $\mathbb{T}(P_U)$ are northwest diagonal maps in the Betti table, which are represented by matrices of quadratic forms. For example the map $\phi_0$ as in Proposition 5.3 is given by a
 
 ## PDF page 15
 
