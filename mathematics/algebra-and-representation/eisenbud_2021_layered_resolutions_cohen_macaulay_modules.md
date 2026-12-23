@@ -542,7 +542,7 @@ $$r(\mathbf{f}, N) := \max_{2 \le i \le c} \operatorname{reg}_{\mathcal{R}(i)} \
 
 **Theorem 8.1.** Let N be a finitely generated Cohen–Macaulay S-module of codimension c that has finite projective dimension as an S-module, and let  $\mathbf{f} = f_1, \ldots, f_c$  be a regular sequence in the annihilator of N. Suppose that the sequence of CI operators  $\chi_c, \chi_{c-1}, \ldots, \chi_1$  on  $\operatorname{Ext}_R(N, k)$  corresponding to  $\mathbf{f}$  is quasi-regular. If
 
-$$n \ge 3 + \max\{c - 2, r(\mathbf{f}, N)\},\$$
+$$n \ge 3 + \max\{c - 2, r(\mathbf{f}, N)\},$$
 
 and M is the n-th syzygy of N over R, then the layered resolutions of M with respect to  $\mathbf{f}$ , both over S and over R, are minimal.
 

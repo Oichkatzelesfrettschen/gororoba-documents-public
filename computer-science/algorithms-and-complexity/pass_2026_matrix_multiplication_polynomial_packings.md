@@ -452,7 +452,7 @@ We first show a simple counting fact providing a lower bound on how many product
 
 Claim 3.3 (Counting words by type). Let f, g ≥ 0 and d ≥ 1 be integers, with m = f + g ≥ 1, and put
 
-$$\mathcal{P} = \{\mathsf{F}_1, \dots, \mathsf{F}_f, \mathsf{M}_1, \dots, \mathsf{M}_g\},\$$
+$$\mathcal{P} = \{\mathsf{F}_1, \dots, \mathsf{F}_f, \mathsf{M}_1, \dots, \mathsf{M}_g\},$$
   
 $$\mathcal{D} = \{\mathsf{F}_1, \dots, \mathsf{F}_g, \mathsf{M}_1, \dots, \mathsf{M}_f\}.$$
 
