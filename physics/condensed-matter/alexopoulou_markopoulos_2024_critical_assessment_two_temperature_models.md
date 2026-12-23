@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1007/s11831-023-09974-1
 PDF sha256: ecdb7e244ab8e1c174e164a8b652b2dad3c88e4d1a509149efc5bbcfe4c77139
 License: CC-BY-4.0
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of alexopoulou_markopoulos_2024_critical_assessment_two_temperature_models.pdf
 
