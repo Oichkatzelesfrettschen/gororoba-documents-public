@@ -732,14 +732,14 @@ $$\mathbb{F}^{a+b+c+d-1} = V_1 \oplus V_2 \oplus V_3$$
 
 where
 
-$$V_1 = \text{span}\{e_1, \dots, e_b\},\$$
+$$V_1 = \text{span}\{e_1, \dots, e_b\},$$
   
  $V_2 = \text{span}\{e_{b+1}, \dots, e_{a+b+c-1}\},\$   
  $V_3 = \text{span}\{e_{a+b+c}, \dots, e_{a+b+c+d-1}\},\$ 
 
 and
 
-$$W_1 = \text{span}\{e_1, \dots, e_{a+b-1}\},\$$
+$$W_1 = \text{span}\{e_1, \dots, e_{a+b-1}\},$$
 
 ## PDF page 17
 
