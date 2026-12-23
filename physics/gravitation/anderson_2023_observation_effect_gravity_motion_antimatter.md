@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1038/s41586-023-06527-1
 PDF sha256: 3c0ec9dc338d656f1b453312b2b68c41652e0a45b58bf234be81da85c593b27e
 License: CC-BY-4.0
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of anderson_2023_observation_effect_gravity_motion_antimatter.pdf
 

@@ -1,6 +1,8 @@
 Source: https://doi.org/10.21203/rs.3.rs-7562653/v1
 PDF sha256: 50081a31b61da5dd00c3e398b8d281e0184a480897fcaa92dc6926600e2d46e8
 License: CC-BY-4.0
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of alexopoulou_markopoulos_2025_heat_transfer_hydrodynamic_electromagnetic_simulation_laser_driven_acceleration.pdf
 
