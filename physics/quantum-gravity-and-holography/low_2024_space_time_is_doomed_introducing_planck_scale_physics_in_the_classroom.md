@@ -1,5 +1,5 @@
 Source: see manifest row of the PDF
-PDF sha256: 748fff26a036ec1b1312dfa8d86a11b27c8b1aaa69f4933ae4debc9d108b4f95
+PDF sha256: 0e0ca60bec314e21658a62ae22058b77102ea6f5cae42f4f40ec6a522910641a
 License: https://creativecommons.org/licenses/by/4.0/
 Language: eng
 Fidelity: machine-gated
@@ -37,7 +37,7 @@ principle
 Abdel Nasser Tawfik and Abdel Magied
 Diab
 
-This content was downloaded from IP address 71.84.237.76 on 25/03/2025 at 06:03
+This content was downloaded from IP address  on 25/03/2025 at 06:03
 
 ## PDF page 2
 

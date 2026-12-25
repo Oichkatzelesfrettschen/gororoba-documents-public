@@ -1,5 +1,5 @@
 Source: see manifest row of the PDF
-PDF sha256: 0fe6c371a3d739cc6771b2c87d77ed966aa08eb55e3904a3ab61cdc7dc92080f
+PDF sha256: c1bff93e0073929def68f0b7807dd60f232b8c48cab8fe91363bd8ea437fa3bb
 License: public domain (PNAS vol. 7, published in the United States in 1921)
 Language: eng
 Fidelity: machine-gated
@@ -26,7 +26,7 @@ DEPARTMENT OF MATHEMATICS, UNIVERSITY OF CHICAGO
 Read before the Academy, April 26, 1921
 1. The discovery of quaternions by W. R. Hamilton in 1843 has led
 to an extensive theory of linear algebras (or closed systems of hyper-
-26, 2026 from IP address 71.84.237.76.
+26, 2026 from IP address .
 complex numbers) in which the quaternion algebra plays an important
 rôle. Frobenius proved that the only real linear associative algebras
 in which a product is zero only when one factor is zero are the real number
@@ -38,7 +38,7 @@ of rulings on the quadric surface <math>x_1^2 + x_2^2 + x_4^2 + x_4^2 = 0</math>
 The object of the present note is to derive the algebra of quaternions
 and its direct generalizations without assuming the associative or com-
 mutative law. I shall obtain this interesting result by two distinct
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 methods.
 2. The term field will be employed here to designate any set of ordinary
 complex numbers which is closed under addition, subtraction, multipli-
@@ -74,7 +74,7 @@ in F. If <math>e^2 + 2ae + b = 0</math>, <math>(e + a)^2 = a^2 - b</math>, so th
 the units to be 1, <math>E_2, \ldots, E_n</math>, where <math>E_i^2 = s_{ii}</math>, a number of <math>F</math>. For <math>i</math> and
 j distinct and >1, <math>E_i = E_j</math> satisfies a quadratic, so that <math>(E_i = E_j)^2 =</math>
 <math>s_{ii} + s_{jj} = (E_i E_j + E_j E_i)</math> is a linear function of <math>E_i = E_j</math>. Thus <math>E_i E_j + E_j</math>
-26, 2026 from IP address 71.84.237.76.
+26, 2026 from IP address .
 <math>E_i E_i</math> is a linear function of <math>E_i + E_j</math> and of <math>E_i - E_j</math>, and hence is a number
 <math display="block">2s_{ij} = 2s_{ji} \text{ of } F.</math>
 Let <math>u_2, \ldots, u_n</math> be arbitrary numbers of <math>F</math> and write <math>U = \sum u_k E_k</math>.
@@ -84,7 +84,7 @@ Then
 It is a standard theorem that Q can be reduced to <math>\sum c_i v_i^2</math> by a linear trans-
 formation <math>u_k = \sum a_{kl}v_l</math> with coefficients in F and of determinant <math>\pm 0</math>.
 Write
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 <math display="block">e_l = \sum a_{kl} E_k</math>
 <math display="block">(l=2,\ldots,n).</math>
 <math>k.l = 2</math>
@@ -117,7 +117,7 @@ also that each <math>c_i \neq 0</math> in (3).
 5. By (2) the coördinates of <math>X = x\xi</math> are <math>X_k = \sum x_i \xi_j \gamma_{ijk}</math>. Since <math>e_i^2 = c_i</math>,
 we have <math>\gamma_{ii1} = c_i</math>, <math>\gamma_{iik} = 0</math> <math>(i>1, k>1)</math>. Hence
 <math display="block">X_1 = x_1 \xi_1 + \sum_{i=2} x_i \xi_i c_i + \sum_{i,j=2} x_i \xi_j \gamma_{ij1},</math>
-26, 2026 from IP address 71.84.237.76
+26, 2026 from IP address 
 <math display="block">, X_k = x_1 \xi_k + x_k \xi_1 + \sum x_i \xi_j \gamma_{ijk}.</math>
 (5)
 <math>i,j=2</math>
@@ -127,7 +127,7 @@ infinitesimal transformation by taking <math>\xi_1 = 1</math>, <math>\xi_j = \de
 <math display="block">\delta x_1 = X_1 - x_1 = \left\{ c_j x_j + \sum_{i=2} \gamma_{ij1} x_i \right\} \delta t, \delta x_j = \left\{ x_1 + \sum_{i=2} \gamma_{ijj} x_i \right\} \delta t,</math>
 <math>i = 2</math>
 <math>i \neq j</math>
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 <math display="block">\delta x_k = \left\{ \sum_{\substack{i=2\\i\neq j}} \gamma_{ijk} x_i \right\} \delta t</math>
 <math>(k \pm 1, j).</math>
 (6)
@@ -165,7 +165,7 @@ transformations (11). The conditions are seen to be
 the first two of which reduce to the third by means of the last three equa-
 To these last can be reduced all the conditions <math>(8)</math> by means of <math>(10)</math>.
 tions.
-26, 2026 from IP address 71.84.237.76.
+26, 2026 from IP address .
 Applying the transformation of variables which multiplies <math>x_4</math>, <math>\xi_4</math>, <math>X_4</math>
 by <math>\gamma_{234}</math>, and leaves the remaining <math>x_i</math>, <math>\xi_i</math>, <math>X_i</math> unaltered, we get
 <math display="block">\begin{cases} X_1 = x_1 \xi_1 + c_2 x_2 \xi_2 + c_3 x_3 \xi_3 - c_2 c_3 x_4 \xi_4, & X_2 = x_1 \xi_2 + x_2 \xi_1 - c_3 x_3 \xi_4 + c_3 x_4 \xi_3, \\ X_3 = x_1 \xi_3 + x_3 \xi_1 + c_2 x_2 \xi_4 - c_2 x_4 \xi_2, & X_4 = x_1 \xi_4 + x_4 \xi_1 + x_2 \xi_3 - x_3 \xi_2. </math>
@@ -176,7 +176,7 @@ Then <math>x\xi = X</math> gives the following multiplication table for the unit
 <math display="block">\begin{cases} e_2^2 = c_2, e_3^2 = c_3, e_4^2 = -c_2c_3, e_2e_3 = e_4, e_3e_2 = -e_4, \\ e_2e_4 = c_2e_3, e_4e_2 = -c_2e_3, e_3e_4 = -c_3e_2, e_4e_3 = c_3e_2. \end{cases}</math>
 (12)
 This algebra is associative and is the direct generalization of quaternions
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 to a general field F which the writer obtained elsewhere from assump-
 tions including associativity. The four-rowed determinants of the general
 number x of this algebra equals <math>\sigma^2(x)</math>. The case <math>c_2 = c_3 = -1</math> gives the
@@ -214,7 +214,7 @@ When a homogeneous polynomial <math>\sigma(x_1, \ldots, x_n)</math> of any degre
 property (4) of possessing a theorem of multiplication, the writer8 has
 proved that we may apply a linear transformation on <math>x_1, \ldots, x_n</math> which
 leave <math>\sigma(x)</math> unaltered and one on <math>\xi_1, \ldots, \xi_n</math> which leaves <math>\sigma(\xi)</math> unaltered
-26, 2026 from IP address 71.84.237.76.
+26, 2026 from IP address .
 such that the new algebra has the principal unit <math>e_1</math>, so that <math>\gamma_{1jk}</math> and <math>\gamma_{j1k}</math>
 are both 0 if <math>j \neq k</math>, and both unity if <math>j = k</math>.
 Hence <math>M = x_1 M_1 + \ldots + x_n M_n</math>, where <math>\gamma_{ijk}</math> is the element in the
@@ -222,7 +222,7 @@ kth row and jth column of <math>M_i</math>, whence <math>M_i = I</math>. Thus (1
 <math>M'_{i} = -M_{i}, M'_{i}M_{i} = 1, M'_{i}M_{j} + M'_{j}M_{i} = 0 \quad (i > 1, j > 1, j \neq i).</math> (16)
 In view of the values of <math>\gamma_{jik}</math>, and <math>M_i^1 = -M_i</math>, we have, when <math>n = 4</math>,
 <math display="block">M_{2} = \begin{pmatrix} 0 & -1 & 0 & 0 \\ 1 & 0 - \gamma_{223} - \gamma_{224} \\ 0 & \gamma_{223} & 0 & -\gamma_{234} \end{pmatrix}, \qquad M_{3} = \begin{pmatrix} 0 & 0 & -1 & 0 \\ 0 & 0 - \gamma_{323} - \gamma_{324} \\ 1 & \gamma_{323} & 0 - \gamma_{334} \end{pmatrix},</math>
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 0
 <math>\gamma_{224} \quad \gamma_{234} \quad 0</math>
 0
@@ -260,7 +260,7 @@ Oeuvres de Lagrange, 3, 1869 (189). Reproduced in Dickson's History of the Theor
 of Numbers, II, 1920 (279-281).
 <sup>6</sup> Dickson, Trans. Amer. Math. Soc., 13, 1912 (65).
 <sup>7</sup> Dickson, Annals of Math., 20, 1919 (155-171, 297).
-26, 2026 from IP address 71.84.237.76.
+26, 2026 from IP address .
 Dickson, Comptes Rendus du Congrès Internat. Math., Strasbourg, 1920 (131-146).
 NOVOCAINE AS A SUBSTITUTE FOR CURARE<sup>1</sup>
 By John F. Fulton, Jr.
@@ -270,7 +270,7 @@ Since the recent war, the need of a substitute for the Indian arrow poison,
 curare, has been keenly felt in many physiological laboratories.
 While
 investigating the activity of certain local anesthetics, it was found that
-Downloaded from https://www.pnas.org by 71.84.237.76 on March
+Downloaded from https://www.pnas.org by  on March
 novocaine, in its effect upon the neuro-muscular mechanism of frogs,
 duplicates in many particulars the unique action of curare.
 If the sciatic nerve of a sciatic-gastrocnemius preparation is bathed in

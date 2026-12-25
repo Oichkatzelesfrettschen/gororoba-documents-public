@@ -1,5 +1,5 @@
 Source: https://doi.org/10.1088/1748-0221/16/02/P02027
-PDF sha256: e56f470bfdef7daefb06b7f29e0c60ed565d2cb30aa42ae3436d7a1cae4709a1
+PDF sha256: 7c50b432f9d56a0b5afae52c7bba43b69c7f613fd843cbaac079e548c0a0df2f
 License: cc-by
 Language: eng
 Fidelity: machine-gated
@@ -39,7 +39,7 @@ CMS tracker at SLHC
 Kristian Harder and (forthe Cms
 Collaboration)
 
-This content was downloaded from IP address 47.33.86.95 on 02/11/2026 at 19:51
+This content was downloaded from IP address  on 02/11/2026 at 19:51
 
 ## PDF page 2
 

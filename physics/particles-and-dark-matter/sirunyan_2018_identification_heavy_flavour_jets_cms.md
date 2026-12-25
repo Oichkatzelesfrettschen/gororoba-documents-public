@@ -1,5 +1,5 @@
 Source: https://iopscience.iop.org/article/10.1088/1748-0221/13/05/P05011/pdf
-PDF sha256: b2567eaeda435c373ed31b1d6897fd395896658c3ceda1fc7a597ad0594bb464
+PDF sha256: 462f6638271ce1453d83e5bf4661e4c37a407a522dab706e15528b96f916f086
 License: CC-BY-3.0
 Language: eng
 Fidelity: machine-gated
@@ -39,7 +39,7 @@ CMS experiment in pp collisions at 8 TeV
 V. Khachatryan, A.M. Sirunyan, A.
 Tumasyan et al.
 
-This content was downloaded from IP address 47.33.86.95 on 02/11/2026 at 05:16
+This content was downloaded from IP address  on 02/11/2026 at 05:16
 
 ## PDF page 2
 

@@ -1,5 +1,5 @@
 Source: https://iopscience.iop.org/article/10.1088/1748-0221/12/02/P02014/pdf
-PDF sha256: 00e9f466c1a01bf71018e889733473a5ae793c673ac0ec18f6067d5ba39bf232
+PDF sha256: de571fcb9d72d97d70e5c5112ceff0fd1d8322134e6eaca4bb519dcfbe2441e9
 License: CC-BY-3.0
 Language: eng
 Fidelity: machine (failed: characters)
@@ -40,7 +40,7 @@ hadrons and v in pp collisions at s=13 TeV
 A.M. Sirunyan, A. Tumasyan, W. Adam et
 al.
 
-This content was downloaded from IP address 47.33.86.95 on 02/11/2026 at 05:16
+This content was downloaded from IP address  on 02/11/2026 at 05:16
 
 ## PDF page 2
 

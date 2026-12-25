@@ -1,5 +1,5 @@
 Source: see manifest row of the PDF
-PDF sha256: baefbf9f2cc608978322b873a8d1fc0df3f1501ba69e546ca1f1876b0c9ddd41
+PDF sha256: 254c5c4174919cd84b749918d3ad654e679bf043212b5ba2791ebc409d8251e5
 License: CC-BY-4.0
 Language: eng
 Fidelity: machine-gated
@@ -37,7 +37,7 @@ View the article online for updates and enhancements.
 Schwarzschild black hole with GUP
 Yujia Xing, Yi Yang, Dong Liu et al.
 
-This content was downloaded from IP address 71.84.237.76 on 29/07/2023 at 07:09
+This content was downloaded from IP address  on 29/07/2023 at 07:09
 
 ## PDF page 2
 
