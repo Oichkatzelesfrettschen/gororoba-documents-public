@@ -16574,19 +16574,19 @@ relative à \(\Pi\left(\frac{2n}{\omega}\right)\), est composée de la progressi
 On trouverait semblablement
 
 \[
-T \left(\frac {n}{\omega}\right) = \Pi \left(\frac {2 n - 1}{\omega}\right) - \Pi \left(\frac {n - 1}{\omega}\right): \dots \tag {$n^{\prime$}}
+T \left(\frac {n}{\omega}\right) = \Pi \left(\frac {2 n - 1}{\omega}\right) - \Pi \left(\frac {n - 1}{\omega}\right): \dots \tag {$n^{\prime}$}
 \]
 
 Et comme on a \(P\left(\frac{n}{\omega}\right)=\Pi\left(\frac{n+\varepsilon}{\omega}\right)-\Pi\left(\frac{\varepsilon}{\omega}\right)\), si on fait \(n=\varepsilon\), cette équation donnera.
 
 \[
-P \left(\frac {e}{\omega}\right) = \Pi \left(\frac {2 e}{\omega}\right) - \Pi \left(\frac {e}{\omega}\right) = T \left(\frac {e}{\omega}\right) \dots \dots \tag {$p^{\prime$}}
+P \left(\frac {e}{\omega}\right) = \Pi \left(\frac {2 e}{\omega}\right) - \Pi \left(\frac {e}{\omega}\right) = T \left(\frac {e}{\omega}\right) \dots \dots \tag {$p^{\prime}$}
 \]
 
 Faisant \(n = \varepsilon\) dans la formule (l'), on aura donc \(T\left(\frac{\varepsilon}{\omega}\right) = T\left(\frac{2\varepsilon - \sigma}{\omega}\right)\) \(-T\left(\frac{\varepsilon - \sigma}{\omega}\right)\). Mais dans cette dernière équation \(\varepsilon\) est à volonté, puis qu'il ne reste plus de trace de la progression d'où \(\varepsilon\) est tirée; donc on a, quel que soit \(n\),
 
 \[
-T \left(\frac {n}{\omega}\right) = T \left(\frac {2 n - \sigma}{\omega}\right) - T \left(\frac {n - \sigma}{\omega}\right) \dots \dots \tag {$q^{\prime$}}
+T \left(\frac {n}{\omega}\right) = T \left(\frac {2 n - \sigma}{\omega}\right) - T \left(\frac {n - \sigma}{\omega}\right) \dots \dots \tag {$q^{\prime}$}
 \]
 
 Cette formule se déduirait aussi de la combinaison des équations (k') et (m').
