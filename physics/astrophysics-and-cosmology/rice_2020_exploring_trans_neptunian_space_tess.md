@@ -2,7 +2,7 @@ Source: https://doi.org/10.3847/PSJ/abc42c
 PDF sha256: 42ad6e679bb468cdd6b70dc8cca279b9597a4a2de37a277218b2aadc193b2c7d
 License: CC-BY-4.0
 Language: eng
-Fidelity: machine-gated
+Fidelity: machine (failed: text-layer)
 
 # Transcription of rice_2020_exploring_trans_neptunian_space_tess.pdf
 

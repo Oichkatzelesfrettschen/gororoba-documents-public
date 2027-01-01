@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PhysRevX.12.031033
 PDF sha256: 0993250cf6f10adcc26ad17bb1855b6c1fbc2644e1e670d8b7d64b776af0c274
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: text-layer, display-math)
 
 # Transcription of pont_2022_quantifying_n_photon_indistinguishability_cyclic_interferometer.pdf
 

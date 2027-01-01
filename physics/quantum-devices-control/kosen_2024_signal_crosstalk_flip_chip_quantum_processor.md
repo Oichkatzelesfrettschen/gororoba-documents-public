@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PRXQuantum.5.030350
 PDF sha256: 452cc36bdfa37a638a0fcd0610f3b94131f0d771af35bd1c3aeceee01438f74e
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: text-layer)
 
 # Transcription of kosen_2024_signal_crosstalk_flip_chip_quantum_processor.pdf
 

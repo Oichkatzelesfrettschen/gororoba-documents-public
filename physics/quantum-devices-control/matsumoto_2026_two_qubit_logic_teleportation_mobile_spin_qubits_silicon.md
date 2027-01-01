@@ -1,4 +1,4 @@
-Source: https://www.nature.com/articles/matsumoto_2026_two_qubit_logic_teleportation_mobile_spin_qubits_silicon.pdf
+Source: https://www.nature.com/articles/s41586-026-10423-9.pdf
 PDF sha256: 2fcadd63c51d980b836befac6397bb30267a565ae0ffcb78ecac58b7c31834a6
 License: https://creativecommons.org/licenses/by/4.0/
 Language: eng

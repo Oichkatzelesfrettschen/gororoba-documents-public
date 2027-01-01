@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PRXQuantum.5.030353
 PDF sha256: cd88b550767ea735aea17096faf4bded446f81b3d258749809e5fe0d8a470882
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: text-layer)
 
 # Transcription of hyyppa_2024_reducing_leakage_single_qubit_gates_analytical_pulse_envelopes.pdf
 

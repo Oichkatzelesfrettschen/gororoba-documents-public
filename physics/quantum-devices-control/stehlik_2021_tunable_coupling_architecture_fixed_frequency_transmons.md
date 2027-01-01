@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PhysRevLett.127.080505
 PDF sha256: ff4b90ccf7f86a0bd86726c066340c3a7e5c99262f9fe4b9ce5c0c9421fa7e36
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of stehlik_2021_tunable_coupling_architecture_fixed_frequency_transmons.pdf
 

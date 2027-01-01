@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1038/s41467-020-19074-4
 PDF sha256: fab223c27dcef405d97ad107acd6658d84547950d2e1591f0a83da4738871934
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: characters)
 
 # Transcription of proctor_2020_detecting_tracking_drift_quantum_information_processors.pdf
 

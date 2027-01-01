@@ -1,4 +1,4 @@
-Source: https://www.nature.com/articles/wu_2026_simultaneous_high_fidelity_single_qubit_gates_spin_qubit_array.pdf
+Source: https://www.nature.com/articles/s41567-026-03466-2.pdf
 PDF sha256: 163f294fe760a635cc15cfd85986ac335dab406ab9623ee4aff785e520b442ba
 License: https://creativecommons.org/licenses/by/4.0/
 Language: eng

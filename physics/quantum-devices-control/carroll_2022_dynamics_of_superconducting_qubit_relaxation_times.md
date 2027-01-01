@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1038/s41534-022-00643-y
 PDF sha256: 52cf6c0c5b20d4fc00f86759203bc24ee2da4531756235cbfa2b254098a58097
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of carroll_2022_dynamics_of_superconducting_qubit_relaxation_times.pdf
 

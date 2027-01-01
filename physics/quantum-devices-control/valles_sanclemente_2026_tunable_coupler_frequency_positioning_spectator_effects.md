@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/wdfj-4nbt
 PDF sha256: cd6613fd0c9b1ba73c2fe81c3a171565143c9ba4774bf914d7d14e66d29c1ab4
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of valles_sanclemente_2026_tunable_coupler_frequency_positioning_spectator_effects.pdf
 

@@ -2,7 +2,7 @@ Source: https://archive.org/details/londonedinburghp26lond
 PDF sha256: 3c91dd097286d832b2b41715246a93a585a45f9d27752693ec7c164f77beabc8
 License: public domain (Philosophical Magazine 3rd series vol. 26, published 1845; Cayley died 1895)
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine (failed: text-layer, second-reader)
 
 # Transcription of cayley_1845_philosophical_magazine_vol26_jacobi_elliptic_functions_and_quaternions.pdf
 
