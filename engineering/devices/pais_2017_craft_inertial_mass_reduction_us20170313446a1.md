@@ -2,7 +2,7 @@ Source: see manifest row of the PDF
 PDF sha256: 4d16dc97f3355ac4b7386f77e53bc40f3f71d183c4829f6d2e9e109d2d150f8d
 License: no copyright restriction: United States patent document without a 37 CFR 1.71(d) copyright or mask-work notice
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine-gated
 
 # Transcription of pais_2017_craft_inertial_mass_reduction_us20170313446a1.pdf
 
