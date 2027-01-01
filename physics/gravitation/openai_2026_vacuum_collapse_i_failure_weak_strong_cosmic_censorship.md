@@ -10,6 +10,8 @@ Transcription of `openai_2026_vacuum_collapse_i_failure_weak_strong_cosmic_censo
 
 Method: no page was sent to OCR; pages 1-732 from the PDF's own text layer (pdftotext version 26.12.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+The text layer flattens fractions, exponents and indices in displayed formulas, so the authors' LaTeX beside the PDF, openai_2026_vacuum_collapse_i_failure_weak_strong_cosmic_censorship.src.tex (main.tex of the same commit), is the authority for every formula.
+
 ## PDF page 1
 
 VACUUM GRAVITATIONAL COLLAPSE
