@@ -10,7 +10,7 @@ Transcription of `ufp_2013_homotopy_type_theory_univalent_foundations_of_mathema
 
 Method: pages 1-3, 11-12, 27-28, 70, 118, 194, 265-266, 348, 380, 431-432, 450, 484-486 by Surya OCR 0.17.0 at 200 dpi (layout-ordered text, formulas as LaTeX between `<math>` tags), read from the page-image OCR pass of the documents repositories; pages 4-10, 13-26, 29-69, 71-117, 119-193, 195-264, 267-347, 349-379, 381-430, 433-449, 451-483 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
-Region check: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 203, 204, 205, 206, 207, 241, 244, 245, 246, 253, 256, 271, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355, 398 the marked regions were read on the page images: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 203, 204, 205, 206, 207, 241, 244, 245, 246, 253, 256, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355 the diagrams and figures were transcribed; on pages 271, 398 the marked regions hold only a formula.
+Region check: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 194, 203, 204, 205, 206, 207, 240, 241, 244, 245, 246, 253, 256, 271, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355, 383, 398 the marked regions were read on the page images: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 194, 203, 204, 205, 206, 207, 240, 241, 244, 245, 246, 253, 256, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355, 383 the diagrams and figures were transcribed; on pages 271, 398 the marked regions hold only a formula.
 
 ## PDF page 1
 
@@ -10087,19 +10087,13 @@ S1 → U . The required hypotheses for this are a point of (λx. A)(base) ≡ A,
 
 Chapter 6. Higher inductive types
 182
-<math>\ell</math>
-P
-<math>\overline{b}</math>
-loop
-$<br>$1
-base
+
+[Diagram: a torus with a closed curve ℓ on it that passes through the point b at the front and goes once around the hole; its part behind the inner edge is dotted. Below the torus lies a circle marked loop with the point base on it. At the right an arrow with two tips leads from P down to S^{1}.]
+
 Figure 6.1: The topological induction principle for <math>\mathbb{S}^1</math>
-P
-b 4
-<math>\ell: \mathsf{loop}_*(b) = b</math>
-loop
-$<br>$1
-base
+
+[Diagram: a torus with a dashed curve that starts at the point b, goes once around the hole and ends at a second point below b; a short path ℓ: loop_{∗}(b) = b, partly dotted, joins that point to b. Below the torus lies a circle marked loop with the point base on it. At the right an arrow with two tips leads from P down to S^{1}.]
+
 Figure 6.2: The type-theoretic induction principle for <math>\mathbb{S}^1</math>
 
 ## PDF page 195
@@ -12399,25 +12393,8 @@ Uniqueness implies functoriality laws such as ∥ g ◦ f ∥n = ∥ g∥n ◦ �
 with attendant coherence laws. We also have higher functoriality, for instance:
 Lemma 7.3.5. Given f , g : A → B and a homotopy h : f ∼ g, there is an induced homotopy ∥ h∥n :
 ∥ f ∥n ∼ ∥ g∥n such that the composite
-f
 
-| f ( a)|n
-
-natn ( a)
-
-−1
-
-∥ f ∥n (| a|n )
-
-∥h∥n (| a|n )
-
-g
-
-∥ g∥n (| a|n )
-
-natn ( a)
-
-| g( a)|n
+[Diagram: rows |f(a)|_{n}, ∥f∥_{n}(|a|_{n}), ∥g∥_{n}(|a|_{n}), |g(a)|_{n}. Arrows nat_{n}^{f}(a)^{−1}: |f(a)|_{n} = ∥f∥_{n}(|a|_{n}); ∥h∥_{n}(|a|_{n}): ∥f∥_{n}(|a|_{n}) = ∥g∥_{n}(|a|_{n}); nat_{n}^{g}(a): ∥g∥_{n}(|a|_{n}) = |g(a)|_{n}.]
 
 (7.3.6)
 
@@ -20311,9 +20288,8 @@ Reading the roundedness condition from left to right tells us that cuts are open
 to left that they are lower, respectively upper, sets. The locatedness condition states that there is
 no large gap between L and U. Because cuts are always open, they never include the “point in
 between”, even when it is rational. A typical Dedekind cut looks like this:
-L
 
-U
+[Diagram: two arrows in one line: under L an arrow to the left from a closing round bracket, and under U an arrow to the right from an opening round bracket; the two brackets touch.]
 
 We might naively translate the informal definition into type theory by saying that a cut is a pair
 of maps L, U : Q → Prop. But we saw in §3.5 that Prop is an ambiguous notation for PropUi
