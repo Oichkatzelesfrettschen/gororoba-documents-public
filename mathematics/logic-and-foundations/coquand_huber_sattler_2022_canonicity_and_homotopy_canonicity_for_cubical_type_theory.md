@@ -10,6 +10,8 @@ Transcription of `coquand_huber_sattler_2022_canonicity_and_homotopy_canonicity_
 
 Method: no page was sent to OCR; pages 1-35 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+Region check: on pages 6, 11, 30, 34 the diagrams were transcribed from the page images; on pages 6, 30 the marked regions hold only the rule over a footnote and the line of an inference rule.
+
 ## PDF page 1
 
 Logical Methods in Computer Science
@@ -623,47 +625,11 @@ CANONICITY AND HOMOTOPY CANONICITY FOR CUBICAL TYPE THEORY
 28:11
 
 making the following diagram commute:
-R(
-6
-
-A′
+[Diagram: rows R(∑_{A^{I}} B); A^{′}, A, R(A^{I}). Arrows A^{′} ⇢ R(∑_{A^{I}} B); R((−).1): R(∑_{A^{I}} B) → R(A^{I}); f: A^{′} → A; η_{A}: A → R(A^{I}).]
 Global sections of
 
-∏
-
-f
-
-∑
-
-AI B)
-
-
-
-/A
-
-ηA
-
-R((−).1)
-
-/ R(AI ).
-
-(A′ )I B ◦ f are dotted maps making the following diagram commute:
-
-7
-
-(A′ )I
-
-∑
-
-AI B
-
-
-
-fI
-
-(−).1
-
-/ AI .
+∏_{(A′ )^{I}} B ◦ f are dotted maps making the following diagram commute:
+[Diagram: rows ∑_{A^{I}} B; (A^{′})^{I}, A^{I}. Arrows (A^{′})^{I} ⇢ ∑_{A^{I}} B; (−).1: ∑_{A^{I}} B → A^{I}; f^{I}: (A^{′})^{I} → A^{I}.]
 
 Under transposition of the adjunction, the two are in bijection, naturally in A′ .
 Recall the equivalence between maps into a presheaf and families over that presheaf.
@@ -2161,19 +2127,7 @@ Vol. 18:1
 
 A Kan fibration structure on a family Y : X → Uω in simplicial sets consists of a choice
 of diagonal fillers in all commuting squares of the form
-∑
-/
-Λm
-x:X Y x
-k
-9
-
-
-
-∆m
-
-
-/X
+[Diagram: rows Λ_{k}^{m}, ∑_{x:X} Y x; ∆^{m}, X. Arrows Λ_{k}^{m} → ∑_{x:X} Y x; Λ_{k}^{m} → ∆^{m}; ∆^{m} ⇢ ∑_{x:X} Y x; ∑_{x:X} Y x → X; ∆^{m} → X.]
 
 with left map a horn inclusion and right map the evident projection. Note that the
 codomains of horn inclusions are representable. It follows that the presheaf of Kan fibration
