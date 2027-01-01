@@ -10,6 +10,8 @@ Transcription of `malik_2023_on_quantum_computing_and_geometry_optimization.pdf`
 
 Method: no page was sent to OCR; pages 1-20 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+Region check: on pages 4, 6, 10, 11, 12, 13, 14 the figures were transcribed from the page images.
+
 ## PDF page 1
 
 bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version posted March 20, 2023. The copyright holder for this preprint
@@ -220,32 +222,7 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-z
-
-ẑ = |0⟩
-
-Pc (x, y, z)
-Ps (r, θ, φ)
-
-|ψ⟩
-r
-
-y
-
-θ
-ŷ
-
-θ
-O
-
-φ
-
-φ
-
-x̂
-x
-
-−ẑ = |1⟩
+[Figure: (a) axes x, y, z from the origin O with the point P_{c}(x, y, z) = P_{s}(r, θ, φ) at the distance r, the angle θ from the axis z, and the angle φ between the axis x and its shadow in the plane. (b) a sphere with the axes \hat{x}, \hat{y} and \hat{z}, the poles \hat{z} = |0⟩ and −\hat{z} = |1⟩, and the state |ψ⟩ at the angles θ and φ.]
 
 (a) Coordinate system
 
@@ -371,33 +348,7 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-q0 :
-
-H
-
-q1 :
-
-U (Sθ , 0, 0)
-
-q2 :
-
-U (Rθ , 0, 0)
-
-c:
-
-U (Sδθ , 0, 0)
-
-•
-
-H
-
-×
-×
-
-
-/1
-
-0
+[Figure: a circuit on q_{0}, q_{1}, q_{2} and the classical bit c. U(S_{θ}, 0, 0) and then U(S_{δθ}, 0, 0) act on q_{1}, and U(R_{θ}, 0, 0) acts on q_{2}. Then H acts on q_{0}, a swap of q_{1} and q_{2} is controlled by q_{0}, H acts on q_{0} again, and q_{0} is measured into c.]
 
 Figure 2: Quantum circuit using the CSwapGate. The circuit uses three qubits, where q0
 is the control line employing two Hadamard gates and from which measurement is made.
@@ -682,50 +633,13 @@ the spherical coordinate system. Figure 4 demonstrates results of using the same
 
 ## PDF page 10
 
-20.0
-17.5
-15.0
-12.5
-10.0
-7.5
-5.0
-2.5
-0.0
 
-1.0
-
-Magnitude difference
-Sinv
-0.8
-0.6
-
-Sinv
-
-Magnitude Difference (AU)
 
 bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version posted March 20, 2023. The copyright holder for this preprint
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-0.4
-0.2
-0
-
-100
-
-200
-
-300
-
-400
-
-500
-
-Iterations
-
-0.0
-
-600
+[Figure: a plot against iterations 0 to 650. Magnitude difference (left axis, AU, 0 to 20) swings between about 12 and 18 for the first 50 iterations, then falls to about 2.5 and slowly lower; S_{inv} (right axis, 0 to 1) swings near 0.2 and then stays near 0.]
 
 Figure 3: Minimization of magnitude difference and Sinv . The difference in the magnitudes
 of the subject and reference vector approaches “0” as the minimizer reduces Sinv . From
@@ -734,87 +648,7 @@ carrying the magnitude of the subject vector approaches the state of the referen
 in turn resulting in magnitude of the support vector converging to the magnitude of the
 reference vector.
 
-Angle difference
-Sinv
-
-1.5
-
-0.5
-
-2.0
-
-0.4
-
-Sinv
-Angle difference (rad)
-
-0.5
-
-Angle difference
-Sinv
-0.4
-
-1.5
-
-0.3
-1.0
-
-0.3
-1.0
-
-Sinv
-
-Angle difference (rad)
-
-2.0
-
-0.2
-0.5
-
-0.1
-
-0.0
-10
-
-20
-
-30
-
-Iterations
-
-40
-
-50
-
-0.5
-
-0.1
-
-0.0
-
-0.0
-0
-
-0.2
-
-60
-
-0.0
-0
-
-10
-
-20
-
-30
-
-Iterations
-
-40
-
-50
-
-60
+[Figure: two plots against iterations 0 to 65, one of the difference of Angle_{θ} and one of the difference of Angle_{φ} (left axis, rad, 0 to 2), each with S_{inv} (right axis, 0 to 0.5). After about 8 iterations the differences stay between about −0.1 and 0.1 and S_{inv} near 0.]
 
 Figure 4: Minimization of angle difference and Sinv . To uniquely represent a vector, two
 angles (θ, φ) are needed. Using the same quantum circuit as shown in Figure 2, the difference
@@ -829,36 +663,7 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-4.8
-4.9
-5.0 z
-5.1
-5.2
-
-11.010.5
-10.09.5
-
-x
-
-6
-
-9.0 8.5
-
-8.0 7.5
-
-7.0
-
-9
-
-8
-
-5
-
-4
-
-3
-
-7 y
+[Figure: a plot in the axes x, y and z with a large blue hexagon and a smaller red one that share a side.]
 
 Figure 5: Optimization of the sides of a hexagon. The quantum model demonstrated above
 is used to optimize the sides of a hexagon. The blue figure represents a randomly generated
@@ -904,6 +709,7 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
+[Figure: three ribbon pictures of the protein: the crystal structure alone (orange), with the rotated copy (gray), and with the aligned copy, which covers it.]
 Figure 6: Protein structure alignment. The crystal structure of ubiquitin from RCSB PDB
 (left; orange) was arbitrarily rotated about x, y and z-axes (middle), with the rotated
 structure shown in gray. Using the vector direction alignment model, the rotated structure
@@ -955,41 +761,7 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-Qtrain
-Strain
-Qpredict
-Spredict
-
-1.4
-
-Classification accuracy
-
-1.2
-1.0
-0.8
-0.6
-0.4
-0.2
-0.0
-
-0
-
-10
-
-20
-
-30
-
-40
-Amino acids
-
-50
-
-60
-
-70
-
-80
+[Figure: classification accuracy (0 to 1.4) with error bars against amino acids 0 to 80. S_{train} (green) and S_{predict} (black) lie mostly between 0.85 and 1.0, Q_{train} (red) and Q_{predict} (blue) mostly between 0.5 and 0.8.]
 
 Figure 7: Comparison of classical and quantum classifiers. Overall the classical classifier
 performs better (Strain , Spred ) than the quantum classifier (Qtrain , Qpred ) both on the training and prediction datasets. Three runs are carried out for training and prediction, with
@@ -1028,179 +800,13 @@ bioRxiv preprint doi: https://doi.org/10.1101/2023.03.16.532929; this version po
 (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is
 made available under aCC-BY-NC 4.0 International license.
 
-6
-
-Frequency
-
-25
-
-2
-
-15
-
-Etrans
-
-Frequency
-
-20
-10
-5
-
-0
-2
-
-0
-5
-
-Energy
-
-4
-
-4
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-350
-
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-350
+[Figure: frequency (left) and E_{trans} (right) against the rotamer angle, 0 to 350 degrees. The frequency falls to 0 near 70 and 120 degrees, where the energy has its two peaks of about 4.]
 
 (a) Amino acid # 66
-30
-
-Frequency
-
-25
-15
-
-Etrans
-
-Frequency
-
-20
-10
-5
-0
-5
-
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-12.5
-10.0
-7.5
-5.0
-2.5
-0.0
-2.5
-5.0
-
-350
-
-Energy
-
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-350
+[Figure: frequency and E_{trans} against the rotamer angle. The frequency is 0 from about 90 to 240 degrees, where the energy rises to between 2.5 and 9.]
 
 (b) Amino acid # 72
-Frequency
-
-25
-
-1.8
-
-20
-
-2.0
-Etrans
-
-Frequency
-
-Energy
-
-1.6
-
-15
-10
-
-2.2
-2.4
-2.6
-
-5
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-350
-
-0
-
-50
-
-100
-
-150
-200
-250
-Rotamer angle (deg)
-
-300
-
-350
+[Figure: frequency and E_{trans} against the rotamer angle. The frequency varies between about 7 and 23 at all angles; the energy has peaks of about −1.7 near 55 and −2.1 near 115 degrees and is near −2.6 elsewhere.]
 
 (c) Amino acid # 64
 
