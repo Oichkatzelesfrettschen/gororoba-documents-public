@@ -2,7 +2,7 @@ Source: https://zenodo.org/records/1428256
 PDF sha256: 0fa7ed9a8197a7ec23dd7bb7eeb95c665b9559b51b009917ed8ddfffa7c7be82
 License: public domain (A. Hurwitz, Math. Ann. 88 (1923) 1-25, published before 1931; Hurwitz died 1919)
 Language: deu
-Fidelity: machine-gated
+Fidelity: machine (failed: text-layer)
 
 # Transcription of hurwitz_1923_composition_quadratischen_formen.pdf
 

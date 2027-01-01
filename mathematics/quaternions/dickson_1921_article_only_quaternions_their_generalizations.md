@@ -2,7 +2,7 @@ Source: see manifest row of the PDF
 PDF sha256: c1bff93e0073929def68f0b7807dd60f232b8c48cab8fe91363bd8ea437fa3bb
 License: public domain (PNAS vol. 7, published in the United States in 1921)
 Language: eng
-Fidelity: machine-gated
+Fidelity: machine (failed: text-layer)
 
 # Transcription of dickson_1921_article_only_quaternions_their_generalizations.pdf
 

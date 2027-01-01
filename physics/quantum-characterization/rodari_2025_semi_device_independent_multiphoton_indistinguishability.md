@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PRXQuantum.6.020340
 PDF sha256: cc5d89a0cfef647c1bd1091767dd017441d90204f9c10dbd77941a9da403e81a
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: characters)
 
 # Transcription of rodari_2025_semi_device_independent_multiphoton_indistinguishability.pdf
 

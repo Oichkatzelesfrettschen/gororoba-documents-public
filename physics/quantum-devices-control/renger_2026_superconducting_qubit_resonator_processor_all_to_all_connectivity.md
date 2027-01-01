@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/8x68-cx1w
 PDF sha256: 1ec542b27e87fc1cb49500b443e867e918db1c063f2a6125831aa938a81ced1c
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: text-layer, display-math)
 
 # Transcription of renger_2026_superconducting_qubit_resonator_processor_all_to_all_connectivity.pdf
 

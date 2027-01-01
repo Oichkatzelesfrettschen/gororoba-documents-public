@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PRXQuantum.3.020301
 PDF sha256: bca3f42ded74b9dd72ca80a2cebee6341c741c19541f51f6b7c91bfc916e1873
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine (failed: text-layer, repetition)
 
 # Transcription of zhao_2022_quantum_crosstalk_analysis_simultaneous_gate_operations.pdf
 

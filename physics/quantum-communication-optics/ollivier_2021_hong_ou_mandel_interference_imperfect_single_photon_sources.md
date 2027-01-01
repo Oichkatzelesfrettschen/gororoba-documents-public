@@ -1,6 +1,8 @@
 Source: https://doi.org/10.1103/PhysRevLett.126.063602
 PDF sha256: e606ea96881ef6b0e56c2cd987017250d612ce8069d7f3f64573f44fe6b67fb6
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of ollivier_2021_hong_ou_mandel_interference_imperfect_single_photon_sources.pdf
 

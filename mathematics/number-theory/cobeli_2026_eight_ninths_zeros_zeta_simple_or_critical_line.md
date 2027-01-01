@@ -2,7 +2,7 @@ Source: https://arxiv.org/abs/2610.23467v1
 PDF sha256: 1b7c7a5563ca6d7d31bd254103ac790eda0d23c41740d89bf9c8d265dd280dc3
 License: CC-BY-4.0
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine-gated
 
 # Transcription of cobeli_2026_eight_ninths_zeros_zeta_simple_or_critical_line.pdf
 

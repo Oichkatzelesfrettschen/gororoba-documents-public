@@ -2,7 +2,7 @@ Source: https://arxiv.org/abs/2610.18914v1
 PDF sha256: b9f5231c18a786b07819150152072c75ddb50caf68453c57538c92b9fe34567f
 License: CC-BY-4.0
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine-gated
 
 # Transcription of lu_2026_polynomial_separation_shared_tensor_leg_matrix_multiplication.pdf
 

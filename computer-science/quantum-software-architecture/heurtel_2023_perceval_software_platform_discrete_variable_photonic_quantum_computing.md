@@ -1,6 +1,8 @@
 Source: https://doi.org/10.22331/q-2023-02-21-931
 PDF sha256: 639752f07f10034c69853e2cd4b731d4b1519aeabc4b436c89d02dde104aebcf
 License: https://creativecommons.org/licenses/by/4.0/
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of heurtel_2023_perceval_software_platform_discrete_variable_photonic_quantum_computing.pdf
 

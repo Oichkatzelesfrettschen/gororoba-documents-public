@@ -2,7 +2,7 @@ Source: https://zenodo.org/records/23966061/files/AWC%20Conjecture%20L;%20Wedder
 PDF sha256: 137b7109a1c38a9a35e5ba45f44b049f36cb0bf4a1b5673559faa729fd05a06f
 License: https://creativecommons.org/licenses/by/4.0/
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine-gated; page-verified pages 1, 4, 6-7, 9-10, 14
 
 # Transcription of zhou_zhou_2026_awc_conjecture_l_wedderburn_left_multiplication_enveloping_algebras_cayley_dickson.pdf
 
