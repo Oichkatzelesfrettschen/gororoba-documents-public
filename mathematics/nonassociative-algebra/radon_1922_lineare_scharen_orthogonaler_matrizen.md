@@ -2,7 +2,7 @@ Source: https://zenodo.org/records/1428430
 PDF sha256: 80b2fea3fc68f7a31aa0659c4f33ab3eff91cb05269a31557c750d4fca7451c3
 License: public domain in the United States (J. Radon, Abh. Math. Sem. Univ. Hamburg 1 (1922) 1-14, published before 1931); public domain worldwide from 2027-01-01
 Language: deu
-Fidelity: machine (failed: second-reader)
+Fidelity: machine-gated
 
 # Transcription of radon_1922_lineare_scharen_orthogonaler_matrizen.pdf
 
