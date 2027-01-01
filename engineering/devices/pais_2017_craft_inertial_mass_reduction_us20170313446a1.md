@@ -256,7 +256,7 @@ for (accounting for all three modes of motion) can be written
 as:
 can be described as macroscopic collections of fluctuations,
 vibrations, and oscillations in quantum mechanical fields.
-<math>S_{max} = f_G(\sigma^2/\epsilon_0) [R_r\omega + R_v\nu + v_{R}]</math>
+<math>S_{max} = f_G(\sigma^2/\epsilon_0) [R_r\omega + R_v\nu + v_R]</math>
 (Equation 1),
 Matter is confined energy, bound within fields, frozen in a
 where <math>f_G</math> is the HEEMFG system geometric shape factor
@@ -285,14 +285,14 @@ being the craft).
 as an energy source (or sink), which is an induced physical
 [0012] Therefore, if we consider only rotation, given a
 phenomenon.
-disc configuration, with <math>\sigma</math>=50,000 Coulombs/m<sup>2</sup> a disc
+disc configuration, with <math>\sigma=50,000</math> Coulombs/m<sup>2</sup> a disc
 [0006] The quantum vacuum plasma (QVP) is the electric
 glue of our plasma universe. The Casimir Effect, the Lamb
 (spinning/axially rotating) radius of 2 m and an angular
 Shift, and Spontaneous Emission, are specific confirmations
 speed of 30,000 RPM, an generate an electromagnetic (EM)
 of the existence of QVP.
-field intensity <math>(S_{max}</math> is the rate of energy flow per unit area,
+field intensity (<math>S_{max}</math> is the rate of energy flow per unit area,
 
 ## PDF page 4
 
