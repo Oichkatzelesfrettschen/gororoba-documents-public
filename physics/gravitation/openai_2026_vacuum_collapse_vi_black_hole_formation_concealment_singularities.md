@@ -1,6 +1,8 @@
 Source: https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf
 PDF sha256: e97ee715e803314f7b47e098562a0d09413e3d2f273f0dc841d099dedf0c063c
 License: https://www.apache.org/licenses/LICENSE-2.0 (copy in LICENSES/Apache-2.0.txt)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of openai_2026_vacuum_collapse_vi_black_hole_formation_concealment_singularities.pdf
 

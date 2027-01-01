@@ -1,6 +1,8 @@
 Source: https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf
 PDF sha256: 30663f297b9c28cf73b48e34bc4abfdbfe7d29b0dcc801c68e7d417917f474db
 License: https://www.apache.org/licenses/LICENSE-2.0 (copy in LICENSES/Apache-2.0.txt)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of openai_2026_vacuum_collapse_iv_stabilization_focused_gravitational_waves.pdf
 

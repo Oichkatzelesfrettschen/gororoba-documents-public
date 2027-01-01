@@ -1,6 +1,8 @@
 Source: https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf
 PDF sha256: 472ed22b75be9bcd297201b3135600674a1f8da30d4baa0f757dc81fb9dd51eb
 License: https://www.apache.org/licenses/LICENSE-2.0 (copy in LICENSES/Apache-2.0.txt)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of openai_2026_vacuum_collapse_iii_vacuum_waves_focusing_light.pdf
 

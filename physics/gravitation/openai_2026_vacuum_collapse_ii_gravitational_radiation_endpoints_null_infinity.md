@@ -1,6 +1,8 @@
 Source: https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf
 PDF sha256: ef5e87beeb9f93b3badaea14da81542b559a1f7cd7455b3eb5c62c8be779f27d
 License: https://www.apache.org/licenses/LICENSE-2.0 (copy in LICENSES/Apache-2.0.txt)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of openai_2026_vacuum_collapse_ii_gravitational_radiation_endpoints_null_infinity.pdf
 

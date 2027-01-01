@@ -1,6 +1,8 @@
 Source: https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
 PDF sha256: 72491d646ba525bfefc82e9071f126dc94b768d7884de1fcf36eeaa9c20a6e8f
 License: https://www.apache.org/licenses/LICENSE-2.0 (copy in LICENSES/Apache-2.0.txt)
+Language: eng
+Fidelity: machine-gated
 
 # Transcription of openai_2026_vacuum_collapse_i_failure_weak_strong_cosmic_censorship.pdf
 
