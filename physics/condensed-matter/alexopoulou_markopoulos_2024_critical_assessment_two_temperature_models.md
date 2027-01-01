@@ -2,7 +2,7 @@ Source: https://doi.org/10.1007/s11831-023-09974-1
 PDF sha256: ecdb7e244ab8e1c174e164a8b652b2dad3c88e4d1a509149efc5bbcfe4c77139
 License: CC-BY-4.0
 Language: eng
-Fidelity: machine (failed: text-layer)
+Fidelity: machine-gated
 
 # Transcription of alexopoulou_markopoulos_2024_critical_assessment_two_temperature_models.pdf
 
@@ -11,8 +11,6 @@ Transcription of `alexopoulou_markopoulos_2024_critical_assessment_two_temperatu
 Method: Marker 1.10.2 (surya-ocr 0.17.1 on CUDA) over the whole PDF; formulas are LaTeX between `$` signs. Display equations are machine output, so the PDF is the authority for every quotation. The earlier transcription is in this file's history.
 
 Second engine: Marker with pdftotext lines read pages 4, 6, 8, 12-14, 18-19, 27, 30; Marker with passages read from the page image read pages 9, 16, 20-21, 25; pdftotext read pages 29, 31, replacing a first OCR reading that looped, came back empty or read a turned page as rendered. These pages are machine output and were not compared against their page images.
-
-Second engine: surya-ocr 0.17.0 at 200 dpi read page 17 from the page images, replacing a reading that left out a part of the page. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
 
@@ -768,100 +766,21 @@ V. E. Alexopoulou, A. P. Markopoulos
 
 ## PDF page 17
 
-109
-A Critical Assessment Regarding Two-Temperature Models: An Investigation of the Different...
-Fig. 2 Mind Map for the Selec-
-tion of the Most Appropriate
-Decision of the most
-appropriate TTM
-TTM
+**Fig. 2** Mind Map for the Selection of the Most Appropriate TTM
 
-$$t_p \ge 1ns$$
+# **5.1 Summary of the State‑of‑the‑Art Regarding the Comparative Studies Between Two or More TTMs**
 
-$$t_{\rm p} < 10 \, \rm ps$$
+All these studies that compare two or more TTM models are summarized below (Table [2](#page-15-0)).
 
-**Pulse Duration**
+# **6 Mind Map for the Selection of the Most Appropriate TTM**
 
-$$10ps \le t_p \le 1ns$$
+As observed from the literature above, many different TTMs exist and each one of them has its advantages and disadvantages. In order to help researchers to decide which one of these models is most appropriate regarding the parameters of each specific study, the following mind map is created (Fig. [2\)](#page-16-0):
 
-PTS
-POS
-**PTS**
-or
-HTS
-or
-DHTS
-or
-STS
-or
-DPL
-Study the problem only
-Good approach of T<sub>e</sub> and T<sub>i</sub> with
-What does the
-relatively low computational time
-macroscopically
-researcher want
-to study?
-Higher
-Higher
-accuracy in
-Also study
-accuracy in
-predicting
-the electron
-predicting
-both T and
-drift
-both T<sub>e</sub> and
-T<sub>i</sub> and damge
-velocity
-ablation
-threshold
-PTS
-DHTS
-HTS
-STS
-DPL
-(+) Accuracy Increases
-(-) Complexity and Computational Time Increases
-from the majority of the existing bibliography. So, because
-5.1 Summary of the State-of-the-Art Regarding
-the above mind map is only a general guidance, it does not
-the Comparative Studies Between Two or More
-mean that not following it, will necessarily lead to wrong
-**TTMs**
-results. However, this mind map can save valuable time from
-researchers, as they will be able to choose the most appropri-
-All these studies that compare two or more TTM models are
-ate model according to what they study, so they will not need
-summarized below (Table 2).
-to do extended trials with different TTMs.
-6 Mind Map for the Selection of the Most
-7 State-of-the-Art Regarding
-**Appropriate TTM**
-the Modeling of Ultrashort Pulsed Lasers
-and Recommendations
-As observed from the literature above, many different
-TTMs exist and each one of them has its advantages and
-disadvantages. In order to help researchers to decide
-All the simulations above are modeling the laser sources with
-Gaussian temporal distributions. However, the experimental
-which one of these models is most appropriate regarding
-studies advocate those pulses generated from ultrashort lasers
-the parameters of each specific study, the following mind
-are not always Gaussian. Specifically, chirping, mode-locking
-map is created (Fig. 2):
-and narrow linewidth techniques, used to produce ultrashort
-The mind map above (Fig. 2) is a general guidance, which
-lasers can give different shapes, such as hyperbolic secant
-accrues from the comparison of the results of the existing
-and Lorentzian [75]. Jain et al. [76] compared the effect of
-bibliography. The categorization of pulse durations and
-Gaussian, hyperbolic secant and Lorentzian temporal-profiles
-fields of research and their connection with the different
-of a laser pulse on the transference of laser energy into the
-TTMs is based on what is considered as more acceptable
-Springer
+The mind map above (Fig. [2\)](#page-16-0) is a general guidance, which accrues from the comparison of the results of the existing bibliography. The categorization of pulse durations and felds of research and their connection with the diferent TTMs is based on what is considered as more acceptable from the majority of the existing bibliography. So, because the above mind map is only a general guidance, it does not mean that not following it, will necessarily lead to wrong results. However, this mind map can save valuable time from researchers, as they will be able to choose the most appropriate model according to what they study, so they will not need to do extended trials with diferent TTMs.
+
+# **7 State‑of‑the‑Art Regarding the Modeling of Ultrashort Pulsed Lasers and Recommendations**
+
+All the simulations above are modeling the laser sources with Gaussian temporal distributions. However, the experimental studies advocate those pulses generated from ultrashort lasers are not always Gaussian. Specifcally, chirping, mode-locking and narrow linewidth techniques, used to produce ultrashort lasers can give diferent shapes, such as hyperbolic secant and Lorentzian [\[75](#page-29-29)]. Jain et al. [[76](#page-29-30)] compared the efect of Gaussian, hyperbolic secant and Lorentzian temporal-profles of a laser pulse on the transference of laser energy into the
 
 ## PDF page 18
 
