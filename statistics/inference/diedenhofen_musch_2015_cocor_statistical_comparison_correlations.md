@@ -10,6 +10,8 @@ Transcription of `diedenhofen_musch_2015_cocor_statistical_comparison_correlatio
 
 Method: pages 4, 6-7 by Surya OCR 0.17.0 at 200 dpi (layout-ordered text, formulas as LaTeX between `<math>` tags), read from the page-image OCR pass of the documents repositories; pages 1-3, 5, 8-12 from the PDF's own text layer (pdftotext version 26.10.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+Image check: page 7 was compared against their rendered page images; page 7 was rewritten from the image, with figure contents described in brackets and every change named in a transcriber's note on its page. Claude Opus 5.6 read the image on 2027-01-01.
+
 Second engine: MinerU2.5-Pro 2605 read page 7, replacing a first OCR reading that looped or came back empty. These pages are machine output and were not compared against their page images.
 
 ## PDF page 1
@@ -471,6 +473,16 @@ PLOS | ONE
 
 cocor—Comparing Correlations
 
+[Figure: a browser window titled "cocor - comparing correlation…" at comparingcorrelations.org. The page is headed "cocor comparing correlations". Its form reads:
+
+"Please provide the correlations you want to compare:" with the fields "r.jk: +0.30" and "r.jh: +0.35";
+
+"To assess the significance of the difference between two dependent correlations, you need to provide the correlation between *k* and *h*:" with the field "r.kh: +0.20";
+
+"Please indicate the size of your sample:" with the field "n: 100".
+
+Below it stand the buttons "Home", "<< Previous" and "Next >>".]
+
 Fig 3. Screenshot of the cocor web interface on http://comparingcorrelations.org.
 
 doi:10.1371/journal.pone.0121945.g003
@@ -486,11 +498,14 @@ zou2007: Zou's (2007) confidence interval
 
 In this example, the test result indicates that the difference between the two correlations r1.jk and r2.hm is not significant, and the null hypothesis cannot be rejected. Alternatively, the same comparison can also be conducted based on the correlation coefficients and the group sizes using the function cocor.indep.groups().
 
-R> cocor.indep.groups (r1.jk = 0.3213, r2.hm = 0.2024, n1 = 291, +n2 = 334)
+R> cocor.indep.groups (r1.jk = 0.3213, r2.hm = 0.2024, n1 = 291,
++ n2 = 334)
 
 PLOS ONE | DOI:10.1371/journal.pone.0121945 April 2, 2015
 
 7/12
+
+[Transcriber's note: the text of the screenshot was added from the page image, and the line break of the last command was restored.]
 
 ## PDF page 8
 
