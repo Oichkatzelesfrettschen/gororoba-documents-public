@@ -10,6 +10,8 @@ Transcription of `coecke_2014_categories_of_quantum_and_classical_channels.pdf` 
 
 Method: no page was sent to OCR; pages 1-14 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+Region check: on page 2 the diagrams were transcribed from the page images.
+
 ## PDF page 1
 
 Categories of Quantum and Classical Channels
@@ -82,17 +84,7 @@ quantum channels. Furthermore, there exists another full embedding of the catego
 stochastic maps, whose image yields the purely classical channels. The remainder of the category CP∗ [V]
 can be interpreted as mixed classical/quantum state spaces, which carry partially coherent quantum states,
 such as degenerate quantum measurement outcomes.
-/ CPM[V]
-
-V
-
-full, faithful
-
-/ CP∗ [V] o
-
-full, faithful
-
-Stoch[V]
+[Diagram: rows V, CPM\lbrack V\rbrack, CP^{∗}\lbrack V\rbrack, Stoch\lbrack V\rbrack. Arrows V → CPM\lbrack V\rbrack; full, faithful: CPM\lbrack V\rbrack → CP^{∗}\lbrack V\rbrack; full, faithful: Stoch\lbrack V\rbrack → CP^{∗}\lbrack V\rbrack.]
 
 The paper is structured as follows. Section 2 introduces normalisable dagger Frobenius algebras.
 These form a crucial ingredient to the CP*–construction, which is defined in Section 3. Sections 4
@@ -118,15 +110,7 @@ objects than simply mixtures of classical and quantum state spaces [19, Remark 4
 when V ̸= FHilb, the category CPM[FHilb]⊕ may be too small. That is, there may be interesting objects
 that are not just sums of quantum objects.
 For this reason, it is interesting to study CP∗ [V], as it lies between these two constructions:
-CPM[V]⊕
-
-full, faithful
-
-/ CP∗ [V]
-
-full, faithful
-
-/ Split† [CPM[V]]
+[Diagram: rows CPM\lbrack V\rbrack^{⊕}, CP^{∗}\lbrack V\rbrack, Split^{†}\lbrack CPM\lbrack V\rbrack\rbrack. Arrows full, faithful: CPM\lbrack V\rbrack^{⊕} → CP^{∗}\lbrack V\rbrack; full, faithful: CP^{∗}\lbrack V\rbrack → Split^{†}\lbrack CPM\lbrack V\rbrack\rbrack.]
 
 The first embedding is well-defined whenever V has biproducts, and the second when V satisfies a
 technical axiom about square roots (see Definition 8.2). In the former case, CP∗ [V] inherits biproducts
@@ -1003,15 +987,7 @@ the assumption of algebraic square roots; moreover, it more explicitly exhibits 
 a category of algebras.
 In summary, in sufficiently nice cases, the CP*–construction fits between the CPM–construction and
 its idempotent splitting.
-CPM[V]
-
-L
-
-/ CP∗ [V]
-
-F
-
-/ Split† [CPM[V]]
+[Diagram: rows CPM\lbrack V\rbrack, CP^{∗}\lbrack V\rbrack, Split^{†}\lbrack CPM\lbrack V\rbrack\rbrack. Arrows L: CPM\lbrack V\rbrack → CP^{∗}\lbrack V\rbrack; F: CP^{∗}\lbrack V\rbrack → Split^{†}\lbrack CPM\lbrack V\rbrack\rbrack.]
 
 Both functors are strongly dagger symmetric monoidal, as well as full and faithful. Moreover, their
 composition is naturally isomorphic to the canonical inclusion CPM[V] → Split† [CPM[V]]. However,
