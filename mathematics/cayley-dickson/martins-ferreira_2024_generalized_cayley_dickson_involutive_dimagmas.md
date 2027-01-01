@@ -2,7 +2,7 @@ Source: https://doi.org/10.3390/math12070996
 PDF sha256: 7c6456992bdaa5913bab37b7a17963fec910ffd911edaa5292017be43ff8562e
 License: cc-by
 Language: eng
-Fidelity: machine (failed: characters)
+Fidelity: machine-gated
 
 # Transcription of martins-ferreira_2024_generalized_cayley_dickson_involutive_dimagmas.pdf
 
