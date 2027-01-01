@@ -12,6 +12,8 @@ Method: no page was sent to OCR; pages 1-130 from the PDF's own text layer (pdft
 
 Second engine: Surya OCR 0.17.0 alone read page 22, replacing a first OCR reading that looped or came back empty. These pages are machine output and were not compared against their page images.
 
+Region check: on pages 5, 7, 8, 9, 12, 17, 22, 24, 29, 30, 33, 34, 39, 41, 43, 48, 51, 52, 55, 57, 60, 62, 63, 66, 67, 68, 71, 72, 73, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 102, 121 the marked regions were read on the page images: on pages 8, 9, 12, 22, 24, 33, 39, 41, 43, 48, 51, 52, 57, 60, 62, 63, 66, 67, 68, 71, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 121 the diagrams of strategies and arenas were transcribed; on pages 5, 7, 17, 29, 30, 34, 55, 72, 73, 102 the marked regions hold only typing rules, formulas and tables.
+
 ## PDF page 1
 
 Logical Methods in Computer Science
@@ -581,63 +583,15 @@ Figure 2: Operational semantics of IA
 
 24:8
 
-q´
-q`
-q´
-✓
-
 Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-✓
-
-tt`
-
-ff `
-
-´
-
-q`
-✓´
-
-q`
-
-q´
-
-q´
-
-✓`
-
-✓`
-
-pU
-
-q´
-✓`
-
-✓´
+[Diagram: three figures. Figure 3, an affine arena, with dotted lines: q^{−} — q^{+}, tt^{+}, ff^{+}; q^{+} — q^{−}, ✓^{−}; q^{−} (lower) — ✓^{+}; a wavy line: tt^{+} ~ ff^{+}. Figure 4, with dotted lines: q^{−} (left) — q^{+} (left), ✓^{+} (left); q^{−} (right) — q^{+} (right), ✓^{+} (right); each q^{+} — a ✓^{−} below it; a wavy line: q^{+} (left) ~ q^{+} (right). Figure 5, a play on (U → U) → B, from top to bottom: q^{−} (B), q^{+} (right U), q^{−} (left U), ✓^{+} (left U), ✓^{−} (right U), tt^{+} (B).]
 
 Figure 4: U ⊸ pU b Uq
 
-Uq
-
-Ñ
-
-B
-q´
-
-q`
-
-`
-
 Figure 3: An affine arena
-
-Ñ
-
-✓´
-
-tt`
 
 Figure 5: An alternating play
 
@@ -681,54 +635,15 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-q´
-
-q´
-
-✓`
-
-tt`
+[Diagram: four arenas, with dotted lines. Figure 6: q^{−} — ✓^{+}. Figure 7: q^{−} — tt^{+}, ff^{+}; a wavy line: tt^{+} ~ ff^{+}. Figure 8: q^{−} — 0^{+}, 1^{+}, 2^{+}, …; a wavy line between each two neighbors. Figure 9: q_{0}^{−} — ✓_{0}^{+}; q_{1}^{−} — ✓_{1}^{+}; q_{2}^{−} — ✓_{2}^{+}; ….]
 
 Figure 6: U
 
-q´
-ff `
-
 Figure 7: B
-
-0`
-
-1`
-
-2`
-
-...
 
 Figure 8: N
 
 24:9
-
-q´
-0
-
-q´
-1
-
-q´
-2
-
-...
-
-✓`
-0
-
-✓`
-1
-
-✓`
-2
-
-...
 
 Figure 9: !U
 
@@ -884,45 +799,11 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-q´
-q`
+[Diagram: two figures, with dotted lines. Figure 10: q^{−} — tt^{+}, ff^{+} and copies of q^{+}, drawn paler from left to right; a wavy line: tt^{+} ~ ff^{+}; each q^{+} — a ✓^{−} and copies of q^{−}, each — a ✓^{+}. Figure 11: q^{−} — q_{0}^{+}, tt^{+}, q_{1}^{+}; q_{0}^{+} — q_{0,0}^{−}, q_{0,1}^{−}, ✓_{0}^{−}; q_{1}^{+} — q_{1,0}^{−}, q_{1,1}^{−}, ✓_{1}^{−}; q_{0,0}^{−} — ✓_{0,0}^{+}; q_{0,1}^{−} — ✓_{0,1}^{+}; q_{1,0}^{−} — ✓_{1,0}^{+}; q_{1,1}^{−} — ✓_{1,1}^{+}.]
+
 0
 
 Figure 10: pU Ñ Uq Ñ B with replication
-
-q´
-0,0
-
-q´
-0,1
-
-✓`
-0,0
-
-✓`
-0,1
-
-q`
-1
-
-tt`
-✓´
-0
-
-q´
-1,0
-
-q´
-1,1
-
-✓`
-1,0
-
-✓`
-1,1
-
-✓´
-1
 
 Figure 11: Configuration of !p!U ⊸ Uq ⊸ B
 
@@ -1753,6 +1634,9 @@ second-order types, which is the starting point of algorithmic game semantics [G
 24:22
 S. Castellan and P. Clairambault
 Vol. 20:3
+
+[Diagram: a play on (B → B → U) → B, from top to bottom, with dotted lines to the justifying moves: q^{−} (last B); q^{+} (U) — the first move; q^{−} (first B) — the first q^{+}; q^{+} (U) — the first move; q^{−} (first B) — the second q^{+}; ff^{+} (first B); ✓^{−} (U) — the second q^{+}; tt^{+} (first B) — the first q^{−} of that column; q^{−} (second B) — the first q^{+}; ff^{+} (second B); ✓^{−} (U) — the first q^{+}; tt^{+} (last B) — the first move. Beside each move the term λf^{B→B→U}. f ((f ff ff); tt) ff; tt stands with one part marked: for a move of Opponent the subterm that is evaluated is shaded, for a move of Player its head is underlined.]
+
 <math>(\mathbb{B}</math>
 <math>\lambda f^{\mathbb{B} \to \mathbb{B} \to \mathbb{U}}</math>. <math>f((f \mathbf{ff} \mathbf{ff}); \mathbf{tt}) \mathbf{ff}; \mathbf{tt}</math>
 <math>\lambda f^{\mathbb{B} \to \mathbb{B} \to \mathbb{U}}</math>. <math>f((f \mathbf{ff} \mathbf{ff}); \mathbf{tt}) \mathbf{ff}; \mathbf{tt}</math>
@@ -1876,23 +1760,7 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-q´,Q
-
-q´,Q
-✓`,A
-
-q´,Q
-ff `,A
-
-tt`,A
-
-0`,A
-
-1`,A
-
-2`,A
-
-...
+[Diagram: three arenas, with dotted lines: q^{−,Q} — ✓^{+,A}; q^{−,Q} — tt^{+,A}, ff^{+,A}, with a wavy line tt^{+,A} ~ ff^{+,A}; q^{−,Q} — 0^{+,A}, 1^{+,A}, 2^{+,A}, …, with a wavy line between each two neighbors.]
 
 Figure 18: Question/Answer labeling on basic arenas
 If s P Œ-PlayspAq and si is an answer, it cannot be minimal in A by question-opening.
@@ -2660,6 +2528,8 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 24:33
 
+[Diagram: rows cPCF Vis_{inn}, cIA Vis; PCF Vis_{inn,wb}, IA Vis_{wb}. Red arrows +interference: cPCF → cIA; +interference: PCF → IA; +control: PCF → cPCF; +control: IA → cIA. Green arrows +innocence: Vis → Vis_{inn}; +innocence: Vis_{wb} → Vis_{inn,wb}; +well-bracketing: Vis_{inn} → Vis_{inn,wb}; +well-bracketing: Vis → Vis_{wb}.]
+
 Figure 28: The Semantic Cube
 This “Semantic Cube”, drawn in Figure 28, expresses that the conditions on strategies
 capture the behaviour generated by certain computational effects; or rather the absence
@@ -3137,119 +3007,11 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-pU
-
-⊸
-
-q`
-|
-
-✓`
-
-s{
-q´
-
-D
-
-✓`
-
-pU
-
-N
-
-v6
-
-✓
-
-⊸
-
-s{ /
-
-t|
-q´
-
-´
-
- ' '.
- 1`
-
- &- 0`
+[Diagram: three diagrams on (U ⊸ U) ⊸ N, with the events q^{−} (N); q^{+}, ✓^{−} (right U); q^{−} (left U). Figure 31, with two events ✓^{+} (left U) and the events 1^{+}, 0^{+} (N): Arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+} (first); q^{−} (left U) → ✓^{+} (second); ✓^{−} → ✓^{+} (second); q^{−} (left U) → 1^{+}; ✓^{−} → 1^{+}; ✓^{−} → 0^{+}; wavy lines ✓^{+} (first) ~ ✓^{+} (second) ~ 1^{+} ~ 0^{+} and ✓^{+} (first) ~ 0^{+}; dotted lines q^{−} (N) — q^{+}; q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+} (both); q^{−} (N) — 1^{+}, 0^{+}. Figure 32, left: Arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; q^{−} (left U) → 1^{+}; ✓^{−} → 1^{+}; dotted lines q^{−} (N) — q^{+}; q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 1^{+}. Figure 32, right: Arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; ✓^{−} → ✓^{+}; ✓^{−} → 0^{+}; dotted lines q^{−} (N) — q^{+}; q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 0^{+}.]
 
 Figure 31: A causal strategy
 
-_
-
-0
-
-⊸
-
-Uq
-
-q´
-
-_
-
-.
-
-z"
-
-⊸
-
-Uq
-
-q`
-
-t| 0
-
-N
-
-t|
-q´
-
-´
-
- "*'. `
-1
-
-✓`
-
-⊸
-
-0
-
-_ /
-s{
-
-⊸
-
-Uq
-
-q´
-
-_
-
-✓
-
-pU
-
-q`
-
 24:39
-
-t| 0
-
-N
-q´
-
-_
-
-✓´
-
-✓`
-
- "* `
-
-0
 
 Figure 32: Two augmentations of Figure 31
 
@@ -3357,119 +3119,13 @@ We say that σ is well-bracketed if ö-Unfpσq : A is well-bracketed.
 
 Vol. 20:3
 
-⊸
-
-U
-
-q`
-
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-pU
-
-U
-
-⊸
-
-$
-
-Uq
-
-q´
-
-t| 0
-
-_
-
-vs
-
-✓´
- #+
-
-t|
-q´
-_
-
-✓`
-
-0
-
-q`
-
-t| 0
-
-N
-q´
-
-q`
-
-t| 0
-
-vs
- #+
-
- "*'. `
-1
+[Diagram: two pairs of diagrams. Figure 33. Left, on U ⊸ U: arrows q^{−} → q^{+}; q^{+} → ✓^{−}; ✓^{−} → ✓^{+}; dotted lines q^{−} — q^{+}; q^{+} — ✓^{−}; q^{−} — ✓^{+}. vs Right, on (U ⊸ U) ⊢ N: arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; q^{−} (left U) → 1^{+}; ✓^{−} → 1^{+}; dotted lines q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 1^{+}. Figure 34. Left, the same diagram on U ⊸ U. vs Right, on (U ⊸ U) ⊢ N: arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; ✓^{−} → ✓^{+}; ✓^{−} → 0^{+}; dotted lines as in Figure 33, with 0^{+} for 1^{+}.]
 
 Figure 33: Matching, secured
 
-⊸
-
-$
-
-Uq
-
-N
-
-q´
-
-✓´
-
-´
-
-✓`
-
-pU
-
-U
-
-_
-
-_
-
-✓
-
-⊸
-
-U
-
 24:41
-
-t|
-q´
-
-0
-
-_ /
-s{
-
-✓`
-
-q`
-
-q´
-
-t| 0
-
-_
-
-✓´
-
-✓`
-
- "* `
-
-0
 
 Figure 34: Matching, non-secured
 
@@ -3620,143 +3276,19 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-¨
-˚
-˚
-˚
-˚
-˚
-˚
-˚
-˚
-˝
+[Diagram: the interaction of two strategies, first ⊛ second = third. First, on (B ⊸ U) ⊢ U: arrows q^{−} (right U) → q^{+} (left U); q^{+} → q^{−} (B); q^{+} → ✓^{−}; q^{−} (B) → tt^{+}; q^{−} (B) → ff^{+}; ✓^{−} → ✓^{+}; wavy line tt^{+} ~ ff^{+}; dotted lines q^{+} — q^{−} (B), ✓^{−}; q^{−} (B) — tt^{+}, ff^{+}; q^{−} (right U) — ✓^{+}. Second, on B ⊸ U: arrows q^{−} → q^{+}; q^{+} → tt^{−}; q^{+} → ff^{−}; tt^{−} → ✓^{+} (first); ff^{−} → ✓^{+} (second); wavy line tt^{−} ~ ff^{−}; dotted lines q^{−} — q^{+}, both ✓^{+}; q^{+} — tt^{−}, ff^{−}. Third, on B ⊸ U ⊢ U, all but the events of the last U in gray: arrows q^{−} → q^{r}; q^{r} → q^{l}; q^{l} → tt^{r}; q^{l} → ff^{r}; tt^{r} → ✓^{l} (first); ff^{r} → ✓^{l} (second); ✓^{l} (first) → ✓^{r} (first); ✓^{l} (second) → ✓^{r} (second); wavy line tt^{r} ~ ff^{r}; dotted lines q^{−} — both ✓^{r}; q^{r} — both ✓^{l}.]
 
-pB
-
-⊸
-
-Uq
-
-q`
-{
-
-tt`
-
-q´
-
-C
-
-✓´
-
-ff `
-
-¨
-
-)
-
-✓`
-
-¨
-
-U
-
-B
-
-‹ ˚
-˚
-‹ ˚
-*
-‹ ˚
 ‹ f ˚ Cq` qx
-‹ ˚ {
-{#
-‹ ˚ tt´
-ff ´
-‹ ˚
-‚ ˝
- &-
 
-q´
-
-‹ ˚
-(
-‹ ˚
-‹ ˚
 qr pw
-)
-‹ ˚
 ‹ “ ˚ y >ql qx %
-‹ ˚ ttr ff r
-‹ ˚
-‹ ˚
- '. ✓l  '. ✓l
-‚ ˝
-'.
-`
-
-B
-
-q´ ‹
-
-u 4
-
-˛
-
-⊸
-
-U
-
-_
-
-s{ .
-{#
-
-˛
-
-$
-
-✓`
-
- &- ✓
-
-⊸
-
-U
-
-$
-
- ✓r
 
 24:43
 
-˛
-U
-q´
-
- '. ✓
-
-‹
-‹
-‹
-‹
-‹
-‹
-‹
-‹
-‚
-r
-
 Figure 35: Example of an interaction
 Proof. Follows from the characterisation of the interaction as a pullback, whose projections
-σ∥C o
 
-Πσ
-
-τ fσ
-
-Πτ
-
-/A∥τ
+[Diagram: rows σ ∥ C, τ ⊛ σ, A ∥ τ. Arrows Π_{σ}: τ ⊛ σ → σ ∥ C; Π_{τ}: τ ⊛ σ → A ∥ τ.]
 
 are maps of event structures with symmetry [CCW19] – see Appendix D.2.1 for details.
 There is some redundancy in this statement: first, the action of p´f´q on configurations
@@ -4058,90 +3590,11 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-$
-
-U
-
-U
-q´
+[Diagram: three diagrams. First, on U ⊢ U ⊗ U: arrows q^{−} (first) → q^{+}; q^{−} (second) → q^{+}; q^{+} → ✓^{−}; ✓^{−} → ✓^{+} (first); ✓^{−} → ✓^{+} (second); dotted lines q^{+} — ✓^{−}; q^{−} (first) — ✓^{+} (first); q^{−} (second) — ✓^{+} (second). vs Second, on U ⊸ U ⊗ U: the same with a further dotted line q^{−} (first) — q^{+}. and Third, on U ⊸ U ⊗ U: the same with a further dotted line q^{−} (second) — q^{+}.]
 
 q` pw
 
-b
-
-U
-
-⊸
-
-U
-
-U
-
-q´
-
-q´
-
-u} 2(
-
 q` pw
-
-_
-
-vs
-
-✓´
-
-b
-
-U
-
-✓`
-
- '. ✓`
-
-U
-
-q´
-
-t| 0(
-
-q` pw
-
-_
-
-and
-
-✓´
- "*
-
-⊸
-
-U
-
-b
-
-U
-
-q´
-
-q´
-
-✓`
-
- '. ✓`
-
-t| 0(
-
-_
-
-✓´
- #+
-
-✓`
-
- #+
-
- '. ✓`
 
 Figure 36: Non-uniqueness of the threading pointer
 4.3.1. Symmetric monoidal category with products. On ´-arenas, we keep the definitions for
@@ -4308,78 +3761,17 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 24:51
 
-!ppX & Xq & ppX & Xq Ñ Yqq $ Y
+[Diagram: two diagrams on !((X & X) & ((X & X) → Y)) ⊢ Y. Figure 37: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → v_{0}^{−}; q_{1}^{+} → w_{1}^{−}; dotted lines q_{0}^{+} — v_{0}^{−}; q_{1}^{+} — w_{1}^{−}. Figure 38: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → v_{0}^{−}; q_{1}^{+} → w_{1}^{−}; v_{0}^{−} → q_{3}^{+}; w_{1}^{−} → q_{3}^{+}; q_{3}^{+} → q_{3,i}^{−}; q_{3}^{+} → q_{3,j}^{−}; q_{3}^{+} → u_{3}^{−}; q_{3,i}^{−} → v_{3,i}^{+}; q_{3,j}^{−} → w_{3,j}^{+}; u_{3}^{−} → u^{+}; dotted lines q_{3}^{+} — q_{3,i}^{−}, q_{3,j}^{−}; q^{−} — u^{+}.]
 
 !ppX & Xq & ppX & Xq Ñ Yqq $ Y
-
-q´
-
-q´
 
 ` ou %
 
-q0
-
-q1
-
-_
-
-_
-
-v0´
-
-nt
-q`
-0
-
-` ov &
-
-_
-
-v0´
-
-#
-
-nu
-q`
-1
-
-$
-
-_
-
-w1´
-
-w1´
-q´
-3,i
-_
-
-`
 v3,i
 
 Figure 37: The prestrategy forcev,w
 
-qx )
-
-q´
-3,j
-
  (/)0 q`
-_3
-u~ 3
-
-_
-
-u´
-3
-
-`
-w3,j
-
- '
-
-u`
 
 Figure 38: The strategy pletX,Y
 
@@ -4387,7 +3779,6 @@ Definition 4.33. Consider A an arena, and σ, τ : A causal (pre)strategies.
 We write σ Ĳ τ iff C pσq Ď C pτ q – so |σ| Ď |τ | as well – with, additionally:
 (1)
 (2)
-(3)
 (4)
 
 for all s1 , s2 P |σ|, s1 ďσ s2 iff s1 ďτ s2 ,
@@ -4434,82 +3825,7 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-r´
-8
-
-w4´
-2
-
-w6´
-2
-
-g0´
-
-g1´
-
-0`
-8
-
-✓`
-2
-
-✓`
-2
-
-✓`
-0
-
-✓`
-1
-
-_
-
-_
-
-r´
-8
-_
-
-4`
-8
-
-x ;
-
-_
-
-w6´
-3
-
-_
-
-_
-
- '
-
-_
-
-✓`
-3
-
-_
-
-_
-
-w7´
-4
-
-rl´
-2
-
-✓`
-4
-
-✓`
-2
-
-_
-
-_
+[Diagram: two diagrams. Figure 39: arrows r_{8}^{−} (upper) → 0_{8}^{+}; w4_{2}^{−} → ✓_{2}^{+} (left); w6_{2}^{−} → ✓_{2}^{+} (right); ✓_{2}^{+} (left) → r_{8}^{−} (lower); ✓_{2}^{+} (left) → w6_{3}^{−}; ✓_{2}^{+} (left) → w7_{4}^{−}; r_{8}^{−} (lower) → 4_{8}^{+}; w6_{3}^{−} → ✓_{3}^{+}; w7_{4}^{−} → ✓_{4}^{+}; wavy lines r_{8}^{−} (upper) ~ w4_{2}^{−} ~ w6_{2}^{−}; r_{8}^{−} (lower) ~ w6_{3}^{−} ~ w7_{4}^{−}. Figure 40: arrows g_{0}^{−} → ✓_{0}^{+}; g_{1}^{−} → ✓_{1}^{+}; ✓_{1}^{+} → rl_{2}^{−}; rl_{2}^{−} → ✓_{2}^{+}; wavy line g_{0}^{−} ~ g_{1}^{−}. In both, a dotted line goes beside each arrow from a move to its answer.]
 
 Figure 39: Beginning of cell0
 
@@ -4821,97 +4137,18 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-Ñ
-
-U
-
-Ñ
-
-U
-
-U
-
-pU Ñ
+[Diagram: two diagrams. Figure 42, on U → U → U: arrows q^{−} → q^{+} (first U); q^{+} (first U) → ✓^{−} (first U); ✓^{−} (first U) → q^{+} (second U); q^{+} (second U) → ✓^{−} (second U); ✓^{−} (second U) → ✓^{+}; dotted lines q^{−} — each q^{+}, ✓^{+}; each q^{+} — its ✓^{−}; in gray a second copy of q^{+} → ✓^{−} (first U) with an arrow from q^{−} and a wavy line to the first. Figure 43, on (U → U → U) → U: arrows q^{−} → q^{+}; q^{+} → q^{−} (first U); q^{+} → q^{−} (second U); q^{+} → ✓^{−}; q^{−} (first U) → ✓^{+} (first U); q^{−} (second U) → ✓^{+} (second U); ✓^{−} → ✓^{+} (last U); dotted lines beside the arrows from a question, and q^{−} (last U) — ✓^{+} (last U); in gray a second ✓^{+} (second U) with arrows from both q^{−} and a wavy line to the first.]
 
 24:57
 
-Ñ Uq Ñ
-
-U
-
-U
-
-q´
-q` nu
-_
-
-✓´
-
-$
-
 q` ov
 
-&
-
-q´
-
-_
-
-✓´
-
-q`
- #+ `
-q
-_
-
-✓
-
 q´ pw
-
-´
-
- %,
-
-✓
-
-`
 
 λxU y U . newref r:“ 0 in
 Figure 42:
 assume piszero !rq; x; r:“ tt
 ∥ assume pnot piszero !rqq; y
-
-_
-
-✓
-
-`
-
-(
-
-t|
-q´
- '
-
-K
-
-✓
-
-`
-
-0
-s
-
-✓`
-
-w 7
-
-_
-
-✓´
- (
-
-✓`
 
 λf UÑUÑU . newref r:“ 0 in
 Figure 43:
@@ -5115,50 +4352,9 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-U1 Ñ pU2 Ñ U3 q Ñ U4 Ñ U5
-q´
-5
-q`
-1
-q`
-3
-✓´
-1
-q´
-2
-q`
-4
-✓´
-4
-✓`
-2
+[Diagram: two diagrams. Left, a play on U_{1} → (U_{2} → U_{3}) → U_{4} → U_{5}, from top to bottom: q_{5}^{−}, q_{1}^{+}, q_{3}^{+}, ✓_{1}^{−}, q_{2}^{−}, q_{4}^{+}, ✓_{4}^{−}, ✓_{2}^{+}, with dotted lines q_{5}^{−} — q_{1}^{+}, q_{3}^{+}, q_{4}^{+}; q_{1}^{+} — ✓_{1}^{−}; q_{3}^{+} — q_{2}^{−}; q_{2}^{−} — ✓_{2}^{+}. Right: arrows ✓_{1}^{−} → q_{4}^{+}; q_{2}^{−} → q_{4}^{+}; ✓_{1}^{−} → ✓_{2}^{+}; ✓_{4}^{−} → ✓_{2}^{+}; dotted lines q_{5}^{−} — q_{1}^{+}, q_{3}^{+}, q_{4}^{+}; q_{1}^{+} — ✓_{1}^{−}; q_{3}^{+} — q_{2}^{−}; q_{4}^{+} — ✓_{4}^{−}; q_{2}^{−} — ✓_{2}^{+}.]
 
-q´
-5
-q`
-1
-
-q`
-3
-
-`
 3) 5>18 q4
-
-✓´
-1
-
-q´
-2
-
-✓´
-4
-
-)
-
-✓`
-2
-
-u~ 3
 
 Figure 44: Example of definability of plays in IA
 side of Figure 44, very much like a causal strategy. It is directly this diagram that Ghica and
@@ -5286,212 +4482,17 @@ To define parallel innocence, our first step is to introduce a formal notion of 
 
 24:62
 
-¨
-
 Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-pU
-
-⊸
-
-˚
-˚
-˚
-˚
-gcc ˚
-˚
-2
-˚
-˚ q´ u}
-˝ _
-
-⊸
-
-Uq
-
-˛
-
-N
-
-‹
-
-q`
-
-u~ 3
-
-q´ ‹
-‹
-
-_
-
-✓
-
-
-
-´
-
- !)'. 1`
-
-✓`
-
-$
-pU ⊸ Uq ⊸ N
-’
-’
-’
-’
-’
-’
-q´
-’
-’
-&
-3
-
-‹
-‹ Ě
-‹
-’
-3
-‹
-’
-’
-´ u~
-‹
-’
-’
-q
-’
-‚
-_
-’
-’
-% 
-
-q`
-
-u~
-
-pU ⊸ Uq ⊸ N
-
-,
-u~
-q´
-
-3
-
-q`
-
-u~ 3
-
-pU ⊸ Uq
-
-q´
-
-,
-
-q`
-
-⊸
-
-u~ 3
-
-_
-
-✓´
- &- 1`
-
-✓`
-
-,
-N /
-/
-
-/
-/
-/
-.
-
-q´ /
-/
-/
-
-/
-/
-/
-/
-/
-/
-/
-!* ` /
-1 -
+[Diagram: gcc of a strategy ⊇ three chains, all on (U ⊸ U) ⊸ N. The strategy: arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; q^{−} (left U) → 1^{+}; ✓^{−} → 1^{+}; dotted lines q^{−} (N) — q^{+}; q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 1^{+}. First chain: q^{−} (N) → q^{+} → q^{−} (left U) → ✓^{+}. Second chain: q^{−} (N) → q^{+} → q^{−} (left U) → 1^{+}. Third chain: q^{−} (N) → q^{+} → ✓^{−} → 1^{+}. Each chain keeps the dotted lines between its events.]
 
 Figure 45: Maximal grounded causal chains of a causal strategy
-!pU
 
-&
-
-$
-
-Uq
-
-!pU
-
-U
-
-&
-
-∥
-
-Uq
-
-U
-
-q´
-pw
-q`
-0
-_
-
-✓´
-0
-
-'
-
-q`
-1
-
-q´
-
-s{ /
+[Diagram: two diagrams. Left, on !(U & U) ⊢ U: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → ✓_{0}^{−}; q_{1}^{+} → ✓_{1}^{−}; ✓_{0}^{−} → ✓^{+}; ✓_{1}^{−} → ✓^{+}; dotted lines q_{0}^{+} — ✓_{0}^{−}; q_{1}^{+} — ✓_{1}^{−}; q^{−} — ✓^{+}. Right, on !(U & U) ∥ U: black arrows q^{−} → q_{0}^{r}; q_{0}^{r} → ✓_{1}^{l}; ✓_{1}^{l} → ✓^{r}; black dotted lines q^{−} — q_{0}^{r}, ✓^{r}; in gray q_{1}^{r}, ✓_{0}^{l} and the arrows q^{−} → q_{1}^{r}; q_{0}^{r} → ✓_{0}^{l}; q_{1}^{r} → ✓_{1}^{l}; ✓_{0}^{l} → ✓^{r}.]
 
 qr0 ov
-_
-
-_
-
-✓l0
-
-✓´
-1
-
-&
-
-qr1
- $,
-
-sz -
-
-_
-
-✓l1
-
- #+(/ `
-✓
-
- $,)/ ✓r
 
 Figure 46: A typical pre-innocent strategy
 
@@ -5528,73 +4529,9 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-¨
-pU
-
-⊸
-
-Uq
-
-q`
-_
-
-✓`
-
-t} 1
-
-✓´
-
-⊸
-
-u~ 3
-
-N
-q´
-P
+[Diagram: a chain ∈ gcc of a strategy, both on (U ⊸ U) ⊸ N. The chain: q^{−} (N) → q^{+} → ✓^{−} → ✓^{+} (left U), with dotted lines q^{−} — q^{+} — ✓^{−}; the dotted line at ✓^{+} leads to no event. The strategy: arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; ✓^{−} → ✓^{+}; ✓^{−} → 0^{+}; dotted lines q^{−} (N) — q^{+}; q^{+} — q^{−} (left U); q^{+} — ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 0^{+}.]
 
 24:63
-
-˛
-
-˚ pU ⊸ Uq ⊸ N ‹
-‹
-˚
-‹
-˚
-´
-˚
-q ‹
-‹
-˚
-‹
-˚
-u~ 3
-gcc ˚
-‹
-`
-q
-‹
-˚
-_
-‹
-˚
-
-‹
-˚ ´ u} 2
-´
-‹
-˚ q
-✓
-‚
-˝ _ 1
-}
-t
-)
-!
-`
-`
-✓
-0
 
 Figure 48: A gcc of a non-visible strategy, losing its pointer
 5.2.2. Visibility. The problem arises as non-stability of pre-innocence under composition. A
@@ -5753,119 +4690,17 @@ Then, τ d σ : A $ C is also visible.
 
 24:66
 
-¨
-U
-
-˚
-˚
-˚
-˚
 ˚ q` pw (
-˚
-˚ _
-˚ ´
-˚✓
-˚
-˚
-˝
 
 Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-⊸
+[Diagram: the composition of two strategies, first ⊙ second = third. First, on U ⊸ U ⊸ U: arrows q^{−} → q^{+} (first U); q^{−} → q^{+} (second U); q^{+} (first U) → ✓^{−} (first U); q^{+} (second U) → ✓^{−} (second U); ✓^{−} (first U) → ✓^{+}; ✓^{−} (second U) → ✓^{+}. Second, on U ⊸ U ⊸ U ⊢ (U ⊸ U ⊸ U) ⊸ U: arrows q^{−} (last U) → q^{+} (third U); q^{−} (last U) → q^{+} (sixth U); q^{+} (third U) → q^{−} (first U); q^{+} (third U) → q^{−} (second U); q^{+} (third U) → ✓^{−} (third U); q^{+} (sixth U) → q^{−} (fourth U); q^{+} (sixth U) → q^{−} (fifth U); q^{−} (first U) → ✓^{+} (first U); q^{−} (second U) → ✓^{+} (second U); q^{−} (fourth U) → ✓^{+} (first U); q^{−} (fifth U) → ✓^{+} (second U); q^{−} (fourth U) → ✓^{+} (fourth U); ✓^{−} (third U) → ✓^{+} (fourth U). Third, on (U ⊸ U ⊸ U) ⊸ U: arrows q^{−} (last U) → q^{+}; q^{+} → q^{−} (first U); q^{+} → q^{−} (second U); q^{−} (first U) → ✓^{+}; q^{−} (second U) → ✓^{+}. Dotted lines join each move to the move that justifies it.]
 
-⊸
-
-U
-
-˛
-U
-
-¨
-
-U ⊸ U ⊸ U $ pU ⊸ U ⊸ Uq ⊸ U
-
-‹
-
-q`
-_
-
-✓´
-
-t| 0
-
-˚
-˚
-˚
-‹ ˚
-'
-‹ ˚
 q` pw
-‹ ˚
-‹d˚
 ‹ ˚ sz .
-x ; _
-‹ ˚ q´ q´ ✓´ q´ s{
-‹ ˚ _
-_
-˚ 
- #+'. ` ‹
-% _
 ✓ ‚ ˝ ✓` pw ( ✓` qx )
-✓`
-
-˛
-
-¨
-
-pU ⊸ U ⊸ Uq ⊸ U
-
-˛
-
-‹
-
-q´ ‹
-‹
-
-q`
-q´
-
-y >
-
-y =
-
-˚
-‹
-˚
-´ ‹
-q
-˚
-‹
-‹ ˚
-‹
-y =
-‹ ˚
-‹
-`
-q
-‹ ˚
-‹
-‹“˚
-‹
-‹ ˚ ´ s{ . ´ y =
-‹
-‹ ˚q
-‹
-‹ ˚ _ ; q
-‹
-‹ ˚  x
-‹
-‚ ˝ ✓`
-‚
-
-q´ ‹
-‹
 
 Figure 49: Failure of preservation of pre-innocence under composition
 Proof. We prove by induction on ρ that for all ρ P gccpτ f σq, Bτ fσ pρq P C pA ∥ B ∥ Cq. If
@@ -5907,52 +4742,18 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-U ⊸ U ⊸ U $ pU ⊸ U ⊸ Uq ⊸ U
-
-q
-qσ ry
-
-+
-
-_
-'
+[Diagram: three diagrams. Left, on U ⊸ U ⊸ U ⊢ (U ⊸ U ⊸ U) ⊸ U, black arrows q^{−} (last U) → q^{τ} (sixth U); q^{τ} → q^{−} (fourth U); q^{τ} → q^{−} (fifth U); q^{−} (fourth U) → ✓^{τ} (first U); q^{−} (fifth U) → ✓^{τ} (second U); ✓^{τ} (first U) → ✓^{σ}; ✓^{τ} (second U) → ✓^{σ}; ✓^{σ} → ✓^{τ} (fourth U); in gray q^{τ} (third U) and two q^{σ} with the arrows q^{−} → q^{τ}; q^{τ} → q^{σ} (first U); q^{τ} → q^{σ} (second U); each q^{σ} → the ✓^{τ} below it; dotted lines to the justifying moves, among them q^{−} (fourth U) — ✓^{τ} (fourth U). Right, two pictures of a chain that forks into two chains, upper and lower: causal arrows run to the right; red steps to the left and blue arcs to the left alternate along each chain. In the upper picture both branches go back through the fork; in the lower one a blue arc from the upper branch and a blue arc from the fork jump back to points of the common chain.]
 
 ✓τ pw
-
-qσ
 
 τ ou %
 
-v6
-
-q´
-
-_
-'
-
-ry +
-
-q´
-
-w 8
-
-qτ
-
-✓τ pw
-
-w 8
-
-q´
-
 ‚ q  ,2 
 
-
 q
 
-
 q
 
-‚ `  ,2
 m
 
  ,2
@@ -5972,62 +4773,19 @@ m
 
  ,2
 
-✓
-
 Figure 50: Illegal causal merge
-
-m  ,2 ‚
-
-m
-]
-
-
-
-]
-
-q  ,2 ‚
-
-
-q
-
-‚W
-q
-
-τ
-
-q  ,2 ‚
-
-
-q
-
- ,2 
-
-q
 
 ‚ q  ,2 
 
- '
-
-
 q
 
 MAJ‚
 
- )&- ✓σ
-
-~ 
 ,2
 
 MAJ‚
 
 24:67
-
-]
-
-m
-]
-
-m  ,2 ‚
 
 Figure 51: Merging paths in G
 
@@ -6072,30 +4830,12 @@ merge. These two causal chains ρ1 and ρ2 may be completed to κ1 _ m, κ2 _ m 
 such that ρi consists exactly of the events of κi occurring in A or C. Necessarily, the greatest
 visible events of κ1 and κ2 are m1 and m2 respectively. Call n the least common event of
 κ1 _ m and κ2 _ m above m1 and m2 (which might not be m). The situation is:
- ,2
 
-m1  ,2
+[Diagram: rows …, m_{1}, …, κ_{n}^{1}; n, …, m; …, m_{2}, …, κ_{p}^{2}. Arrows … → m_{1}; m_{1} → …; … → κ_{n}^{1}; κ_{n}^{1} → n; … → m_{2}; m_{2} → …; … → κ_{p}^{2}; κ_{p}^{2} → n; n → …; … → m.]
 
- ,2 1
-κ
-
-n
-
-z" 
-,2
 E<Gn
- ,2
-
-m2  ,2
-
- ,2
-
-m
 
  ,2 2
-κ
-
-p
 
 with m1 , m2 and m visible, and no one visible in between. We reason on the polarity of n in
 τ f σ. By Lemma 4.22 and since arenas are forestial, it cannot be negative, so its polarity
@@ -6111,52 +4851,17 @@ gccpσq ,
 respectively xκ1ďn yσ _ nσ and xκ2ďp yσ _ nσ , with xκ1ďn yσ and xκ2ďp yσ distinct as they
 respectively contain κ1n and κ2p . Since σ is pointed, xκ1ďn yσ X xκ2ďp yσ ‰ H, so κ1 X κ2 ‰ H as
 well. Call m1 the greatest common event of κ1 and κ2 , necessarily below m1 and m2 , then:
-κ1
 
-A:E i`1
-
-κ11  ,2
-
- ,2 1
-κ
-
-i´1
-
- ,2
-
- ,2
-
- ,2
+[Diagram: rows κ_{i+1}^{1}, …, m_{1}, …, κ_{n}^{1}; κ_{1}^{1}, …, κ_{i−1}^{1}, m^{′}, n^{l}, …, m; κ_{i+1}^{2}, …, m_{2}, …, κ_{p}^{2}. Arrows κ_{1}^{1} → …; … → κ_{i−1}^{1}; κ_{i−1}^{1} → m^{′}; m^{′} → κ_{i+1}^{1}; κ_{i+1}^{1} → …; … → m_{1}; m_{1} → …; … → κ_{n}^{1}; κ_{n}^{1} → n^{l}; m^{′} → κ_{i+1}^{2}; κ_{i+1}^{2} → …; … → m_{2}; m_{2} → …; … → κ_{p}^{2}; κ_{p}^{2} → n^{l}; n^{l} → …; … → m.]
 
 m1  ,2
 
  ,2 1
-κ
 
-n
-
-w!
 l  ,2
 =G
-Gn
-
-m1
-}$
-
-κ2i`1  ,2
-
- ,2
-
-m2  ,2
-
- ,2
-
-m
 
  ,2 2
-κ
-
-p
 
 assuming w.l.o.g. that κ1ďi “ κ2ďi (changing the beginning of κ2 if required). Summing up
 some properties, ξ 1 “ κ1i`1 . . . κ1n and ξ 2 “ κ2i`1 . . . κ2p are disjoint. This entails the σ-views
@@ -6311,6 +5016,8 @@ Vol. 20:3
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 24:71
+
+[Diagram: rows with the columns A ⊢ B, B ⊢ C, A ⊢ C: O P P; O O O; P O P. Arrows c^{+}: O P P → O O O; c^{−}: O O O → O P P; a^{−}: O O O → P O P; a^{+}: P O P → O O O; b^{r}: O P P → P O P; b^{l}: P O P → O P P.]
 
 Figure 52: State diagram for sequential interactions
 Proof. Prefix-closure and receptivity are clear. Determinism is immediate from Lemma 6.3
@@ -6631,127 +5338,11 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-1 q´
-
-_
-
-3 q´
-0,0
-
-_
-
-4 ✓`
-0,0
-
-s{ .
-
-2 q`
-0
-
-q´
-
-_
-
- '. 7 ´
-✓0
-_
-
-5 q´
-0,1
-
-_
-
-6 ✓`
-0,1
-9 q´
-1,0
-
-_
-
-t} 1
-
-10 ✓`
-1,0
-
-8 q`
-1
-
-_
-
-11 q´
-1,1
-
-_
-
-12 ✓`
-1,1
-
-!*
-
-y >
-
-13 ✓´
-1,1
-
-_
-
-q`
-0
-
-t| 0
-
-]
-
-q´
-0,0
-
-q´
-0,1
-
-✓`
-0,0
-
-✓`
-0,1
-
-]
-
-]
-
-$
-
-✓´
-0
+[Diagram: two diagrams. Figure 54, with the numbers 1 to 14 on the events: arrows 1 q^{−} → 2 q_{0}^{+}; 2 → 3 q_{0,0}^{−}; 2 → 5 q_{0,1}^{−}; 2 → 7 ✓_{0}^{−}; 3 → 4 ✓_{0,0}^{+}; 5 → 6 ✓_{0,1}^{+}; 7 → 8 q_{1}^{+}; 8 → 9 q_{1,0}^{−}; 8 → 11 q_{1,1}^{−}; 8 → 13 ✓_{1,1}^{−}; 9 → 10 ✓_{1,0}^{+}; 11 → 12 ✓_{1,1}^{+}; 13 → 14 tt^{+}; dotted lines 1 — 2, 8, 14; 2 — 3, 5, 7; 8 — 9, 11, 13, and beside each arrow from a question to its answer. Figure 55: arrows q^{−} → q_{0}^{+}; q_{0}^{+} → q_{0,0}^{−}; q_{0}^{+} → q_{0,1}^{−}; q_{0}^{+} → ✓_{0}^{−}; ✓_{0}^{−} → q_{1}^{+}; q_{1}^{+} → q_{1,0}^{−}; q_{1}^{+} → q_{1,1}^{−}; q_{1}^{+} → ✓_{1}^{−}; ✓_{1}^{−} → tt^{+}; q_{0,0}^{−} → ✓_{0,0}^{+}; q_{0,1}^{−} → ✓_{0,1}^{+}; q_{1,0}^{−} → ✓_{1,0}^{+}; q_{1,1}^{−} → ✓_{1,1}^{+}; dotted lines q^{−} — q_{0}^{+}, tt^{+}, q_{1}^{+} and beside the arrows from questions.]
 
 ) 18 q`
-1
-]
-y >
 
 tt` fm 
-
-q´
-1,0
-
-q´
-1,1
-
-✓`
-1,0
-
-✓`
-1,1
-
-]
-
-]
-
-$
-
-✓´
-1
-
-14 tt`
 
 Figure 54: Innocence witness for Figure 16
 
@@ -6909,154 +5500,15 @@ replicable moves. So we quotient them out via the following variation.
 
 Vol. 20:3
 
-¨
-
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-U
+[Diagram: ∫ first = ∫ second = {third}, on U ⊸ U ⊸ U. First: arrows q^{−} → q^{+} (first U) → ✓^{−} (first U) → q^{+} (second U) → ✓^{−} (second U) → ✓^{+}. Second: arrows q^{−} → q^{+} (first U); q^{−} → q^{+} (second U); q^{+} (first U) → ✓^{−} (first U); q^{+} (second U) → ✓^{−} (second U); ✓^{−} (first U) → ✓^{+}; ✓^{−} (second U) → ✓^{+}. Third, only dotted lines: q^{−} — q^{+} (first U), q^{+} (second U), ✓^{+}; each q^{+} — its ✓^{−}. The first two have the same dotted lines.]
 
-˚
-˚
 ` ou %
-ż ˚
-˚ q_
-˚ ´
-˚✓
-˚
-˚
-˚
-˝
 
-⊸
-
-U
-
-⊸
-
-U
-
-˛
-
-¨
-
-U
-
-⊸
-
-⊸
-
-U
-
-q´ ‹
-
-˚
-‹
-˚
-‹ ż ˚
-‹
-˚
-‹
 ˚ ` pw (
-‹“ ˚q
-‹
-˚ _
-‹
-˚ ✓´
-‹
-˚
-‚
-˝
-
- %, q`
-_
-
-✓´
-
- &-
-
-✓`
-
-U
-
-˛
-
-t| 0
-
-_
-
-✓´
- #+'.
-✓
-
-,
-⊸
-
-‹
-‹
-‹
-‹
-‹“
-‹ ’
-‹ ’
-’ q`
-‹ ’
-’
-’
-‚ ’
-’
-’
-`
-%
-
-q´ ‹
-q`
-
-$
-’
-U
-’
-’
-’
-’
-’
-’
-’
-’
-&
 
 24:79
-
-✓´
-
-U
-
-⊸
-
-U /
-/
-
-/
-/
-/
-/
-/
-/
-q´ /
-.
-q`
-✓´
-
-/
-/
-/
-/
-/
-/
-/
--
-
-✓` /
-/
 
 Figure 56: Quotienting out evaluation order
 Definition 7.2. Let A be an arena. The set of positions on A, ranged over by x, y, . . . , is:
@@ -7100,107 +5552,11 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-¨
-
-˛
-⊸
-
-U
-˚
-˚
-˚
-˚
-˚
-˚
-˚
-˚ q´ sz ˝ _
+[Diagram: the composition of two strategies, first ⊙ second = third. First, on U ⊸ U ⊢ N: arrows q^{−} (N) → q^{+}; q^{+} → q^{−} (left U); q^{+} → ✓^{−}; q^{−} (left U) → ✓^{+}; ✓^{−} → ✓^{+}; ✓^{−} → 0^{+}; dotted lines q^{+} — q^{−} (left U), ✓^{−}; q^{−} (left U) — ✓^{+}; q^{−} (N) — 0^{+}. Second, on U ⊸ U: arrows q^{−} → q^{+}; q^{+} → ✓^{−}; ✓^{−} → ✓^{+}; dotted lines q^{−} — q^{+}; q^{+} — ✓^{−}; q^{−} — ✓^{+}. Third, on N: q^{−} alone.]
 
  rz ,
-`
 
-✓
-
-$
-
-U
-q_`
-
-
-✓´
-
-s{ .
-
-¨
-
-N
-
-U
-
-‹
-‹
-q´ ‹
-‹
-‹
-‹
-‹
-‹
-‚
-
-˚
-˚
-˚
 ˚ ` sz ˚ q_
-˚ 
-˚ ´
-˝✓
-
- #+ `
-
-0
-
-d
-
-˛
-
-⊸
-
- %,
-
-¨
-
-˛
-
-U
-
-N
-
-‹
-q´ ‹
-‹
-‹
-‹
-‹
-‹
-‚
-
-˚ ´‹
-˚q ‹
-˚
-‹
-˚
-‹
-˚
-‹
-˚
-‹
-˚
-‹
-˝
-‚
-
-“
-
-✓`
 
 Figure 57: Deadlocking composition of causal strategies
 by restricting to well-bracketed causal strategies, ensuring that an interaction producing a
@@ -7320,61 +5676,22 @@ an immediate causal incompatibility between p1 and p2 . In other words we have p
 p2 Ÿ p1 , and we use p1 Ÿσ p2 and p2 Ÿτ p1 to indicate the origin of the causal constraint.
 Finally, we apply the same conventions for polarity of elements of φ as in Section 4.2.6.
 The first observation (skipped here) is that w.l.o.g., the polarities are as in
-Ÿσ
 
-pr1 g
-
-' l
-p2 ,
-
-Ÿτ
+[Diagram: rows p_{1}^{r}, p_{2}^{l}. Arrows ◁_{σ}: p_{1}^{r} → p_{2}^{l}; ◁_{τ}: p_{2}^{l} → p_{1}^{r}.]
 
 where both occur in B but not minimal in B – so we may take jppi q “ pjpli q, jpri qq. By
 Lemma 7.5, l1 and jpl2 q are comparable for σ; while r2 and jpr1 q are comparable for τ . If
 p1 Ÿσ jpp2 q or p2 Ÿτ jpp1 q, then we respectively have one of the cycles:
-Ÿσ
 
-1 jpp2 qr
-
-pr1 f
-
-Ÿτ
-
-$
-
-Ÿσ
-
-pl2
-
-pr1 d
-
-or
-
-2
-
-Ÿσ
-
-Ÿτ
-
-& l
-p
-
-jpp1 ql q Ÿτ
+[Diagram: two cycles. Left: rows j(p_{2})^{r}; p_{1}^{r}, p_{2}^{l}. Arrows ◁_{σ}: p_{1}^{r} → j(p_{2})^{r}; ◁_{τ}: j(p_{2})^{r} → p_{2}^{l}; ◁_{τ}: p_{2}^{l} → p_{1}^{r}. or Right: rows p_{1}^{r}, p_{2}^{l}; j(p_{1})^{l}. Arrows ◁_{σ}: p_{1}^{r} → p_{2}^{l}; ◁_{τ}: p_{2}^{l} → j(p_{1})^{l}; ◁_{σ}: j(p_{1})^{l} → p_{1}^{r}.]
 
 so simple deadlocks between p1 and jpp2 q; or between jpp1 q and p2 . The cumulative depth in
 B has decreased. The case p1 “ jpp2 q or p2 “ jpp1 q is easily discarded.
 The last case has jpp2 q Ÿσ p1 and jpp1 q Ÿτ p2 . But p1 has polarity r, so by Lemma 5.8 the
 only immediate dependency in σ of l1´ is jpl1 q. So jpp2 q Ÿσ p1 factors as jpp2 q Ÿσ jpp1 q Ÿσ p1 .
 Symmetrically jpp1 q Ÿτ jpp2 q, so we have:
-Ÿτ
 
-jpp1 q
-
-%
-
-jpp2 q ,
-e
-Ÿσ
+[Diagram: rows j(p_{1}), j(p_{2}). Arrows ◁_{τ}: j(p_{1}) → j(p_{2}); ◁_{σ}: j(p_{2}) → j(p_{1}).]
 
 closer to the root of the arena. Repeating this we eventually hit an impossible simple deadlock
 with a minimal event in B, finally exposing the contradiction. So visibility structures the
@@ -7754,67 +6071,18 @@ Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-pU ⊸ Uq ⊸ U ⊸ U ⊸ U
-
-q´
-
-nu
-q`
-1
-
-t| 0
-
-$
-
-q`
-_
-
- '. q`
-
-s{ /
-
-q´
-
-✓´
-
-s{ /
-
-2
+[Diagram: a diagram on (U ⊸ U) ⊸ U ⊸ U ⊸ U. Arrows in black: q_{1}^{+} (second U) → q^{−} (first U); q^{−} (first U) → q_{2}^{+} (third U); in gray: q^{−} (last U) → q_{1}^{+}; q^{−} (last U) → q^{+} (fourth U); q^{+} (fourth U) → ✓^{−} (fourth U); ✓^{−} (fourth U) → q_{2}^{+}; dotted lines q_{1}^{+} — q^{−} (first U); q^{−} (last U) — q_{1}^{+}, q_{2}^{+}.]
 
 Figure 58: Non-locality of argument sub-strategies
 Definition 7.13. Consider A an arena, and σ : A parallel innocent.
 We say that σ is causally well-bracketed iff it satisfies the two conditions below:
 wb-threads: for every ρ P gccpσq, ρ is well-bracketed in the sense of Definition 3.2,
 globular: for a diagram in σ with X “ tm1 , . . . , mn u and Y “ tn1 , . . . , np u disjoint
-`
 
-5 6? m1
+[Diagram: rows m_{1}^{+}, …, m_{n}^{−}; m_{0}^{−}, m^{+}; n_{1}^{+}, …, n_{p}^{−}. Arrows m_{0}^{−} → m_{1}^{+}; m_{1}^{+} → …; … → m_{n}^{−}; m_{n}^{−} → m^{+}; m_{0}^{−} → n_{1}^{+}; n_{1}^{+} → …; … → n_{p}^{−}; n_{p}^{−} → m^{+}.]
 
-m´
-0
-
- ,2
-
- ,2
-
-( ` 
-,2
-n
-
-m´
-n
-
- ,2 ´
-n
-
-(
-`
 6?
 5m
-
-p
-
-1
 
 then every question in X (resp. Y ) is answered in X (resp. Y ).
 The Question/Answer labeling is implicitly imported from |A| to |σ| via Bσ – likewise,
@@ -7823,50 +6091,12 @@ We call such a diagram a globule. This bans directly behaviours as in Figure 58.
 Player can merge parallel threads, and only if he is responsible for the fork (by parallel
 innocence). So, polarities in the definition of globules are not restrictive. One can further
 observe that globules always have Question/Answer assignments as in
-`,Q
 
-0 4< m1
-
-m´
-0
-
- "* `,Q
-
-n1
-
- ,2
-
-m´,A
-2
-
- ,2
-
- ,2 ´,A
-
- ,2
-
-n2
-
-`,Q
-m2n´1
-
- ,2
-
- ,2 ´,Q
+[Diagram: rows m_{1}^{+,Q}, m_{2}^{−,A}, …, m_{2n−1}^{+,Q}, m_{2n}^{−,A}; m_{0}^{−}, m^{+}; n_{1}^{+,Q}, n_{2}^{−,A}, …, n_{2p−1}^{−,Q}, n_{2p}^{+,A}. Arrows m_{0}^{−} → m_{1}^{+,Q}; m_{1}^{+,Q} → m_{2}^{−,A}; m_{2}^{−,A} → …; … → m_{2n−1}^{+,Q}; m_{2n−1}^{+,Q} → m_{2n}^{−,A}; m_{2n}^{−,A} → m^{+}; m_{0}^{−} → n_{1}^{+,Q}; n_{1}^{+,Q} → n_{2}^{−,A}; n_{2}^{−,A} → …; … → n_{2p−1}^{−,Q}; n_{2p−1}^{−,Q} → n_{2p}^{+,A}; n_{2p}^{+,A} → m^{+}; a dotted line joins each question to the answer after it.]
 
  ,2 `,A
 
- ,2
-
-n2p´1
-
-´,A
 m2n
-
- "* `
-0 4< m
-
-n2p
 
 Indeed, if m1 was an answer, it would be maximal in σ (by Lemma A.7, as answers are
 maximal in A) and the merge would be impossible. So m1 is a question, and by globular it has
@@ -7932,32 +6162,14 @@ from PCF types, no conflicting events can be related by a symmetry, contradictio
 So condition wb-threads of Definition 7.13 is automatic, even without assuming wellbracketing. However, condition globular is not automatic as illustrated by Figure 58.
 We shall now prove globular on complete augmentations of well-bracketed innocent
 strategies. Intuitively, the reason is simple. Consider a globule
- ,2
+
+[Diagram: rows a_{1}^{+}, …, a_{n}^{−}; a_{0}^{−}, a^{+}; b_{1}^{+}, …, b_{p}^{−}. Arrows a_{0}^{−} → a_{1}^{+}; a_{1}^{+} → …; … → a_{n}^{−}; a_{n}^{−} → a^{+}; a_{0}^{−} → b_{1}^{+}; b_{1}^{+} → …; … → b_{p}^{−}; b_{p}^{−} → a^{+}.]
 
  ,2 ´
 
- ' ` 
-,2
-b
-
  ,2 ´
-
-`
 
 8 7A a1
-
-a´
-0
-
-1
-
-an
-
- '
-`
-9 7Ba
-
-bp
 
 in xσ . As xσ is complete, every question is eventually answered. But after the merge, it
 is too late for questions in the ai s and bj s: if some b such that a ě b answers ai then by
@@ -7994,37 +6206,12 @@ a2 R y, this means q2 is answered twice in xσ , which contradicts answer-linear
 Using that, we may now formalize and complete the intuitive argument above.
 Lemma 7.16. For σ : JAK well-bracketed innocent and xσ P C pσq complete, xσ is globular.
 Proof. Consider a globule in xσ , i.e. a diagram
-`
 
-m´
-0
-
-- 3: m1
-
- ,2
+[Diagram: rows m_{1}^{+}, …, m_{n}^{−}; m_{0}^{−}, m^{+}; n_{1}^{+}, …, n_{p}^{−}. Arrows m_{0}^{−} → m_{1}^{+}; m_{1}^{+} → …; … → m_{n}^{−}; m_{n}^{−} → m^{+}; m_{0}^{−} → n_{1}^{+}; n_{1}^{+} → …; … → n_{p}^{−}; n_{p}^{−} → m^{+}.]
 
  $, `  ,2
-n
-1
-
- ,2
-
-m´
-n  $,
-
- ,2 ´
-n
-
-`
-
-- 3: m
-
-p
 
 with X “ tm1 , . . . , mn u and Y “ tn1 , . . . , np u disjoint. Seeking a contradiction, consider
-´
-`
-´
 mQ
 i P X unanswered in X. First, we consider q “ jpm q. Since σ is visible, q appears in
 ´
@@ -8173,86 +6360,17 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-pU
+[Diagram: two diagrams. Figure 59, on !((U & U) & ((U & U) → U)) ⊢ U: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → ✓_{0}^{−}; q_{1}^{+} → ✓_{1}^{−}; ✓_{0}^{−} → q_{3}^{+}; ✓_{1}^{−} → q_{3}^{+}; q_{3}^{+} → q_{3,0}^{−} (first); q_{3}^{+} → q_{3,0}^{−} (second); q_{3}^{+} → ✓_{3}^{−}; each q_{3,0}^{−} → the ✓_{3,0}^{+} below it; ✓_{3}^{−} → ✓^{+}; wavy line q_{3,0}^{−} (first) ~ q_{3,0}^{−} (second); dotted lines q_{3}^{+} — both q_{3,0}^{−}; q^{−} — ✓^{+}. Figure 60, on (U → U) → U: arrows q^{−} → q_{0}^{+}; q_{0}^{+} → q_{0,i}^{−}; q_{0}^{+} → q_{0,j}^{−}; q_{0,i}^{−} → ✓_{0,i}^{+}; q_{0,j}^{−} → ✓_{0,i}^{+}; dotted lines q^{−} — q_{0}^{+}; q_{0}^{+} — q_{0,i}^{−}, q_{0,j}^{−}; q_{0,i}^{−} — ✓_{0,i}^{+}.]
 
-!ppU & Uq & ppU & Uq Ñ Uqq $ U
-
-Ñ
-
-Ñ
-
-Uq
-
-q´
 nt #
-q`
-0
-_
-
-✓´
-0
-
-✓´
-1
-
-_
-
-✓`
-3,0
-
-qx )
-
-q´
-3,0
-_
-
-✓`
-3,0
-
-ry
-q´
-0,i
-
- (/)0 q`
-_3
-u~ 3
-
-✓´
-3
-
-U
-q´
 
 nu $
-q`
-1
-_
-
-q´
-3,0
 
 24:91
 
-+
-
-q´
-0,j
-
 x :
 
-q`
 0
-
-v6
-
-_ v 6
-
- '
-
-✓`
-0,i
-
-✓`
 
 Figure 59: The meager form of pletU,U
 
@@ -8352,150 +6470,17 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 24:93
 
-!ppB Ñ Uq & ppU Ñ Bq Ñ Bqq $ B
+[Diagram: two diagrams on !((B → U) & ((U → B) → B)) ⊢ B, with the events of four parts in red, green, violet and blue. Left: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → q_{0,i}^{−}; q_{0}^{+} → ✓_{0}^{−}; q_{0,i}^{−} → tt_{0,i}^{+}; q_{1}^{+} → q_{1,r}^{−}; q_{1}^{+} → tt_{1}^{−}; ✓_{0}^{−} → q_{2}^{+}; tt_{1}^{−} → q_{2}^{+}; q_{2}^{+} → q_{2,k}^{−}; q_{2}^{+} → ✓_{2}^{−}; q_{2,k}^{−} → ff_{2,k}^{+}; ✓_{2}^{−} → tt^{+}; q_{1,r}^{−} → q_{1,r,0}^{+}; q_{1,r}^{−} → q_{2r+3}^{+}; q_{1,r,0}^{+} → ✓_{1,r,0}^{−}; q_{2r+3}^{+} → b_{2r+3}^{−}; ✓_{1,r,0}^{−} → b_{1,r}^{+}; b_{2r+3}^{−} → b_{1,r}^{+}. Right: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → q_{0,i}^{−}; q_{0}^{+} → ✓_{0}^{−}; q_{0,i}^{−} → tt_{0,i}^{+}; q_{1}^{+} → q_{1,r}^{−}; q_{1}^{+} → ff_{1}^{−}; ✓_{0}^{−} → ff^{+}; ff_{1}^{−} → ff^{+}; q_{1,r}^{−} → q_{1,r,0}^{+}; q_{1,r}^{−} → q_{2r+3}^{+}; q_{1,r,0}^{+} → ✓_{1,r,0}^{−}; q_{2r+3}^{+} → b_{2r+3}^{−}; ✓_{1,r,0}^{−} → b_{1,r}^{+}; b_{2r+3}^{−} → b_{1,r}^{+}. Red are q^{−}, q_{0}^{+}, ✓_{0}^{−}, q_{1}^{+}, tt_{1}^{−} or ff_{1}^{−}, q_{2}^{+}, ✓_{2}^{−}, tt^{+} or ff^{+}; green q_{0,i}^{−}, tt_{0,i}^{+}; violet q_{2,k}^{−}, ff_{2,k}^{+}; blue the events from q_{1,r}^{−} on. Dotted lines join each move to the move that justifies it, among them q_{1,r}^{−} — b_{1,r}^{+} and q^{−} — tt^{+} or ff^{+}.]
 
-q´
-
-q´
 0,i
 
 v 5
 
-_
-
-tt`
-0,i
-q´
-2,k
-_
-
-ff `
-2,k
-
-nu
-q`
 0
 
-$
-
-_
-
-✓´
-0
-
-_
-&
-q` ov
-
-v6
-
-2
-
-q`
-1,r,0
-
-✓´
-2
-
-✓´
-1,r,0
-
-_
-
 u~ 3
-
-q´
-1,r
-
-q`
-1
-_
-
-u~ 3
-)
-
-_
-
-tt´
-1
-
-q´
-0,i
-
-q`
-2r`3
-
-tt`
-0,i
-
-b1,r
-
-v 5
-
-_
-
-_
-
-) ` u 4
-
-q´
-
-u~ 3
-
-b´
-2r`3
-
-nu
-q`
-0
-
-$
-
-_
-
-✓´
-0
-q`
-1,r,0
-
-_
-
-u~ 3
-
-ff ´
-1
-)
-
-_
-
-✓´
-1,r,0
- )0 tt`
-
-u~ 3
-
-q´
-1,r
-
-q`
-1
-
-u~ 3
-
-q`
-2r`3
-
-(
- )0 ff `
-
-_
 
 ) ` u~ 3
-
-b´
-2r`3
-
-b1,r
 
 Figure 61: A parallel innocent causally well-bracketed strategy
 f :B
@@ -8627,72 +6612,11 @@ Vol. 20:3
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-`
-
-`
-
-`
-
-Uq0 b Uq2 b Bq1 $ B
-
-Uq0 b Uq2 b Bq1 $ B
-
-q´
-
-q´
+[Diagram: two diagrams on U^{q_{0}^{+}} ⊗ U^{q_{2}^{+}} ⊗ B^{q_{1}^{+}} ⊢ B. Left: arrows q^{−} → q^{+} (first U); q^{−} → q^{+} (left B); q^{+} (first U) → ✓^{−} (first U); q^{+} (left B) → tt^{−}; ✓^{−} (first U) → q^{+} (second U); tt^{−} → q^{+} (second U); q^{+} (second U) → ✓^{−} (second U); ✓^{−} (second U) → tt^{+}; dotted line q^{−} — tt^{+}. Right: arrows q^{−} → q^{+} (first U); q^{−} → q^{+} (left B); q^{+} (first U) → ✓^{−}; q^{+} (left B) → ff^{−}; ✓^{−} → ff^{+}; ff^{−} → ff^{+}; dotted line q^{−} — ff^{+}. In both, a dotted line goes beside each arrow from a q^{+} to its answer.]
 
 q` ov
-
-&
-
-q`
-
-_
-
-✓
-
-u 4
-
-`
-
-q` ov
-
-_
-
-´
-
-!) ` u} 2
-q
-_
-
-`
-
-&
-
-`
-
-q`
-
-u 4
-
-_
-
-_
-
-tt´
 
 24:95
-
-ff ´
-
-✓´
-
-!)
- )/ ff `
-
-✓´
-
- '. tt`
 
 Figure 63: Augmentations of the flow substrategy for Figure 61
 Opponent questions pointing to q in component j. As the strategy provides the information
@@ -8723,43 +6647,7 @@ Take ρ _ m, ρ1 _ m P gccpαq, respectively passing through q and q 1 . Diagram
 
 2 5= m1
 
- ,2
-
- ,2
-
-q
-
- ,2
-
- ,2
-
-mk
-
-m0
-(
-
-n1
-
- ,2
-
- ,2 1
-
-q
-
- ,2
-
- ,2
-
- #+
-1 4=mk`1
-
- ,2
-
- ,2
-
-m
-
-np
+[Diagram: rows m_{1}, …, q, …, m_{k}; …, m_{0}, m_{k+1}, …, m; n_{1}, …, q^{′}, …, n_{p}. Arrows … → m_{0}; m_{0} → m_{1}; m_{1} → …; … → q; q → …; … → m_{k}; m_{k} → m_{k+1}; m_{0} → n_{1}; n_{1} → …; … → q^{′}; q^{′} → …; … → n_{p}; n_{p} → m_{k+1}; m_{k+1} → …; … → m.]
 
 and since q, q 1 are distinct, the diagram may be chosen with X “ tm1 , . . . , mk u and Y “
 tn1 , . . . , np u disjoint. By parallel innocence m1 and n1 are positive. By Lemma A.6 so must
@@ -8806,89 +6694,18 @@ _
 q´
 2,k
 ff `
-2,k
-
-_
-&
-
-v 5
-
-_
-
-q`
-1
-
-u~ 3
-
-q´
-q`
-2r`3
-
-)
 
 rz ,
 
-_
-
-tt´
-1
-
-q1,r
-
-_
-
-u} 2
-
 !ppB Ñ Uq & ppU Ñ Bq Ñ Bqq $ !pU Ñ Bq
-
-_
-
-u} 2
-´
-
-q0,i
-
-_
 
 Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-b´
-2r`3
-
-q`
-2r`3
-
-b1,r
-
-q´
-r
-
-_
-
-✓´
-r,0
- & $,
- `
-
-_
-
-) ` u~ 3
-
-q`
-r,0
-
-x ;
-
-br
-
-b´
-2r`3
- )0 tt`
+[Diagram: two diagrams. Figure 64, on !((B → U) & ((U → B) → B)) ⊢ B: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → q_{0,i}^{−}; q_{0}^{+} → ✓_{0}^{−}; q_{0,i}^{−} → tt_{0,i}^{+}; q_{1}^{+} → q_{1,r}^{−}; q_{1}^{+} → tt_{1}^{−}; ✓_{0}^{−} → q_{2}^{+}; tt_{1}^{−} → q_{2}^{+}; q_{2}^{+} → q_{2,k}^{−}; q_{2}^{+} → ✓_{2}^{−}; q_{2,k}^{−} → ff_{2,k}^{+}; ✓_{2}^{−} → tt^{+}; q_{1,r}^{−} → q_{1,r,0}^{+}; q_{1,r}^{−} → q_{2r+3}^{+}; q_{1,r,0}^{+} → ✓_{1,r,0}^{−}; q_{2r+3}^{+} → b_{2r+3}^{−}; ✓_{1,r,0}^{−} → b_{1,r}^{+}; b_{2r+3}^{−} → b_{1,r}^{+}; the events q_{1,r}^{−}, q_{1,r,0}^{+}, ✓_{1,r,0}^{−}, q_{2r+3}^{+}, b_{2r+3}^{−}, b_{1,r}^{+} and the arrows between them are black, the rest gray. Figure 65, on !((B → U) & ((U → B) → B)) ⊢ !(U → B): arrows q_{r}^{−} → q_{2r+3}^{+}; q_{r}^{−} → q_{r,0}^{+}; q_{2r+3}^{+} → b_{2r+3}^{−}; q_{r,0}^{+} → ✓_{r,0}^{−}; b_{2r+3}^{−} → b_{r}^{+}; ✓_{r,0}^{−} → b_{r}^{+}; dotted lines q_{r}^{−} — q_{r,0}^{+}, b_{r}^{+}; q_{2r+3}^{+} — b_{2r+3}^{−}; q_{r,0}^{+} — ✓_{r,0}^{−}.]
 
 Figure 64: Events of |αq` ,1 | of Figure 61
-1
 
 Figure 65: The corresponding aug. of αq` ,1
 1
@@ -8905,13 +6722,9 @@ completed to ess by inheriting the components from α, as will be made explicit 
 The display map requires a careful reindexing of events ending up on the right hand side,
 illustrated in Figures 64 and 65. For this we split |αq,j | in two subsets: on the one hand,
 we have those events that depend statically, i.e. with respect to ďA (through Bα ) on the
-`
-´
-`
 primary question q – in Figure 64, those are q´
 i,r , q1,r,0 , ✓1,r,0 and b1,r . On the other hand,
 the remaining events must follow from new calls to variables in the context – in Figure 64,
-´
 those are q`
 2r`3 and b2r`3 . These two subsets are treated differently when defining the new
 display map: the former are left unchanged, while the latter are reindexed as in Figure 65.
@@ -9024,23 +6837,8 @@ xq,j $ vq P p!p&Ai q $ Xi q
 
 where for each 1 ď j ď pi , pxq,j $ yq,j q P ∫αq,j , and for vq P ∫˝Xi .
 Proof. From the laws of Seely categories, αq is positively isomorphic to the composition
-!p&Ai q
 
-pb1ďjďpi pα‚q,j q: qbJxi K
-
-/ bp `1 !p&Ai q
-
-δ
-
-i
-
-/ pb1ďjďp !Ai,j q b Ai
-
-ev
-
-i
-
-/ Xi
+[Diagram: rows !p&A_{i}q, b_{p_{i}`1}!p&A_{i}q, pb_{1ďjďp_{i}}!A_{i,j}q b A_{i}, X_{i}. Arrows δ: !p&A_{i}q → b_{p_{i}`1}!p&A_{i}q; pb_{1ďjďpi}pα_{q,j}^{‚}q^{:}qb⟦x_{i}⟧: b_{p_{i}`1}!p&A_{i}q → pb_{1ďjďp_{i}}!A_{i,j}q b A_{i}; ev: pb_{1ďjďp_{i}}!A_{i,j}q b A_{i} → X_{i}.]
 
 in _-Strat. The characterisation follows from Proposition 7.8, Lemma 7.38, Lemma 7.37, and
 a direct verification analogous to Lemma 7.38 for other copycat-like strategies involved.
@@ -9112,55 +6910,9 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 24:99
 
-!p1 & 1 & 1 & 1 & 1q $ 1
-
-nt
-q`
-0
-
-#
-
-_
-
-✓´
-0
-
-5
-` v
-
-` ov &
-
-q1
-
-q2
-
-✓´
-1
-
-✓´
-2
-
-_
+[Diagram: a diagram on !(1 & 1 & 1 & 1 & 1) ⊢ 1. Arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q^{−} → q_{2}^{+}; q_{0}^{+} → ✓_{0}^{−}; q_{1}^{+} → ✓_{1}^{−}; q_{2}^{+} → ✓_{2}^{−}; ✓_{0}^{−} → q_{3}^{+}; ✓_{1}^{−} → q_{3}^{+}; ✓_{1}^{−} → q_{4}^{+}; ✓_{2}^{−} → q_{4}^{+}; q_{3}^{+} → ✓_{3}^{−}; q_{4}^{+} → ✓_{4}^{−}; ✓_{3}^{−} → ✓^{+}; ✓_{4}^{−} → ✓^{+}; dotted lines beside each arrow from a q^{+} to its answer, and q^{−} — ✓^{+}.]
 
  ( ` v 6
-q3
-_
-
-✓´
-3
-
-q´
-
-_
-
- ( ` v 6
-q4
-_
-
-✓´
-4
-
- &-)0 ✓`
 
 Figure 67: An undefinable first-order strategy
 Proof. From x P C c pαq, we get pshpxq, pxq,j qi,q,j q from the decomposition above. Reciprocally,
@@ -10664,28 +8416,9 @@ fˆ is a map of event structures with symmetry. Only if. Obvious.
 D.2. Interaction and Composition. Fix σ : A $ B and τ : B $ C (pre)strategies.
 D.2.1. Interaction. First, we characterise interaction in terms of its configurations.
 We start by recalling that by Lemma 3.12 of [CCW19], there is a pullback
-τ fσ
-Πσ
 
-Πτ
+[Diagram: rows τ f σ; σ ∥ C, A ∥ τ; A ∥ B ∥ C. Arrows Π_{σ}: τ f σ → σ ∥ C; Π_{τ}: τ f σ → A ∥ τ; B_{σ}∥C: σ ∥ C → A ∥ B ∥ C; A∥B_{τ}: A ∥ τ → A ∥ B ∥ C.]
 
-|
-
-"
-
-σ∥C
-
-A∥τ
-
-Bσ ∥C
-
-"
-
-}
-
-A∥Bτ
-
-A∥B∥C
 in the category of event structures with symmetry, the interaction pullback. First, we have:
 Lemma D.5. For any x P C pτ f σq, writing
 Πσ x “ xσ ∥ xτC P C pσ ∥ Cq
