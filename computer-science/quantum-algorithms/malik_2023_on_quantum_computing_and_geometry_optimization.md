@@ -2,7 +2,7 @@ Source: see manifest row of the PDF
 PDF sha256: 470e1b94d2985bfae0376b67ac97f3dbf91486e6e3b0f15a368c23dcbf0f9d51
 License: CC-BY-NC-4.0
 Language: eng
-Fidelity: machine (failed: characters)
+Fidelity: machine (failed: text-layer)
 
 # Transcription of malik_2023_on_quantum_computing_and_geometry_optimization.pdf
 

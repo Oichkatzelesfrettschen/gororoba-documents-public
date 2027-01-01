@@ -2,7 +2,7 @@ Source: https://doi.org/10.46298/LMCS-18(1:28)2022
 PDF sha256: 1740775b0921d51755cb5ebcc5b88b051f2ebec0bd508ba924d1b9a94f44275e
 License: https://creativecommons.org/licenses/by/4.0/
 Language: eng
-Fidelity: machine (failed: characters)
+Fidelity: machine-gated
 
 # Transcription of coquand_huber_sattler_2022_canonicity_and_homotopy_canonicity_for_cubical_type_theory.pdf
 
