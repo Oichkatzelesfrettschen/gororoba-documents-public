@@ -801,8 +801,6 @@ S. Castellan and P. Clairambault
 
 [Diagram: two figures, with dotted lines. Figure 10: q^{−} — tt^{+}, ff^{+} and copies of q^{+}, drawn paler from left to right; a wavy line: tt^{+} ~ ff^{+}; each q^{+} — a ✓^{−} and copies of q^{−}, each — a ✓^{+}. Figure 11: q^{−} — q_{0}^{+}, tt^{+}, q_{1}^{+}; q_{0}^{+} — q_{0,0}^{−}, q_{0,1}^{−}, ✓_{0}^{−}; q_{1}^{+} — q_{1,0}^{−}, q_{1,1}^{−}, ✓_{1}^{−}; q_{0,0}^{−} — ✓_{0,0}^{+}; q_{0,1}^{−} — ✓_{0,1}^{+}; q_{1,0}^{−} — ✓_{1,0}^{+}; q_{1,1}^{−} — ✓_{1,1}^{+}.]
 
-0
-
 Figure 10: pU Ñ Uq Ñ B with replication
 
 Figure 11: Configuration of !p!U ⊸ Uq ⊸ B
@@ -2556,7 +2554,6 @@ existence of simply a term of PCF, rather than an infinitary term.
 3.6. Towards Concurrency. The reader may rightly complain that Figure 28 is not a
 “semantic cube”, only a “semantic square”. Though we focused on control and interference,
 there are fully abstract models of languages featuring general references [AHM98], exceptions
-15
 
 We learnt of it from a talk by Paul Levy in 2014 [Lev14].
 
@@ -3278,9 +3275,6 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
 [Diagram: the interaction of two strategies, first ⊛ second = third. First, on (B ⊸ U) ⊢ U: arrows q^{−} (right U) → q^{+} (left U); q^{+} → q^{−} (B); q^{+} → ✓^{−}; q^{−} (B) → tt^{+}; q^{−} (B) → ff^{+}; ✓^{−} → ✓^{+}; wavy line tt^{+} ~ ff^{+}; dotted lines q^{+} — q^{−} (B), ✓^{−}; q^{−} (B) — tt^{+}, ff^{+}; q^{−} (right U) — ✓^{+}. Second, on B ⊸ U: arrows q^{−} → q^{+}; q^{+} → tt^{−}; q^{+} → ff^{−}; tt^{−} → ✓^{+} (first); ff^{−} → ✓^{+} (second); wavy line tt^{−} ~ ff^{−}; dotted lines q^{−} — q^{+}, both ✓^{+}; q^{+} — tt^{−}, ff^{−}. Third, on B ⊸ U ⊢ U, all but the events of the last U in gray: arrows q^{−} → q^{r}; q^{r} → q^{l}; q^{l} → tt^{r}; q^{l} → ff^{r}; tt^{r} → ✓^{l} (first); ff^{r} → ✓^{l} (second); ✓^{l} (first) → ✓^{r} (first); ✓^{l} (second) → ✓^{r} (second); wavy line tt^{r} ~ ff^{r}; dotted lines q^{−} — both ✓^{r}; q^{r} — both ✓^{l}.]
 
-‹ f ˚ Cq` qx
-
-qr pw
 ‹ “ ˚ y >ql qx %
 
 24:43
@@ -3592,10 +3586,6 @@ S. Castellan and P. Clairambault
 
 [Diagram: three diagrams. First, on U ⊢ U ⊗ U: arrows q^{−} (first) → q^{+}; q^{−} (second) → q^{+}; q^{+} → ✓^{−}; ✓^{−} → ✓^{+} (first); ✓^{−} → ✓^{+} (second); dotted lines q^{+} — ✓^{−}; q^{−} (first) — ✓^{+} (first); q^{−} (second) — ✓^{+} (second). vs Second, on U ⊸ U ⊗ U: the same with a further dotted line q^{−} (first) — q^{+}. and Third, on U ⊸ U ⊗ U: the same with a further dotted line q^{−} (second) — q^{+}.]
 
-q` pw
-
-q` pw
-
 Figure 36: Non-uniqueness of the threading pointer
 4.3.1. Symmetric monoidal category with products. On ´-arenas, we keep the definitions for
 Œ-Strat, enriched as in Section 4.1.2. The tensor of causal strategies is defined below:
@@ -3764,10 +3754,6 @@ DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 [Diagram: two diagrams on !((X & X) & ((X & X) → Y)) ⊢ Y. Figure 37: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → v_{0}^{−}; q_{1}^{+} → w_{1}^{−}; dotted lines q_{0}^{+} — v_{0}^{−}; q_{1}^{+} — w_{1}^{−}. Figure 38: arrows q^{−} → q_{0}^{+}; q^{−} → q_{1}^{+}; q_{0}^{+} → v_{0}^{−}; q_{1}^{+} → w_{1}^{−}; v_{0}^{−} → q_{3}^{+}; w_{1}^{−} → q_{3}^{+}; q_{3}^{+} → q_{3,i}^{−}; q_{3}^{+} → q_{3,j}^{−}; q_{3}^{+} → u_{3}^{−}; q_{3,i}^{−} → v_{3,i}^{+}; q_{3,j}^{−} → w_{3,j}^{+}; u_{3}^{−} → u^{+}; dotted lines q_{3}^{+} — q_{3,i}^{−}, q_{3,j}^{−}; q^{−} — u^{+}.]
 
 !ppX & Xq & ppX & Xq Ñ Yqq $ Y
-
-` ou %
-
-v3,i
 
 Figure 37: The prestrategy forcev,w
 
@@ -4833,8 +4819,6 @@ visible events of κ1 and κ2 are m1 and m2 respectively. Call n the least commo
 
 [Diagram: rows …, m_{1}, …, κ_{n}^{1}; n, …, m; …, m_{2}, …, κ_{p}^{2}. Arrows … → m_{1}; m_{1} → …; … → κ_{n}^{1}; κ_{n}^{1} → n; … → m_{2}; m_{2} → …; … → κ_{p}^{2}; κ_{p}^{2} → n; n → …; … → m.]
 
-E<Gn
-
  ,2 2
 
 with m1 , m2 and m visible, and no one visible in between. We reason on the polarity of n in
@@ -4859,7 +4843,6 @@ m1  ,2
  ,2 1
 
 l  ,2
-=G
 
  ,2 2
 
@@ -6081,9 +6064,6 @@ globular: for a diagram in σ with X “ tm1 , . . . , mn u and Y “ tn1 , . . 
 
 [Diagram: rows m_{1}^{+}, …, m_{n}^{−}; m_{0}^{−}, m^{+}; n_{1}^{+}, …, n_{p}^{−}. Arrows m_{0}^{−} → m_{1}^{+}; m_{1}^{+} → …; … → m_{n}^{−}; m_{n}^{−} → m^{+}; m_{0}^{−} → n_{1}^{+}; n_{1}^{+} → …; … → n_{p}^{−}; n_{p}^{−} → m^{+}.]
 
-6?
-5m
-
 then every question in X (resp. Y ) is answered in X (resp. Y ).
 The Question/Answer labeling is implicitly imported from |A| to |σ| via Bσ – likewise,
 for mQ , nA P |σ|, we say that n answers m if Bσ pmq _A Bσ pnq, i.e. Bσ pnq answers Bσ pmq.
@@ -6095,8 +6075,6 @@ observe that globules always have Question/Answer assignments as in
 [Diagram: rows m_{1}^{+,Q}, m_{2}^{−,A}, …, m_{2n−1}^{+,Q}, m_{2n}^{−,A}; m_{0}^{−}, m^{+}; n_{1}^{+,Q}, n_{2}^{−,A}, …, n_{2p−1}^{−,Q}, n_{2p}^{+,A}. Arrows m_{0}^{−} → m_{1}^{+,Q}; m_{1}^{+,Q} → m_{2}^{−,A}; m_{2}^{−,A} → …; … → m_{2n−1}^{+,Q}; m_{2n−1}^{+,Q} → m_{2n}^{−,A}; m_{2n}^{−,A} → m^{+}; m_{0}^{−} → n_{1}^{+,Q}; n_{1}^{+,Q} → n_{2}^{−,A}; n_{2}^{−,A} → …; … → n_{2p−1}^{−,Q}; n_{2p−1}^{−,Q} → n_{2p}^{+,A}; n_{2p}^{+,A} → m^{+}; a dotted line joins each question to the answer after it.]
 
  ,2 `,A
-
-m2n
 
 Indeed, if m1 was an answer, it would be maximal in σ (by Lemma A.7, as answers are
 maximal in A) and the merge would be impossible. So m1 is a question, and by globular it has
