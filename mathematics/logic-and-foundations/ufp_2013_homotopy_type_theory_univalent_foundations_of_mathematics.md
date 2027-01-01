@@ -10,6 +10,8 @@ Transcription of `ufp_2013_homotopy_type_theory_univalent_foundations_of_mathema
 
 Method: pages 1-3, 11-12, 27-28, 70, 118, 194, 265-266, 348, 380, 431-432, 450, 484-486 by Surya OCR 0.17.0 at 200 dpi (layout-ordered text, formulas as LaTeX between `<math>` tags), read from the page-image OCR pass of the documents repositories; pages 4-10, 13-26, 29-69, 71-117, 119-193, 195-264, 267-347, 349-379, 381-430, 433-449, 451-483 from the PDF's own text layer (pdftotext version 26.01.0 with the TeX glyph-name table sha256 964f0780f6b9, one page at a time). No page was compared against its rendered image; OCR errors remain where a scan is unclear, so the PDF is the authority for every quotation.
 
+Region check: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 203, 204, 205, 206, 207, 241, 244, 245, 246, 253, 256, 271, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355, 398 the marked regions were read on the page images: on pages 81, 85, 88, 89, 116, 145, 152, 156, 171, 172, 174, 175, 203, 204, 205, 206, 207, 241, 244, 245, 246, 253, 256, 272, 279, 281, 282, 283, 284, 285, 286, 288, 290, 299, 305, 307, 322, 323, 350, 351, 354, 355 the diagrams and figures were transcribed; on pages 271, 398 the marked regions hold only a formula.
+
 ## PDF page 1
 
 Homotopy
@@ -3995,26 +3997,12 @@ s:b=c
 β:r=s
 
 as depicted in the following diagram (with paths drawn as arrows).
-p
 
-a
-
-r
-
-α
+[Diagram: rows a, b, c. Arrows p: a → b; q: a → b; r: b → c; s: b → c; α: p ⇒ q; β: r ⇒ s.]
 
 
 
-?b
-
-β
-
-q
-
 
-?c
-
-s
 
 Composing the upper and lower 1-paths, respectively, we get two paths p ▪ r, q ▪ s : a = c, and
 there is then a “horizontal composition”
@@ -4196,20 +4184,8 @@ Now we can prove the dependent version of Lemma 2.2.1. The topological intuition
 given f : ∏(x:A) P( x ) and a path p : x = A y, we ought to be able to apply f to p and obtain a path
 in the total space of P which “lies over” p, as shown below.
 ∑(x:A) P( x )
-f (x)
 
-f ( p)
-
-f (y)
-
-pr1
-A
-
-x
-
-p
-
-y
+[Diagram: two ovals, one above the other; in the upper one, ∑_{(x:A)} P(x), a wavy path f(p) joins the points f(x) and f(y); in the lower one, A, a wavy path p joins the points x and y; the arrow pr_{1} leads from the upper oval to the lower one.]
 
 We can obtain such a thing from Lemma 2.2.1. Given f : ∏(x:A) P( x ), we can define a nondependent function f ′ : A → ∑(x:A) P( x ) by setting f ′ ( x ) :≡ ( x, f ( x )), and then consider f ′ ( p) :
 f ′ ( x ) = f ′ (y). Since pr1 ◦ f ′ ≡ id A , by Lemma 2.2.2 we have pr1 ( f ′ ( p)) = p; thus f ′ ( p) does
@@ -4382,21 +4358,8 @@ Lemma 2.4.3. Suppose H : f ∼ g is a homotopy between functions f , g : A → B
 Then we have
 H ( x ) ▪ g ( p ) = f ( p ) ▪ H ( y ).
 We may also draw this as a commutative diagram:
-f (x)
 
-f ( p)
-
-H (y)
-
-H (x)
-
-g( x )
-
-f (y)
-
-g( p)
-
-g(y)
+[Diagram: rows f(x), f(y); g(x), g(y). Arrows f(p): f(x) = f(y); H(x): f(x) = g(x); H(y): f(y) = g(y); g(p): g(x) = g(y).]
 
 ## PDF page 89
 
@@ -4412,20 +4375,8 @@ Corollary 2.4.4. Let H : f ∼ id A be a homotopy, with f : A → A. Then for an
 H ( f ( x )) = f ( H ( x )).
 Here f ( x ) denotes the ordinary application of f to x, while f ( H ( x )) denotes ap f ( H ( x )).
 Proof. By naturality of H, the following diagram of paths commutes:
-f fx
 
-f ( Hx )
-
-fx
-
-H ( f x)
-
-fx
-
-Hx
-Hx
-
-x
+[Diagram: rows ffx, fx; fx, x. Arrows f(Hx): ffx = fx (1,2); H(fx): ffx = fx (2,1); Hx: fx (1,2) = x; Hx: fx (2,1) = x.]
 
 That is, f ( Hx ) ▪ Hx = H ( f x ) ▪ Hx. We can now whisker by ( Hx )
 
@@ -6080,24 +6031,8 @@ p:∑( x:A) B( x )
 ( x:A) (y:B( x ))
 
 Exercise 2.11. A (homotopy) commutative square
-P
-k
 
-h
-
-
-
-
-
-B
-
-/A
-
-g
-
-f
-
-/C
+[Diagram: rows P, A; B, C. Arrows h: P → A; k: P → B; f: A → C; g: B → C.]
 
 consists of functions f , g, h, and k as shown, together with a path f ◦ h = g ◦ k. Note that
 this is exactly an element of the pullback ( P → A) × P→C ( P → B) as defined in (2.15.11). A
@@ -6107,21 +6042,8 @@ commutative square is called a (homotopy) pullback square if for any X, the indu
 is an equivalence. Prove that the pullback P :≡ A ×C B defined in (2.15.11) is the corner of a
 pullback square.
 Exercise 2.12. Suppose given two commutative squares
-A
 
-/C
-
-/E
-
-
-
-
-/D
-
-
-/F
-
-B
+[Diagram: rows A, C, E; B, D, F. Arrows A → C; C → E; A → B; C → D; E → F; B → D; D → F.]
 
 and suppose that the right-hand square is a pullback square. Prove that the left-hand square is a
 pullback square if and only if the outer rectangle is a pullback square.
@@ -7560,69 +7482,20 @@ g, and ϵ respectively. Let τ : ∏(x:A) f (ηx ) = ϵ( f x ). Fix y : B. Using
 133
 
 g, we get the following commuting diagram of paths:
-g f g f gy
 
-g f g(ϵy)
-
-g f gy
-
-g(ϵ( f gy))
-
-g f gy
-
-g(ϵy)
-g(ϵy)
-
-gy
+[Diagram: rows gfgfgy, gfgy; gfgy, gy. Arrows gfg(ϵy): gfgfgy = gfgy (1,2); g(ϵ(fgy)): gfgfgy = gfgy (2,1); g(ϵy): gfgy (1,2) = gy; g(ϵy): gfgy (2,1) = gy.]
 
 Using τ ( gy) on the left side of the diagram gives us
-g f g f gy
 
-g f g(ϵy)
-
-g f gy
-
-g f (η ( gy))
-
-g f gy
-
-g(ϵy)
-g(ϵy)
-
-gy
+[Diagram: rows gfgfgy, gfgy; gfgy, gy. Arrows gfg(ϵy): gfgfgy = gfgy (1,2); gf(η(gy)): gfgfgy = gfgy (2,1); g(ϵy): gfgy (1,2) = gy; g(ϵy): gfgy (2,1) = gy.]
 
 Using the commutativity of η with g ◦ f (Corollary 2.4.4), we have
-g f g f gy
 
-g f g(ϵy)
-
-η ( g f gy)
-
-g f gy
-
-g f gy
-g(ϵy)
-
-g(ϵy)
-
-gy
+[Diagram: rows gfgfgy, gfgy; gfgy, gy. Arrows gfg(ϵy): gfgfgy = gfgy (1,2); η(gfgy): gfgfgy = gfgy (2,1); g(ϵy): gfgy (1,2) = gy; g(ϵy): gfgy (2,1) = gy.]
 
 However, by naturality of η we also have
-g f g f gy
 
-g f g(ϵy)
-
-η ( gy)
-
-η ( g f gy)
-
-g f gy
-
-g f gy
-
-g(ϵy)
-
-gy
+[Diagram: rows gfgfgy, gfgy; gfgy, gy. Arrows gfg(ϵy): gfgfgy = gfgy (1,2); η(gfgy): gfgfgy = gfgy (2,1); η(gy): gfgy (1,2) = gy; g(ϵy): gfgy (2,1) = gy.]
 
 Thus, canceling all but the right-hand homotopy, we have g(ϵy) = η ( gy) as desired.
 However, it is important that we do not include both τ and υ in the definition of ishae( f )
@@ -7972,35 +7845,8 @@ Similarly, if g ◦ f and f are equivalences, then f ◦ ( g ◦ f )−1 is a qu
 This is a standard closure condition on equivalences from homotopy theory. Also wellknown is that they are closed under retracts, in the following sense.
 Definition 4.7.2. A function g : A → B is said to be a retract of a function f : X → Y if there is a
 diagram
-A
-g
 
-/X
-
-s
-
-f
-
-
-
-B
-
-
-
-/Y
-
-s′
-
-r
-
-/A
-
-
-r′
-
-g
-
-/B
+[Diagram: rows A, X, A; B, Y, B. Arrows s: A (1,1) → X; r: X → A (1,3); g: A (1,1) → B (2,1); f: X → Y; g: A (1,3) → B (2,3); s^{′}: B (2,1) → Y; r^{′}: Y → B (2,3).]
 
 for which there are
 (i) a homotopy R : r ◦ s ∼ id A .
@@ -8281,24 +8127,8 @@ C HAPTER 4. E QUIVALENCES
 In particular, this implies that we have an object classifier in the sense of higher topos theory.
 Recall from Definition 2.1.7 that U• denotes the type ∑( A:U ) A of pointed types.
 Theorem 4.8.4. Let f : A → B be a function. Then the diagram
-A
-f
 
-ϑf
-
-
-
-
-
-B
-
-/ U•
-
-χf
-
-pr1
-
-/U
+[Diagram: rows A, U_{•}; B, U. Arrows ϑ_{f}: A → U_{•}; f: A → B; pr_{1}: U_{•} → U; χ_{f}: B → U.]
 
 is a pullback square (see Exercise 2.11). Here the function ϑ f is defined by
 λa. (fib f ( f ( a)), ( a, refl f (a) )).
@@ -9135,26 +8965,8 @@ Similarly, for P-algebras (C, sC ) and ( D, s D ), a homomorphism between them (
 s f : f ◦ sC = s D ◦ P f ,
 where P f : PC → PD is the result of the easily-definable action of P on f : C → D. Such an
 algebra homomorphism can be represented suggestively in the form:
-PC
-sC
 
-Pf
-
-/ PD
-
-sf
-
-
-
-C
-
-f
-
-
-
-sD
-
-/D
+[Diagram: rows PC, PD; C, D. Arrows Pf: PC → PD; s_{C}: PC → C; s_{D}: PD → D; f: C → D; s_{f} stands in the square.]
 
 In terms of elements, f is a P-homomorphism (or W-homomorphism) if
 f (sC ( a, h)) = s D ( a, f ◦ h).
@@ -9205,56 +9017,8 @@ This uses the fact that, in general, a type of the form ( f , s f ) = ( g, s g )
 of what we call algebra 2-cells, whose canonical elements are pairs of the form (e, se ), where e :
 f = g and se is a higher identity proof between the identity proofs represented by the following
 pasting diagrams:
-Pg
 
-PW
-sW
-
-
-
-sg
-g
-
-W
-
-e
-
-&
-
-Pg
-
-PD
-sD
-
-$ 
-;D
-
-&
-
-PW
-
-Pe
-
-;PD
-
-sW
-
-Pf
-sf
-
-
-
-
-
-W
-
-f
-
-sD
-
-;D
-
-f
+[Diagram: rows PW, PD, PW, PD; W, D, W, D. Arrows Pg: PW (1,1) → PD (1,2); s_{W}: PW (1,1) → W (2,1); s_{D}: PD (1,2) → D (2,2); g: W (2,1) → D (2,2); f: W (2,1) → D (2,2); Pg: PW (1,3) → PD (1,4); Pf: PW (1,3) → PD (1,4); s_{W}: PW (1,3) → W (2,3); s_{D}: PD (1,4) → D (2,4); f: W (2,3) → D (2,4); in the left square s_{g} stands between Pg and g, and e between g and f; in the right one Pe stands between Pg and Pf, and s_{f} between Pf and f.]
 
 In light of this fact, to prove that there exists an element as in (5.4.8), it is sufficient to show that
 there is an algebra 2-cell
@@ -9377,23 +9141,8 @@ propositional uniqueness principle is derivable (Theorem 5.3.1). But with only r
 uniqueness principle is no longer derivable — and in fact, the statement is not even true (exercise). Hence, we postulate it as an axiom. We also postulate the following coherence law, which
 tells us how the proof of uniqueness behaves on canonical elements:
 • For any a : A and f : B( a) → C, the following diagram commutes propositionally:
-g(sup( x, f ))
-α(sup( x, f ))
 
-βg
-
-
-
-/ c( a, λb. g( f (b)))
-
-
-h(sup( x, f ))
-
-βh
-
-c( a, – )(funext(λb. α( f (b))))
-
-/ c( a, λb. h( f (b)))
+[Diagram: rows g(sup(x, f)), c(a, λb. g(f(b))); h(sup(x, f)), c(a, λb. h(f(b))). Arrows β_{g}: g(sup(x, f)) → c(a, λb. g(f(b))); α(sup(x,f)): g(sup(x, f)) → h(sup(x, f)); c(a,–)(funext(λb. α(f(b)))): c(a, λb. g(f(b))) → c(a, λb. h(f(b))); β_{h}: h(sup(x, f)) → c(a, λb. h(f(b))).]
 
 where α abbreviates the path α(C, c, f , g, β g , β h ) : g = h.
 Putting all of this data together yields another characterization of W(x:A) B( x ), as a type with
@@ -9463,31 +9212,8 @@ that the type C :≡ ∑(w:W ) C ′ (w) can be equipped with a structure map sC
 h-initiality of W, we obtain an algebra homomorphism ( f , s f ) : (W, sW ) → (C, sC ). Furthermore,
 the first projection pr1 : C → W can be equipped with the structure of a homomorphism, so that
 we obtain a diagram of the form
-PW
-sW
 
-Pf
-
-
-
-W
-
-/ PC Ppr1 / PW
-
-
-f
-
-sC
-
-/C
-
-
-
-pr1
-
-sW
-
-/ W.
+[Diagram: rows PW, PC, PW; W, C, W. Arrows Pf: PW (1,1) → PC; Ppr_{1}: PC → PW (1,3); s_{W}: PW (1,1) → W; s_{C}: PC → C; s_{W}: PW (1,3) → W; f: W → C; pr_{1}: C → W.]
 
 But the identity function 1W : W → W has a canonical structure of an algebra homomorphism
 and so, by the contractibility of the type of homomorphisms from (W, sW ) to itself, there must
@@ -10850,22 +10576,8 @@ Another example is the torus T 2 , which is generated by:
 • a 2-path t : p ▪ q = q ▪ p.
 Perhaps the easiest way to see that this is a torus is to start with a rectangle, having four corners
 a, b, c, d, four edges p, q, r, s, and an interior which is manifestly a 2-path t from p ▪ q to r ▪ s:
-a
 
-p
-
-b
-q
-
-⇓t
-
-r
-
-c
-
-s
-
-d
+[Diagram: rows a, b; c, d. Arrows p: a = b; r: a = c; q: b = d; s: c = d; ⇓t stands in the square.]
 
 Now identify the edge r with q and the edge s with p, resulting in also identifying all four corners.
 Topologically, this identification can be seen to produce a torus.
@@ -10892,6 +10604,8 @@ in hand, there is a way around this.
 192
 
 C HAPTER 6. H IGHER INDUCTIVE TYPES
+
+[Diagram: a circle; blue spokes join its center to points all around the rim.]
 
 Figure 6.3: A 2-disc made out of a hub and spokes
 
@@ -10930,6 +10644,10 @@ The induction principle for this version of the torus says that given P : T 2 �
 6.8 P USHOUTS
 
 193
+
+[Diagram: a circle; blue lines join its lowest point to points all around the rim.]
+
+[Diagram: a bowl seen from the side, its opening at the right with a half-dashed rim; blue curves join the lowest point of the rim through the bulging surface to points of the rim.]
 
 Figure 6.4: Hubless spokes
 
@@ -10978,18 +10696,11 @@ of more general colimits using higher inductive types, but this is somewhat tech
 not completely satisfactory since we do not yet have a good fully general notion of homotopy
 coherent diagrams.
 Suppose given a span of types and functions:
-g
 
-C
+[Diagram: rows C, B; A. Arrows g: C → B; f: C → A.]
+
 D=
 
-f
-
-/B
-
-
-
-A
 The pushout of this span is the higher inductive type A ⊔C B presented by
 • a function inl : A → A ⊔C B,
 • a function inr : B → A ⊔C B, and
@@ -11018,27 +10729,8 @@ Definition 6.8.1. Given a span D = ( A ←
 −C−
 → B) and a type D, a cocone under D with vertex
 D consists of functions i : A → D and j : B → D and a homotopy h : ∏(c:C) (i ( f (c)) = j( g(c))):
-g
 
-C
-f
-
-<D
-
-h
-
-
-
-A
-
-/B
-
-
-i
-
-j
-
-/D
+[Diagram: rows C, B; A, D. Arrows g: C → B; f: C → A; j: B → D; i: A → D; h: a double arrow in the square, pointing from A to B.]
 
 ## PDF page 207
 
@@ -11059,26 +10751,8 @@ coconeD ( D ) :≡
 
 Of course, there is a canonical cocone under D with vertex A ⊔C B consisting of inl, inr, and
 glue.
-g
 
-C
-f
-
-/B
-
-glue ?G
-
-inr
-
-
-
-
-
-A
-
-/ A ⊔C B
-
-inl
+[Diagram: rows C, B; A, A ⊔^{C} B. Arrows g: C → B; f: C → A; inr: B → A ⊔^{C} B; inl: A → A ⊔^{C} B; glue: a double arrow in the square, pointing from A to B.]
 
 The following lemma says that this is the universal such cocone.
 Lemma 6.8.2. For any type E, there is an equivalence
@@ -11090,27 +10764,8 @@ Proof. Let’s consider an arbitrary type E : U . There is a canonical function
 t ↦−→ t ◦ c⊔
 defined by sending (i, j, h) to (t ◦ i, t ◦ j, apt ◦ h). We show that this is an equivalence.
 Firstly, given a c = (i, j, h) : coconeD ( E), we need to construct a map s(c) from A ⊔C B to E.
-g
 
-C
-f
-
-;C
-
-h
-
-
-
-A
-
-/B
-
-
-i
-
-j
-
-/E
+[Diagram: rows C, B; A, E. Arrows g: C → B; f: C → A; j: B → E; i: A → E; h: a double arrow in the square, pointing from A to B.]
 
 The map s(c) is defined in the following way
 s(c)(inl( a)) :≡ i ( a),
@@ -12785,30 +12440,8 @@ Proof. “If” follows from closure of n-types under equivalence. On the other 
 n-type, we can define ext(id A ) : ∥ A∥n → A. Then we have ext(id A ) ◦ | – |n = id A : A → A
 by definition. In order to prove that | – |n ◦ ext(id A ) = id∥ A∥n , we only need to prove that | – |n ◦
 ext(id A ) ◦ | – |n = id∥ A∥n ◦ | – |n . This is again true:
-A
 
-| – |n
-
-id A
-
-/ ∥ A∥
-
-n
-
-ext(id A )
-" 
-
-A
-
-| – |n
-
-
-
-∥ A∥n
-
-id∥ A∥n
-
-y
+[Diagram: rows A, ∥A∥_{n}; A; ∥A∥_{n}. Arrows |–|_{n}: A (1,1) → ∥A∥_{n} (1,2); id_{A}: A (1,1) → A (2,1); ext(id_{A}): ∥A∥_{n} (1,2) → A (2,1); id_{∥A∥n}: ∥A∥_{n} (1,2) → ∥A∥_{n} (3,1); |–|_{n}: A (2,1) → ∥A∥_{n} (3,1).]
 
 The category of n-types also has some special properties not possessed by all reflective subcategories. For instance, the reflector ∥−∥n preserves finite products.
 Theorem 7.3.8. For any types A and B, the induced map ∥ A × B∥n → ∥ A∥n × ∥ B∥n is an equivalence.
@@ -13043,41 +12676,15 @@ which satisfies the correct universal property with respect to other n-types.
 In this section we prove this for pushouts, which are the most important and nontrivial case
 of colimits. Recall the following definitions from §6.8.
 Definition 7.4.1. A span is a 5-tuple D = ( A, B, C, f , g) with f : C → A and g : C → B.
-C
+
+[Diagram: rows C, B; A. Arrows g: C → B; f: C → A.]
+
 D=
 
-f
-
-g
-
-/B
-
-
-
-A
 Definition 7.4.2. Given a span D = ( A, B, C, f , g) and a type D, a cocone under D with base D
 is a triple (i, j, h) with i : A → D, j : B → D and h : ∏(c:C) i ( f (c)) = j( g(c)):
-g
 
-C
-f
-
-/B
-<D
-
-h
-
-
-
-A
-
-
-
-i
-
-j
-
-/D
+[Diagram: rows C, B; A, D. Arrows g: C → B; f: C → A; j: B → D; i: A → D; h: a double arrow in the square, pointing from A to B.]
 
 We denote by coconeD ( D ) the type of all such cocones.
 The type of cocones is (covariantly) functorial. For instance, given D, E and a map t : D → E,
@@ -13110,34 +12717,16 @@ is an equivalence.
 In order to construct pushouts of n-types, we need to explain how to reflect spans and cocones.
 Definition 7.4.6. Let
 
-g
+[Diagram: rows C, B; A. Arrows g: C → B; f: C → A.]
 
-C
 D=
 
-f
-
-/B
-
-
-
-A
 be a span. We denote by ∥D ∥n the following span of n-types:
 
-∥C ∥n
+[Diagram: rows ∥C∥_{n}, ∥B∥_{n}; ∥A∥_{n}. Arrows ∥g∥_{n}: ∥C∥_{n} → ∥B∥_{n}; ∥f∥_{n}: ∥C∥_{n} → ∥A∥_{n}.]
+
 ∥D ∥ n : ≡
 
-∥ f ∥n
-
-∥ g∥n
-
-/ ∥ B∥
-
-n
-
-
-
-∥ A∥n
 Definition 7.4.7. Let D : U and c = (i, j, h) : coconeD ( D ). We define
 
 ∥c∥n = (∥i ∥n , ∥ j∥n , ∥h∥n ) : cocone∥D ∥n (∥ D ∥n )
@@ -13145,33 +12734,10 @@ where ∥h∥n : ∥i ∥n ◦ ∥ f ∥n ∼ ∥ j∥n ◦ ∥ g∥n is defined
 We now observe that the maps from each type to its n-truncation assemble into a map of
 spans, in the following sense.
 Definition 7.4.8. Let
-C
+
+[Diagram: two diagrams, D = and D^{′} =. First: rows C, B; A. Arrows g: C → B; f: C → A. Second: rows C^{′}, B^{′}; A^{′}. Arrows g^{′}: C^{′} → B^{′}; f^{′}: C^{′} → A^{′}.]
+
 D=
-
-f
-
-
-
-A
-
-g
-
-/B
-
-C′
-and
-
-D′ =
-
-f′
-
-g′
-
-/ B′
-
-
-
-A′
 
 be spans. A map of spans D → D ′ consists of functions α : A → A′ , β : B → B′ , and γ : C → C ′
 and homotopies φ : α ◦ f ∼ f ′ ◦ γ and ψ : β ◦ g ∼ g′ ◦ γ.
@@ -13213,19 +12779,8 @@ j( β( g(z))).
 We denote this cocone by (i, j, h) ◦ (α, β, γ, φ, ψ). Moreover, this functorial action commutes with
 the other functoriality of cocones:
 Lemma 7.4.10. Given (α, β, γ, φ, ψ) : D → D ′ and t : D → E, the following diagram commutes:
-coconeD ′ ( D )
 
-t◦ –
-
-
-
-coconeD ( D )
-
-t◦ –
-
-/ coconeD ′ ( E)
-
-/ coconeD ( E)
+[Diagram: rows cocone_{D^{′}}(D), cocone_{D^{′}}(E); cocone_{D}(D), cocone_{D}(E). Arrows t◦–: cocone_{D^{′}}(D) → cocone_{D^{′}}(E); cocone_{D^{′}}(D) → cocone_{D}(D); cocone_{D^{′}}(E) → cocone_{D}(E); t◦–: cocone_{D}(D) → cocone_{D}(E).]
 
 Proof. Given (i, j, h) : coconeD ′ ( D ), note that both composites yield a cocone whose first two
 components are t ◦ i ◦ α and t ◦ j ◦ β. Thus, it remains to verify that the homotopies agree. For
@@ -13272,37 +12827,7 @@ Theorem 7.4.12. Let D be a span and ( D, c) its pushout. Then (∥ D ∥n , ∥c
 n-types.
 Proof. Let E be an n-type, and consider the following diagram:
 
-(∥ D ∥n → E)
-– ◦∥c∥n
-
-
-
-cocone∥D ∥n ( E)
-
-– ◦| – |nD
-
-– ◦| – |D
-n
-
-O
-
-/ ( D → E)
-
-
-/ coconeD ( E)
-O
-
-ℓ1
-
-(∥ A∥n → E) ×(∥C∥n →E) (∥ B∥n → E)
-
-– ◦c
-
-ℓ2
-
-/ ( A → E) ×
-
-(C → E) ( B → E )
+[Diagram: rows (∥D∥_{n} → E), (D → E); cocone_{∥D∥_{n}}(E), cocone_{D}(E); (∥A∥_{n} → E) ×_{(∥C∥_{n}→E)} (∥B∥_{n} → E), (A → E) ×_{(C→E)} (B → E). Arrows –◦|–|_{n}^{D}: (∥D∥_{n} → E) → (D → E); –◦∥c∥_{n}: (∥D∥_{n} → E) → cocone_{∥D∥_{n}}(E); –◦c: (D → E) → cocone_{D}(E); –◦|–|_{n}^{D}: cocone_{∥D∥_{n}}(E) → cocone_{D}(E); ℓ_{1}: (∥A∥_{n} → E) ×_{(∥C∥_{n}→E)} (∥B∥_{n} → E) → cocone_{∥D∥_{n}}(E); ℓ_{2}: (A → E) ×_{(C→E)} (B → E) → cocone_{D}(E); (∥A∥_{n} → E) ×_{(∥C∥_{n}→E)} (∥B∥_{n} → E) → (A → E) ×_{(C→E)} (B → E).]
 
 ## PDF page 247
 
@@ -13889,23 +13414,8 @@ Since each map fib f (b) → ∥fib f (b)∥n is n-connected by Corollary 7.5.8,
 Lemma 7.5.13. Finally, the projection pr1 : imn ( f ) → B is n-truncated, since its fibers are equivalent to the n-truncations of the fibers of f .
 In the following lemma we set up some machinery to prove the unique factorization theorem.
 Lemma 7.6.5. Suppose we have a commutative diagram of functions
-A
-g2
 
-g1
-
-
-
-X2
-
-/ X1
-
-
-h2
-
-h1
-
-/B
+[Diagram: rows A, X_{1}; X_{2}, B. Arrows g_{1}: A → X_{1}; g_{2}: A → X_{2}; h_{1}: X_{1} → B; h_{2}: X_{2} → B.]
 
 ## PDF page 254
 
@@ -14123,82 +13633,19 @@ both n-factorizations of m ◦ h = k ◦ e. Thus, there is a unique equivalence 
 straightforward (if a bit tedious) to extract from this that fib ϕ ((h, k, H )) is contractible.
 We end by showing that images are stable under pullback.
 Lemma 7.6.8. Suppose that the square
-f
 
-A
-
-/C
-
-
-
-
-
-B
-
-h
-
-g
-
-/D
+[Diagram: rows A, C; B, D. Arrows A → C; f: A → B; g: C → D; h: B → D.]
 
 is a pullback square and let b : B. Then fib f (b) ≃ fibg (h(b)).
 Proof. This follows from pasting of pullbacks (Exercise 2.12), since the type X in the diagram
-/A
 
-X
-
-f
-
-
-
-1
-
-b
-
-/C
-
-
-
-/B
-
-
-
-h
-
-g
-
-/D
+[Diagram: rows X, A, C; 1, B, D. Arrows X → A; A → C; X → 1; f: A → B; g: C → D; b: 1 → B; h: B → D.]
 
 is the pullback of the left square if and only if it is the pullback of the outer rectangle, while fib f (b)
 is the pullback of the square on the left and fibg (h(b)) is the pullback of the outer rectangle.
 Theorem 7.6.9. Consider functions f : A → B, g : C → D and the diagram
-/C
 
-A
-f˜n
-
-
-
-/ imn ( g)
-
-imn ( f )
-pr1
-
-g̃n
-
-
-
-
-
-B
-
-
-
-h
-
-pr1
-
-/D
+[Diagram: rows A, C; im_{n}(f), im_{n}(g); B, D. Arrows A → C; \tilde{f}_{n}: A → im_{n}(f); \tilde{g}_{n}: C → im_{n}(g); im_{n}(f) → im_{n}(g); pr_{1}: im_{n}(f) → B; pr_{1}: im_{n}(g) → D; h: B → D.]
 
 ## PDF page 257
 
@@ -15175,15 +14622,11 @@ the loop space Ω( B, x0 ) — in type theory this is obvious by definition of 
 
 C HAPTER 8. H OMOTOPY THEORY
 
-2
-1
-0
+[Diagram: a helix of three turns above a circle; the points 2, 1 and 0 of the helix lie over the point base of the circle; beside it the arrow w: R → S^{1} points down.]
 
 R
 w
 S1
-
-base
 
 Figure 8.1: The winding map in classical topology
 Now in classical homotopy theory, where S1 is regarded as a topological space, we may
@@ -15575,28 +15018,14 @@ By Theorem 7.4.12 we know that ∥1 ⊔ A 1∥
 n +1
 
 is a pushout in (n + 1)-Type of the diagram
-/ ∥1∥
 
-∥ A ∥ n +1
+[Diagram: rows ∥A∥_{n+1}, ∥1∥_{n+1}; ∥1∥_{n+1}. Arrows ∥A∥_{n+1} → ∥1∥_{n+1}; ∥A∥_{n+1} → ∥1∥_{n+1}.]
 
-n +1 .
-
-
-
-∥ 1 ∥ n +1
-∥
-∥
 Given that ∥1∥n+1 = 1, the type ∥1 ⊔ A 1∥n+1 is also a pushout of the following diagram in
 (n + 1)-Type (because both diagrams are equal)
-∥ A ∥ n +1
-D=
-
 
-/1
+[Diagram: rows ∥A∥_{n+1}, 1; 1. Arrows ∥A∥_{n+1} → 1 (1,2); ∥A∥_{n+1} → 1 (2,1).]
 
-.
-
-1
 We will now prove that 1 is also a pushout of D in (n + 1)-Type. Let E be an (n + 1)-truncated
 type; we need to prove that the following map is an equivalence
 {
@@ -15731,29 +15160,8 @@ When f is pointed, we always consider fib f (y0 ) to be pointed with basepoint (
 case pr1 is also a pointed map, with witness (pr1 )0 :≡ reflx0 . Thus, this operation can be iterated.
 Definition 8.4.3. The fiber sequence of a pointed map f : X → Y is the infinite sequence of
 pointed types and pointed maps
-...
 
-f ( n +1)
-
-/ X ( n +1)
-
-f (n)
-
-/ X (n)
-
-f ( n −1)
-
-/ ...
-
-/ X (2)
-
-f (1)
-
-/ X (1)
-
-f (0)
-
-/ X (0)
+[Diagram: rows ···, X^{(n+1)}, X^{(n)}, ···, X^{(2)}, X^{(1)}, X^{(0)}. Arrows f^{(n+1)}: ··· (1,1) → X^{(n+1)}; f^{(n)}: X^{(n+1)} → X^{(n)}; f^{(n−1)}: X^{(n)} → ··· (1,4); ··· (1,4) → X^{(2)}; f^{(1)}: X^{(2)} → X^{(1)}; f^{(0)}: X^{(1)} → X^{(0)}.]
 
 defined recursively by
 X (0) : ≡ Y
@@ -15763,7 +15171,6 @@ X (1) : ≡ X
 f (0) : ≡ f
 
 and
-( n −1)
 
 X (n+1) :≡ fib f (n−1) ( x0
 f (n) :≡ pr1
@@ -15777,17 +15184,7 @@ where x0 denotes the basepoint of X (n) , chosen recursively as above.
 Thus, any adjacent pair of maps in this fiber sequence is of the form
 ( n −1)
 
-X (n+1) ≡ fib f (n−1) ( x0
-
-)
-
-f (n) ≡pr1
-
-/ X (n)
-
-f ( n −1)
-
-/ X ( n −1) .
+[Diagram: rows X^{(n+1)} ≡ fib_{f^{(n−1)}}(x_{0}^{(n−1)}), X^{(n)}, X^{(n−1)}. Arrows f^{(n)}≡pr_{1}: X^{(n+1)} ≡ fib_{f^{(n−1)}}(x_{0}^{(n−1)}) → X^{(n)}; f^{(n−1)}: X^{(n)} → X^{(n−1)}.]
 
 In particular, we have f (n−1) ◦ f (n) = 0. We now observe that the types occurring in this sequence
 are the iterated loop spaces of the base space Y, the total space X, and the fiber F :≡ fib f (y0 ), and
@@ -15844,29 +15241,8 @@ Thus, when we compose with the previous equivalence fib f (1) ( x0 ) ≃ ΩY, w
 ( )
 f 0 −1 ▪ f s−1 ▪ f 0 , which is by definition (Ω f )(s−1 ), giving (iii).
 Thus, the fiber sequence of f : X → Y can be pictured as:
-...
 
-/ Ω2 X
-
-Ω2 f
-
-/ Ω2 Y −Ω∂/ ΩF −Ωi / ΩX
-
-−Ω f
-
-/ ΩY
-
-∂
-
-/F
-
-i
-
-/X
-
-f
-
-/ Y.
+[Diagram: rows ···, Ω^{2}X, Ω^{2}Y, ΩF, ΩX, ΩY, F, X, Y. Arrows ··· → Ω^{2}X; Ω^{2} f: Ω^{2}X → Ω^{2}Y; −Ω∂: Ω^{2}Y → ΩF; −Ωi: ΩF → ΩX; −Ωf: ΩX → ΩY; ∂: ΩY → F; i: F → X; f: X → Y.]
 
 where the minus signs denote composition with path inversion ( – )−1 . Note that by Exercise 8.6,
 we have
@@ -15896,19 +15272,8 @@ homomorphism is a pointed map. In this case, the kernel and image agree with the
 from group theory.
 Definition 8.4.5. An exact sequence of pointed sets is a (possibly bounded) sequence of pointed
 sets and pointed maps:
-...
 
-f (n)
-
-/ A ( n +1)
-
-/ A(n)
-
-f ( n −1)
-
-/ A ( n −1)
-
-/ ...
+[Diagram: rows ···, A^{(n+1)}, A^{(n)}, A^{(n−1)}, ···. Arrows ··· (1,1) → A^{(n+1)}; f^{(n)}: A^{(n+1)} → A^{(n)}; f^{(n−1)}: A^{(n)} → A^{(n−1)}; A^{(n−1)} → ··· (1,5).]
 
 such that for every n, the image of f (n) is equal, as a subset of A(n) , to the kernel of f (n−1) . In
 other words, for all a : A(n) we have
@@ -15927,51 +15292,8 @@ are group homomorphisms and not just pointed maps.
 Theorem 8.4.6. Let f : X → Y be a pointed map between pointed spaces with fiber F :≡ fib f (y0 ). Then
 we have the following long exact sequence, which consists of groups except for the last three terms, and
 abelian groups except for the last six.
-..
-.
-πk ( F )
 
-..
-.
-
-/ πk ( X )
-
-/ π k (Y )
-
-..
-.
-
-..
-.
-
-s
-
-/ π2 ( X )
-
-/ π 2 (Y )
-
-s
-
-/ π1 ( X )
-
-/ π 1 (Y )
-
-s
-
-/ π0 ( X )
-
-/ π 0 (Y )
-
-s
-
-..
-.
-
-.. s
-.
-π2 ( F )
-π1 ( F )
-π0 ( F )
+[Diagram: rows ⋮, ⋮, ⋮; π_{k}(F), π_{k}(X), π_{k}(Y); ⋮, ⋮, ⋮; π_{2}(F), π_{2}(X), π_{2}(Y); π_{1}(F), π_{1}(X), π_{1}(Y); π_{0}(F), π_{0}(X), π_{0}(Y). Arrows ⋮ (1,3) → π_{k}(F); π_{k}(Y) → ⋮ (3,1); π_{k}(F) → π_{k}(X); π_{k}(X) → π_{k}(Y); ⋮ (3,3) → π_{2}(F); π_{2}(F) → π_{2}(X); π_{2}(X) → π_{2}(Y); π_{2}(Y) → π_{1}(F); π_{1}(F) → π_{1}(X); π_{1}(X) → π_{1}(Y); π_{1}(Y) → π_{0}(F); π_{0}(F) → π_{0}(X); π_{0}(X) → π_{0}(Y).]
 
 ## PDF page 284
 
@@ -15981,33 +15303,12 @@ C HAPTER 8. H OMOTOPY THEORY
 
 Proof. We begin by showing that the 0-truncation of a fiber sequence is an exact sequence of
 pointed sets. Thus, we need to show that for any adjacent pair of maps in a fiber sequence:
-g
 
-/W
+[Diagram: rows fib_{f}(z_{0}), W, Z. Arrows g: fib_{f}(z_{0}) → W; f: W → Z.]
 
-∥ g ∥0
-
-/ ∥W ∥
-
-fib f (z0 )
-
-f
-
-/Z
+[Diagram: rows ∥fib_{f}(z_{0})∥_{0}, ∥W∥_{0}, ∥Z∥_{0}. Arrows ∥g∥_{0}: ∥fib_{f}(z_{0})∥_{0} → ∥W∥_{0}; ∥f∥_{0}: ∥W∥_{0} → ∥Z∥_{0}.]
 
 with g :≡ pr1 , the sequence
-∥
-∥
-∥fib f (z0 )∥
-
-0
-
-∥ f ∥0
-0
-
-/ ∥Z∥
-
-0
 
 is exact, i.e. that im(∥ g∥0 ) ⊆ ker(∥ f ∥0 ) and ker(∥ f ∥0 ) ⊆ im(∥ g∥0 ).
 The first inclusion is equivalent to ∥ g∥0 ◦ ∥ f ∥0 = 0, which holds by functoriality of ∥ – ∥0 and
@@ -16033,15 +15334,8 @@ our long exact sequence to obtain one involving πk (i ) and πk ( f ) directly 
 maps are group homomorphisms (except the last three).
 The usual properties of exact sequences of abelian groups can be proved as usual. In particular we have:
 Lemma 8.4.7. Suppose given an exact sequence of abelian groups:
-K
 
-/G
-
-f
-
-/H
-
-/ Q.
+[Diagram: rows K, G, H, Q. Arrows K → G; f: G → H; H → Q.]
 
 (i) If K = 0, then f is injective.
 (ii) If Q = 0, then f is surjective.
@@ -16063,18 +15357,11 @@ Corollary 8.4.8. Let f : A → B be n-connected and a : A, and define b :≡ f (
 (i) If k ≤ n, then πk ( f ) : πk ( A, a) → πk ( B, b) is an isomorphism.
 (ii) If k = n + 1, then πk ( f ) : πk ( A, a) → πk ( B, b) is surjective.
 Proof. As part of the long exact sequence, for each k we have an exact sequence
-f
 
-/ πk ( A, a)
+[Diagram: rows π_{k}(fib_{f}(b)), π_{k}(A, a), π_{k}(B, b), π_{k−1}(fib_{f}(b)). Arrows π_{k}(fib_{f}(b)) → π_{k}(A, a); f: π_{k}(A, a) → π_{k}(B, b); π_{k}(B, b) → π_{k−1}(fib_{f}(b)).]
 
 πk (fib f (b))
 
-/ πk ( B, b)
-
-/ πk−1 (fib f (b)).
-
-∥
-∥
 Now since f is n-connected, ∥fib f (b)∥n is contractible. Therefore, if k ≤ n, then πk (fib f (b)) =
 ∥ k
 ∥
@@ -16082,7 +15369,6 @@ Now since f is n-connected, ∥fib f (b)∥n is contractible. Therefore, if k �
 ∥
 ∥Ω (fib f (b))∥ = Ωk (∥fib f (b)∥ ) is also contractible. Thus, πk ( f ) is an isomorphism for k ≤ n
 0
-k
 by Lemma 8.4.7(iii), while for k = n + 1 it is surjective by Lemma 8.4.7(ii).
 In §8.8 we will see that the converse of Corollary 8.4.8 also holds.
 
@@ -16095,69 +15381,16 @@ Theorem 8.5.1 (Hopf Fibration). There is a fibration H over S2 whose fiber over 
 whose total space is S3 .
 The Hopf fibration will allow us to compute several homotopy groups of spheres. Indeed, it
 yields the following long exact sequence of homotopy groups (see §8.4):
-πk (S1 )
 
-/ πk (S3 )
-
-/ πk (S2 )
+[Diagram: rows π_{k}(S^{1}), π_{k}(S^{3}), π_{k}(S^{2}); ⋮, ⋮, ⋮; π_{2}(S^{1}), π_{2}(S^{3}), π_{2}(S^{2}); π_{1}(S^{1}), π_{1}(S^{3}), π_{1}(S^{2}). Arrows π_{k}(S^{2}) → ⋮ (2,1); π_{k}(S^{1}) → π_{k}(S^{3}); π_{k}(S^{3}) → π_{k}(S^{2}); ⋮ (2,3) → π_{2}(S^{1}); π_{2}(S^{1}) → π_{2}(S^{3}); π_{2}(S^{3}) → π_{2}(S^{2}); π_{2}(S^{2}) → π_{1}(S^{1}); π_{1}(S^{1}) → π_{1}(S^{3}); π_{1}(S^{3}) → π_{1}(S^{2}).]
 
 .. s
-.
-
-..
-.
-
-..
-.
-
-/ π2 (S3 )
-
-/ π2 (S2 )
-
-/ π1 (S3 )
-
-/ π1 (S2 )
-
-s
-
-π2 (S1 )
-π1 (S1 )
 
 s
 
 We’ve already computed all πn (S1 ), and πk (Sn ) for k < n, so this becomes the following:
-0
 
-/ πk (S3 )
-
-/ πk (S2 )
-
-.. t
-.
-
-..
-.
-
-..
-.
-
-0t
-
-/ π3 (S3 )
-
-/ π3 (S2 )
-
-0t
-
-/0
-
-/ π2 (S2 )
-
-Zs
-
-/0
-
-/0
+[Diagram: rows 0, π_{k}(S^{3}), π_{k}(S^{2}); ⋮, ⋮, ⋮; 0, π_{3}(S^{3}), π_{3}(S^{2}); 0, 0, π_{2}(S^{2}); Z, 0, 0. Arrows 0 (1,1) → π_{k}(S^{3}); π_{k}(S^{3}) → π_{k}(S^{2}); π_{k}(S^{2}) → ⋮ (2,1); ⋮ (2,3) → 0 (3,1); 0 (3,1) → π_{3}(S^{3}); π_{3}(S^{3}) → π_{3}(S^{2}); π_{3}(S^{2}) → 0 (4,1); 0 (4,1) → 0 (4,2); 0 (4,2) → π_{2}(S^{2}); π_{2}(S^{2}) → Z; Z → 0 (5,2); 0 (5,2) → 0 (5,3).]
 
 ## PDF page 286
 
@@ -16197,32 +15430,8 @@ Then we can construct a fibration E : Y ⊔ X Z → U such that
 • For all x : X, E(glue( x )) = ua(eX ( x )) (note that both sides of the equation are paths in U from
 EY ( j( x )) to EZ (k ( x ))).
 Moreover, the total space of this fibration fits in the following pushout square:
-∑(x:X ) EY ( j( x ))
-j×id
 
-id ×eX
-/
-∼ ∑( x:X ) EZ ( k ( x ))
-
-k ×id
-
-
-
-∑(y:Y ) EY (y)
-
-inl
-
-/∑
-
-/∑
-
-(z:Z ) EZ ( z )
-
-
-
-inr
-
-(t:Y ⊔ X Z ) E ( t )
+[Diagram: rows ∑_{(x:X)} E_{Y}(j(x)), ∑_{(x:X)} E_{Z}(k(x)), ∑_{(z:Z)} E_{Z}(z); ∑_{(y:Y)} E_{Y}(y), ∑_{(t:Y⊔^{X}Z)} E(t). Arrows id×e_{X}, ∼: ∑_{(x:X)} E_{Y}(j(x)) → ∑_{(x:X)} E_{Z}(k(x)); k×id: ∑_{(x:X)} E_{Z}(k(x)) → ∑_{(z:Z)} E_{Z}(z); j×id: ∑_{(x:X)} E_{Y}(j(x)) → ∑_{(y:Y)} E_{Y}(y); inr: ∑_{(z:Z)} E_{Z}(z) → ∑_{(t:Y⊔^{X}Z)} E(t); inl: ∑_{(y:Y)} E_{Y}(y) → ∑_{(t:Y⊔^{X}Z)} E(t).]
 
 Proof. We define E by the recursion principle of the pushout Y ⊔ X Z. For that, we need to specify
 the value of E on elements of the form inl(y), inr(z) and the action of E on paths glue( x ), so we
@@ -16301,58 +15510,16 @@ Given that ΣA is the pushout 1 ⊔ A 1, we can define a fibration over ΣA by s
 • a family e : A → ( F1 ≃ F2 ) of equivalences between F1 and F2 , one for every element of A.
 We take A for F1 and F2 , and for a : A we take the equivalence µ( a, – ) for e( a).
 According to Lemma 8.5.3, we have the following diagram:
-Ao
 
-pr2
-
-A×A
-pr1
-
-
-
-1o
-
-µ
-
-
-
-/A
-
-/1
-
-A
+[Diagram: rows A, A × A, A; 1, A, 1. Arrows A (1,1) ↠ 1 (2,1); pr_{2}: A × A → A (1,1); µ: A × A → A (1,3); A (1,3) ↠ 1 (2,3); pr_{1}: A × A ↠ A (2,2); A (2,2) → 1 (2,1); A (2,2) → 1 (2,3).]
 
 and the fibration we just constructed is a fibration over ΣA whose total space is the pushout of
 the top line.
 Moreover, with f ( x, y) :≡ (µ( x, y), y) we have the following diagram:
-Ao
-id
 
-pr2
-
-
+[Diagram: rows A, A × A, A; A, A × A, A. Arrows pr_{2}: A × A (1,2) → A (1,1); µ: A × A (1,2) → A (1,3); id: A (1,1) → A (2,1); f: A × A (1,2) → A × A (2,2); id: A (1,3) → A (2,3); pr_{2}: A × A (2,2) → A (2,1); pr_{1}: A × A (2,2) → A (2,3).]
 
 A o pr
-
-A×A
-
-
-2
-
-µ
-
-f
-
-A×A
-
-/A
-
-
-pr1
-
-id
-
-/A
 
 The diagram commutes and the three vertical maps are equivalences, the inverse of f being the
 function g defined by
@@ -16449,32 +15616,15 @@ AO o
 
 A ×O C
 
-/ A×C
+[Diagram: rows A, A × C, A × C; A × B, A × B × C, A × C; B, B × C, C. Arrows A × C (1,2) → A; A × C (1,2) → A × C (1,3); A × B → A; A × B × C → A × C (1,2); A × C (2,3) → A × C (1,3); A × B × C → A × B; A × B × C → A × C (2,3); A × B → B; A × B × C → B × C; A × C (2,3) → C; B × C → B; B × C → C.]
+
 O
 
 A×B o
 
-A×B×C
-
-/ A×C
-
-
-
-
-/C
-
-
-
-Bo
-
-B×C
-
 Taking the colimit of the columns gives the following diagram, whose colimit is ( A ∗ B) ∗ C:
-A∗B o
 
-( A ∗ B) × C
-
-/C
+[Diagram: rows A ∗ B, (A ∗ B) × C, C. Arrows (A ∗ B) × C → A ∗ B; (A ∗ B) × C → C.]
 
 On the other hand, taking the colimit of the lines gives a diagram whose colimit is A ∗ ( B ∗ C ).
 Hence using a Fubini-like theorem for colimits (that we haven’t proved) we have an equivalence ( A ∗ B) ∗ C ≃ A ∗ ( B ∗ C ). The proof of this Fubini theorem for colimits still requires the
@@ -17041,15 +16191,8 @@ terms on the beginning rather than the end).
 287
 
 • Finally, we need to know that for a, a′ : A, the following diagram commutes:
-code(i f a, i f a′ )
 
-/ code(i f a, jga′ )
-
-
-
-
-
-code( jga, i f a′ )
+[Diagram: rows code(ifa, ifa^{′}), code(ifa, jga^{′}); code(jga, ifa^{′}), code(jga, jga^{′}). Arrows code(ifa, ifa^{′}) → code(ifa, jga^{′}); code(ifa, ifa^{′}) → code(jga, ifa^{′}); code(ifa, jga^{′}) → code(jga, jga^{′}); code(jga, ifa^{′}) → code(jga, jga^{′}).]
 
 (8.7.2)
 
@@ -17363,30 +16506,13 @@ p ▪ q ▪ p−1 ▪ q−1 = 1. This clearly yields the free abelian group on t
 Example 8.7.16. More generally, any CW complex can be obtained by repeatedly “coning off”
 spheres, as described in §6.7. That is, we start with a set X0 of points (“0-cells”), which is the
 “0-skeleton” of the CW complex. We take the pushout
-S1 × S0
 
-f1
-
-/ X0
-
-/ X1
-
-
-
-1
+[Diagram: rows S_{1} × S^{0}, X_{0}; 1, X_{1}. Arrows f_{1}: S_{1} × S^{0} → X_{0}; S_{1} × S^{0} → 1; X_{0} → X_{1}; 1 → X_{1}.]
 
 for some set S1 of 1-cells and some family f 1 of “attaching maps”, obtaining the “1-skeleton” X1 .
 Then we take the pushout
-S2 × S1
-
 
-1
-
-f2
-
-/ X1
-
-/ X2
+[Diagram: rows S_{2} × S^{1}, X_{1}; 1, X_{2}. Arrows f_{2}: S_{2} × S^{1} → X_{1}; S_{2} × S^{1} → 1; X_{1} → X_{2}; 1 → X_{2}.]
 
 for some set S2 of 2-cells and some family f 2 of attaching maps, obtaining the 2-skeleton X2 , and
 so on. The fundamental group of each pushout can be calculated from the van Kampen theorem:
@@ -17479,21 +16605,8 @@ Proof. By Theorem 8.8.1, it suffices to show that ap f : ( x = A y) → ( f ( x 
 | f ( x )|0 = | f (y)|0 , so since ∥ f ∥0 is an equivalence, we have | x |0 = |y|0 , hence | x = y|−1 . Since we
 are trying to prove a mere proposition ( f being an equivalence), we may assume given p : x = y.
 But now the following square commutes up to homotopy:
-Ω( A, x )
-ap f
 
-–▪p
-
-
-
-Ω( B, f ( x ))
-
-/ ( x = A y)
-
-
-– ▪ f ( p)
-
-ap f
+[Diagram: rows Ω(A, x), (x =_{A} y); Ω(B, f(x)), (f(x) =_{B} f(y)). Arrows – ▪ p: Ω(A, x) → (x =_{A} y); ap_{f}: Ω(A, x) → Ω(B, f(x)); ap_{f}: (x =_{A} y) → (f(x) =_{B} f(y)); – ▪ f(p): Ω(B, f(x)) → (f(x) =_{B} f(y)).]
 
 / ( f ( x ) = B f (y)).
 
@@ -18230,15 +17343,8 @@ objects and on homs. And since hom-sets are sets, the rest of the data is automa
 The equality in Lemma 9.2.9 is likewise not definitional. (Composition of functions is definitionally associative, but the axioms that go into a functor must also be composed, and this breaks
 definitional associativity.) For this reason, we need also to know about coherence for associativity.
 Lemma 9.2.10. Lemma 9.2.9 is coherent, i.e. the following pentagon of equalities commutes:
-K ( H ( GF ))
 
-(KH )( GF )
-
-K (( HG ) F )
-
-((KH ) G ) F
-
-(K ( HG )) F
+[Diagram: rows K(H(GF)); (KH)(GF), K((HG)F); ((KH)G)F, (K(HG))F. Arrows (KH)(GF) = K(H(GF)); K(H(GF)) = K((HG)F); (KH)(GF) = ((KH)G)F; K((HG)F) = (K(HG))F; ((KH)G)F = (K(HG))F.]
 
 ## PDF page 323
 
@@ -18252,10 +17358,8 @@ transporting along Lemma 9.2.9 whenever necessary. We have a similar coherence r
 units.
 Lemma 9.2.11. For a functor F : A → B, we have equalities (1B ◦ F ) = F and ( F ◦ 1 A ) = F, such that
 given also G : B → C, the following triangle of equalities commutes.
-G ◦ (1 B ◦ F )
 
-( G ◦ 1B ) ◦ F
-G ◦ F.
+[Diagram: rows G ◦ (1_{B} ◦ F), (G ◦ 1_{B}) ◦ F; G ◦ F. Arrows G ◦ (1_{B} ◦ F) = (G ◦ 1_{B}) ◦ F; G ◦ (1_{B} ◦ F) = G ◦ F; G ◦ F = (G ◦ 1_{B}) ◦ F.]
 
 See Exercises 9.4 and 9.5 for further development of these ideas.
 
@@ -19560,27 +18664,9 @@ and i f : im( f ) → B defined by
 f˜ :≡ λa. f ( a), ∣( a, refl f (a) )∣
 i f :≡ pr1
 fitting into a diagram:
-∑(x,y:A) f ( x ) = f (y)
 
-pr1
-pr2
+[Diagram: rows ∑_{(x,y:A)} f(x) = f(y), A, im(f); B. Arrows pr_{1}: ∑_{(x,y:A)} f(x) = f(y) → A; \tilde{f}: A → im(f); pr_{2}: ∑_{(x,y:A)} f(x) = f(y) → A; f: A → B; i_{f}: im(f) ⇢ B.]
 
-/
-/A
-
-f˜
-
-/ im( f )
-
-f
-
-! 
-
-if
-
-B
-∥
-∥
 Recall that a function f : A → B is called surjective if ∀(b : B). ∥fib f (b)∥ , or equivalently
 ∀(b : B). ∃( a : A). f ( a) = b. We have also said that a function f : A → B between sets is
 called injective if ∀( a, a′ : A). ( f ( a) = f ( a′ )) ⇒ ( a = a′ ), or equivalently if each of its fibers is a
@@ -19627,23 +18713,8 @@ is contractible.
 Lemma 10.1.4. For any function f : A → B between sets, the following are equivalent:
 (i) f is an epimorphism.
 (ii) Consider the pushout diagram
-A
 
-f
-
-
-
-
-
-1
-
-/B
-
-t
-
-ι
-
-/ Cf
+[Diagram: rows A, B; 1, C_{f}. Arrows f: A → B; A → 1; ι: B → C_{f}; t: 1 → C_{f}.]
 
 in S et defining the mapping cone. Then the type C f is contractible.
 
@@ -19834,23 +18905,8 @@ The important property of such a quotient is the following.
 C HAPTER 10. S ET THEORY
 
 Definition 10.1.7. A relation R : A → A → Prop is said to be effective if the square
-∑(x,y:A) R( x, y)
-pr2
 
-/A
-
-
-
-
-A
-
-pr1
-
-cR
-
-cR
-
-/ A/R
+[Diagram: rows ∑_{(x,y:A)} R(x, y), A; A, A/R. Arrows pr_{1}: ∑_{(x,y:A)} R(x, y) → A (1,2); c_{R}: A (1,2) → A/R; pr_{2}: ∑_{(x,y:A)} R(x, y) → A (2,1); c_{R}: A (2,1) → A/R.]
 
 is a pullback.
 Since the standard pullback of c R and itself is ∑(x,y:A) (c R ( x ) = c R (y)), by Theorem 4.7.7 this
@@ -19878,18 +18934,8 @@ This requires propositional resizing in order to remain in the same universe as 
 Note that if we regard R as a function from A to A → Prop, then A R is equivalent to im( R),
 as constructed in §10.1.2. Now in Theorem 10.1.5 we have shown that images are coequalizers.
 In particular, we immediately get the coequalizer diagram
-∑(x,y:A) R( x ) = R(y)
 
-pr1
-pr2
-
-/
-
-/A
-
-/A
-
-R.
+[Diagram: rows ∑_{(x,y:A)} R(x) = R(y), A, A ⫽ R. Arrows pr_{1}: ∑_{(x,y:A)} R(x) = R(y) → A; pr_{2}: ∑_{(x,y:A)} R(x) = R(y) → A; A → A ⫽ R.]
 
 We can use this to give an alternative proof that any equivalence relation is effective and that the
 two definitions of quotients agree.
@@ -19959,35 +19005,15 @@ Theorem 10.1.10. Equivalence relations are effective and there is an equivalence
 R.
 
 Proof. We need to analyze the coequalizer diagram
-pr1
 
-∑(x,y:A) R( x ) = R(y)
-
-/
-/A
-
-pr2
-
-/A
-
-R
+[Diagram: rows ∑_{(x,y:A)} R(x) = R(y), A, A ⫽ R. Arrows pr_{1}: ∑_{(x,y:A)} R(x) = R(y) → A; A → A ⫽ R; pr_{2}: ∑_{(x,y:A)} R(x) = R(y) → A.]
 
 By the univalence axiom, the type R( x ) = R(y) is equivalent to the type of homotopies from
 R( x ) to R(y), which is equivalent to ∏(z:A) R( x, z) ≃ R(y, z). Since R is an equivalence relation,
 the latter space is equivalent to R( x, y). To summarize, we get that ( R( x ) = R(y)) ≃ R( x, y), so
 R is effective since it is equivalent to an effective relation. Also, the diagram
-∑(x,y:A) R( x, y)
 
-pr1
-pr2
-
-/
-
-/A
-
-/A
-
-R.
+[Diagram: rows ∑_{(x,y:A)} R(x, y), A, A ⫽ R. Arrows pr_{1}: ∑_{(x,y:A)} R(x, y) → A; A → A ⫽ R; pr_{2}: ∑_{(x,y:A)} R(x, y) → A.]
 
 is a coequalizer diagram. Since coequalizers are unique up to equivalence, it follows that A/R ≃
 A R.
