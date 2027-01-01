@@ -12,7 +12,7 @@ Method: no page was sent to OCR; pages 1-130 from the PDF's own text layer (pdft
 
 Second engine: Surya OCR 0.17.0 alone read page 22, replacing a first OCR reading that looped or came back empty. These pages are machine output and were not compared against their page images.
 
-Region check: on pages 5, 7, 8, 9, 12, 17, 22, 24, 29, 30, 33, 34, 39, 41, 43, 48, 51, 52, 55, 57, 60, 62, 63, 66, 67, 68, 71, 72, 73, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 102, 121 the marked regions were read on the page images: on pages 8, 9, 12, 22, 24, 33, 39, 41, 43, 48, 51, 52, 57, 60, 62, 63, 66, 67, 68, 71, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 121 the diagrams of strategies and arenas were transcribed; on pages 5, 7, 17, 29, 30, 34, 55, 72, 73, 102 the marked regions hold only typing rules, formulas and tables.
+Region check: on pages 5, 7, 8, 9, 12, 17, 18, 20, 21, 22, 23, 24, 25, 27, 29, 30, 33, 34, 36, 39, 41, 43, 48, 51, 52, 55, 57, 60, 62, 63, 66, 67, 68, 71, 72, 73, 74, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 102, 121 the marked regions were read on the page images: on pages 8, 9, 12, 18, 20, 21, 22, 23, 24, 25, 27, 33, 36, 39, 41, 43, 48, 51, 52, 57, 60, 62, 63, 66, 67, 68, 71, 74, 76, 79, 80, 81, 86, 87, 88, 91, 93, 95, 96, 98, 99, 121 the diagrams of strategies and arenas were transcribed; on pages 5, 7, 17, 29, 30, 34, 55, 72, 73, 102 the marked regions hold only typing rules, formulas and tables.
 
 ## PDF page 1
 
@@ -1259,131 +1259,16 @@ defining them completely. For let, the strategy implements a memoization mechani
 
 ## PDF page 18
 
+
 24:18
-
-!pX &
-
-Vol. 20:3
 
 S. Castellan and P. Clairambault
 
-pX
+Vol. 20:3
 
-q`
-0
-v0´
-
-Ñ Yqq ⊸ Y
-q´
-
-q`
-1
-q´
-1,i1
-`
-v1,i
-1
-.. .. ..
-q´
-1,in
-`
-v1,i
-n
-
-pU
-
-Ñ
-
-Uq
-
-Ñ
+[Diagram: two figures. Figure 15, a play on !(X & (X → Y)) ⊸ Y, from top to bottom: q^{−} (last Y); q_{0}^{+}, v_{0}^{−} (first X); q_{1}^{+} (first Y); q_{1,i_{1}}^{−}, v_{1,i_{1}}^{+}, …, q_{1,i_{n}}^{−}, v_{1,i_{n}}^{+} (second X); w_{1}^{−} (first Y); w^{+} (last Y). Figure 16, a play on (U → U) → B, from top to bottom: q^{−} (B); q_{0}^{+} (right U); q_{0,0}^{−}, ✓_{0,0}^{+}, q_{0,1}^{−}, ✓_{0,1}^{+} (left U); ✓_{0}^{−}, q_{1}^{+} (right U); q_{1,0}^{−}, ✓_{1,0}^{+}, q_{1,1}^{−}, ✓_{1,1}^{+} (left U); ✓_{1}^{−} (right U); tt^{+} (B) ⇝ the same play with dotted lines: q_{0}^{+} — q^{−}; q_{0,0}^{−} — q_{0}^{+}; q_{0,1}^{−} — q_{0}^{+}; ✓_{0}^{−} — q_{0}^{+}; q_{1}^{+} — q^{−}; q_{1,0}^{−} — q_{1}^{+}; q_{1,1}^{−} — q_{1}^{+}; ✓_{1}^{−} — q_{1}^{+}; tt^{+} — q^{−}.]
 
 Figure 15: Typical play of let
-
-Uq
-
-Ñ
-
-B
-q´
-
-q`
-0
-q´
-0,0
-
-✓`
-0,0
-
-✓`
-0,0
-
-q´
-0,1
-
-q´
-0,1
-⇝
-
-✓´
-0
-q`
-1
-
-w`
-
-Ñ
-
-q`
-0
-q´
-0,0
-
-✓`
-0,1
-
-w1´
-
-pU
-
-B
-q´
-
-✓`
-0,1
-✓´
-0
-q`
-1
-
-q´
-1,0
-
-q´
-1,0
-
-✓`
-1,0
-q´
-1,1
-✓`
-1,1
-
-✓`
-1,0
-q´
-1,1
-✓`
-1,1
-✓´
-1
-
-tt`
-
-✓´
-1
-
-tt`
 
 Figure 16: Pointer annotations on plays
 
@@ -1514,20 +1399,8 @@ the induced bijection. Since Ppsq “ Pps1 q, in particular s and s1 have the sa
 θ is an order-isomorphism, and moreover since Ppsq “ Pps1 q again we also have lblA psi q =
 lblA ps1i q for all 1 ď i ď n. Hence, θ is a symmetry, so by transparent, s – s1 as required.
 However, P is not surjective. Writing A “ U Ñ B, the play s P P-Œ-PlaysprAsq set as
-U
-q`
-✓´
-✓
 
-Ñ
-
-B
-q´
-tt`
-
-´
-
-ff `
+[Diagram: a play on U → B, from top to bottom, with dotted lines to the justifying moves: q^{−} (B); q^{+} (U) — the first move; ✓^{−} (U); tt^{+} (B) — the first move; ✓^{−} (U) — q^{+}; ff^{+} (B) — the first move.]
 
 ## PDF page 21
 
@@ -1568,55 +1441,8 @@ Kx “ λF pBÑBqÑB . F pλx. F pλy. xqq ,
 Ky “ λF pBÑBqÑB . F pλx. F pλy. yqq .
 
 Their respective interpretations in Œ-Strat! have distinctive plays:
-Kx
 
-:
-
-ppB Ñ Bq
-q´
-0,i
-q`
-0,i,j
-
-q´
-i`1,j
-
-Ñ
-
-Bq Ñ B´
-q
-q`
-0
-
-Ky
-
-:
-
-ppB
-
-Ñ
-
-Bq
-
-Ñ
-
-q´
-0,i
-
-q`
-i`1
-q`
-i`1,j,0
-
-q´
-i`1,j
-
-Bq Ñ B
-q´
-q`
-0
-q`
-i`1
+[Diagram: two plays on ((B → B) → B) → B, from top to bottom, with dotted lines to the justifying moves. K_{x}: q^{−} (last B); q_{0}^{+} (third B) — the first move; q_{0,i}^{−} (second B) — q_{0}^{+}; q_{i+1}^{+} (third B) — the first move; q_{i+1,j}^{−} (second B) — q_{i+1}^{+}; q_{0,i,j}^{+} (first B) — q_{0,i}^{−}. K_{y}: the same first five moves with the same lines; q_{i+1,j,0}^{+} (first B) — q_{i+1,j}^{−}.]
 
 Here pointers are redundant, and computed from the identity of moves. In particular, in
 both plays the q` “points to” the unique q´ with compatible copy indices. Mapping these
@@ -1699,25 +1525,8 @@ Figure 17 is strongly inspired by the Pointer Abstract Machine (PAM) [DHR96].
 3.1. Well-Bracketing. Now that executions as plays are first-class citizens, independent of
 programs, we may start classifying them according to the computational capabilities that
 they witness. For instance, is the following play a possible execution of a term?
-pU
 
-Ñ
-
-Uq
-
-Ñ
-
-B
-q´
-
-q`
-q´
-tt`
-
-λf UÑU . f M
-λf UÑU . f M
-λf UÑU . f M
-λf UÑU . tt
+[Diagram: a play on (U → U) → B, from top to bottom, with dotted lines to the justifying moves, with a term beside each move: q^{−} (B), λf^{U→U}. f M, all shaded; q^{+} (right U) — the first move, λf^{U→U}. f M with f underlined; q^{−} (left U) — q^{+}, λf^{U→U}. f M with M shaded; tt^{+} (B) — the first move, λf^{U→U}. tt with tt underlined.]
 
 We argue informally why this cannot be an execution in PCF. The first action of the
 term is to ask its argument, so it has the form λf UÑU . f M ; we annotate the figure with
@@ -1834,57 +1643,16 @@ the same subterm is being evaluated; yet we get two distinct answers. In an exte
 
 ## PDF page 25
 
+
 Vol. 20:3
-
-pB
-
-q´
-ff `
-q´
-tt`
-
-Ñ
 
 DISENTANGLING PARALLELISM AND INTERFERENCE IN GAME SEMANTICS
 
-Uq Ñ U
-q´
-`
-q
-
-pU
-λf BÑU . f plet x “!r in r :“ 1; px ą 0qq
-λf BÑU . f plet x “!r in r :“ 1; px ą 0qq
-λf BÑU . f plet x “!r in r :“ 1; px ą 0qq
-λf BÑU . f ff
-λf BÑU . f plet x “!r in r :“ 1; px ą 0qq
-λf BÑU . f tt
-
-Figure 19: A strategy with references
-
-r ÞÑ 0
-r ÞÑ 0
-r ÞÑ 0
-r ÞÑ 1
-r ÞÑ 1
-r ÞÑ 1
-
-Ñ
-
-Uq
-
-Ñ
-
 24:25
 
-U
-q´
+[Diagram: two figures. Figure 19, a play on (B → U) → U, from top to bottom, with dotted lines to the justifying moves, with a term and the value of r beside each move: q^{−} (last U), λf^{B→U}. f (let x =!r in r := 1; (x > 0)), all shaded, r ↦ 0; q^{+} (first U) — the first move, the same term with f underlined, r ↦ 0; q^{−} (B) — q^{+}, the same term with the bracket shaded, r ↦ 0; ff^{+} (B), λf^{B→U}. f ff with ff underlined, r ↦ 1; q^{−} (B) — q^{+}, λf^{B→U}. f (let x =!r in r := 1; (x > 0)) with the bracket shaded, r ↦ 1; tt^{+} (B), λf^{B→U}. f tt with tt underlined, r ↦ 1. Figure 20, a play on (U → U) → U: q^{−} (last U); q^{+} (second U) — the first move; q^{−} in gray (first U) — q^{+}; q^{+} in gray (second U) — the first move; q^{−} (first U) — the first q^{+}; ✓^{+} (first U) — the gray q^{−}.]
 
-q`
-q´
-q`
-q´
-✓`
+Figure 19: A strategy with references
 
 Figure 20: Non P-visible play
 
@@ -2027,17 +1795,8 @@ there is exactly one move a` s.t. q´ a` P σ. If a` is an answer v ` on X, then
 10
 matching constant. Otherwise, a` is the initial q`
 i0 in some Ai0 . The situation is drawn as
-A1 Ñ . . . Ñ pAi,1 Ñ . . . Ñ Ai,pi Ñ Xi q Ñ . . . Ñ An Ñ X
-q´
-q`
-i0
-´
-´
-´
-qi0 ,1
-qi0 ,pi
-v
-0
+
+[Diagram: a play on A_{1} → … → (A_{i,1} → … → A_{i,p_{i}} → X_{i}) → … → A_{n} → X, with dotted lines: q^{−} (X); q_{i_{0}}^{+} (X_{i}) — q^{−}; below it, in gray, q_{i_{0},1}^{−} (A_{i,1}) — q_{i_{0}}^{+}, q_{i_{0},p_{i_{0}}}^{−} (A_{i,p_{i}}) — q_{i_{0}}^{+} and v^{−} (X_{i}).]
 
 with, in grey, the possible extended P-views. For each extension there is a residual substrategy.
 We extract those – first, if q`
@@ -2728,42 +2487,14 @@ dynamic behaviour of a program of IA , even that not reachable via a context of 
 
 ## PDF page 36
 
-24:36
 
-Vol. 20:3
+24:36
 
 S. Castellan and P. Clairambault
 
-pB
+Vol. 20:3
 
-Ñ
-
-Uq
-
-Ñ
-
-U
-q´
-
-pB
-
-Uq
-
-Ñ
-
-U
-q´
-
-q`
-
-q`
-q´
-ff `
-
-Ñ
-
-q´
-tt`
+[Diagram: two plays on (B → U) → U, from top to bottom, with dotted lines to the justifying moves. Left: q^{−} (last U); q^{+} (first U) — the first move; q^{−} (B) — q^{+}; ff^{+} (B). Right: the same with tt^{+} in place of ff^{+}.]
 
 Figure 30: Two (pointer representation) of plays in a parallel innocent strategy
 course, it is always possible to restrict to well-bracketed plays without cutting any Player
@@ -5156,40 +4887,14 @@ is not fully abstract for IA – we need to deal with well-bracketing.
 
 ## PDF page 74
 
-24:74
 
-Vol. 20:3
+24:74
 
 S. Castellan and P. Clairambault
 
-pU
+Vol. 20:3
 
-Ñ
-
-Uq
-
-Ñ
-
-pU
-
-Ñ
-
-Uq
-
-Ñ
-
-q`
-
-q´
-
-q`
-
-q´
-
-✓`
-
-U
-q´
+[Diagram: a play on (U → U) → (U → U) → U, from top to bottom, with dotted lines to the justifying moves: q^{−} (last U); q^{+} (second U) — the first move; q^{−} (first U) — that q^{+}; q^{+} (fourth U) — the first move; q^{−} (third U) — that q^{+}; ✓^{+} (first U) — the q^{−} above it.]
 
 Figure 53: Definition 3.20 is weaker than Definition 3.2
 6.2.2. Well-bracketing. Ideally, we would hope for an interpretation-preserving functor
@@ -5202,15 +4907,8 @@ Fortunately, from a distinguishing test in _-Stratwb,seq one can extract a chara
 complete (see Section 3.4.4) alternating play, which – as we shall see – is well-bracketed as
 in Definition 3.2. This is due to the following lemma, a well-known observation:
 Lemma 6.16. Let s P Œ-PlayspAq be P- and O-visible. Assume that s has the form
-s “ ...
 
-si
-
-...
-
-sj
-
-...
+[Diagram: s = … s_{i} … s_{j} …, with a dotted line s_{j} — s_{i}.]
 
 where no further move points to sj . Then, no move after sj can point within si . . . sj .
 Proof. By P- or O-visibility, sj`1 points strictly before si . Then no view can ever see
@@ -5220,21 +4918,8 @@ From this, we may easily deduce the following:
 Lemma 6.17. Consider s P Œ-PlayspAq P- and O-visible where every question is answered.
 Then, it is well-bracketed in the sense of Definition 3.2, and thus it is complete.
 Proof. Consider s P Œ-PlayspAq complete but with a well-bracketing failure, i.e. as in:
-s “ ...
 
-qQ
-1
-
-...
-
-qQ
-2
-
-...
-
-aA
-
-...
+[Diagram: s = … q_{1}^{Q} … q_{2}^{Q} … a^{A} …, with a dotted line a^{A} — q_{1}^{Q}.]
 
 with q2 unanswered when playing a. By answer-closing, no further move can point to a.
 Thus by Lemma 6.16, no further move can point to q2 , contradicting that q2 is answered.
